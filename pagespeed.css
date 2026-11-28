@@ -794,8 +794,37 @@ html {
 
 #pagespeed-section,
 #broken-links-section,
-#popularity-section {
+#popularity-section,
+#ux-health-section {
   scroll-margin-top: 80px;
+}
+
+.ux-pill-warn {
+  background: rgba(255, 164, 0, 0.14);
+  color: #ffa400;
+  border: 1px solid rgba(255, 164, 0, 0.3);
+}
+
+.ux-correlation-card {
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--psi-card-border);
+  background: rgba(0, 0, 0, 0.02);
+}
+
+@media (prefers-color-scheme: dark) {
+  .ux-correlation-card {
+    background: rgba(255, 255, 255, 0.03);
+  }
+}
+
+.ux-correlation-high {
+  border-left: 4px solid var(--psi-poor);
+}
+
+.ux-correlation-medium {
+  border-left: 4px solid var(--psi-average);
 }
 
 
