@@ -9,7 +9,7 @@
   "remaps": 0,
   "excludes": 2,
   "errors": 0,
-  "cached": 1,
+  "cached": 0,
   "success_map": {},
   "error_map": {},
   "timeout_map": {},
@@ -29,7 +29,7 @@
         },
         "duration": {
           "secs": 0,
-          "nanos": 431
+          "nanos": 290
         }
       },
       {
@@ -44,14 +44,14 @@
         },
         "duration": {
           "secs": 0,
-          "nanos": 581
+          "nanos": 200
         }
       }
     ]
   },
   "duration": {
-    "secs": 2,
-    "nanos": 222151938
+    "secs": 0,
+    "nanos": 860816815
   },
   "detailed_stats": false
-}[Full Github Actions output](https://github.com/drsumaiya/drsumaiya.com-upptime/actions/runs/41273551325?check_suite_focus=true)
+}[Full Github Actions output](https://github.com/drsumaiya/drsumaiya.com-upptime/actions/runs/44988553326?check_suite_focus=true)
