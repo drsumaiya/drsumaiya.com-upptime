@@ -1,0 +1,321 @@
+{
+  "date_utc": "2026-11-28",
+  "timestamp": "2026-11-28 17:45:21 UTC",
+  "project_id": "dr-sumaiya-com",
+  "project_name": "DrSumaiya.com",
+  "overall_status": "warning",
+  "baseline_days": 0,
+  "baseline_mode": "cold_start_hard_thresholds",
+  "summary_metrics": {
+    "human_sessions": 146,
+    "bot_sessions": 173,
+    "distinct_users": 152,
+    "bot_share": 0.5423,
+    "bot_to_human_ratio": 1.1849,
+    "script_errors": 0,
+    "dead_clicks": 13,
+    "rage_clicks": 0,
+    "quickback_clicks": 0,
+    "error_clicks": 0,
+    "average_scroll_depth": 22.3,
+    "average_active_time_sec": 40.34
+  },
+  "z_metrics": {
+    "script_error_pct": {
+      "median": null,
+      "mad": null,
+      "z_score": null,
+      "sample_days": 0,
+      "current": 0.0
+    },
+    "dead_click_pct": {
+      "median": null,
+      "mad": null,
+      "z_score": null,
+      "sample_days": 0,
+      "current": 5.48
+    },
+    "rage_click_pct": {
+      "median": null,
+      "mad": null,
+      "z_score": null,
+      "sample_days": 0,
+      "current": 0.0
+    },
+    "quickback_pct": {
+      "median": null,
+      "mad": null,
+      "z_score": null,
+      "sample_days": 0,
+      "current": 0.0
+    },
+    "error_click_pct": {
+      "median": null,
+      "mad": null,
+      "z_score": null,
+      "sample_days": 0,
+      "current": 0.0
+    },
+    "average_scroll_depth": {
+      "median": null,
+      "mad": null,
+      "z_score": null,
+      "sample_days": 0,
+      "current": 22.3
+    },
+    "average_active_time_sec": {
+      "median": null,
+      "mad": null,
+      "z_score": null,
+      "sample_days": 0,
+      "current": 40.34
+    },
+    "bot_share": {
+      "median": null,
+      "mad": null,
+      "z_score": null,
+      "sample_days": 0,
+      "current": 0.542
+    },
+    "distinct_users": {
+      "median": null,
+      "mad": null,
+      "z_score": null,
+      "sample_days": 0,
+      "current": 152.0
+    }
+  },
+  "anomalies": [],
+  "device_anomalies": [],
+  "browser_os_anomalies": [
+    {
+      "browser_os": "Edge / Windows",
+      "sessions": 10,
+      "severity": "medium",
+      "reasons": [
+        "dead_clicks 40.0%"
+      ],
+      "script_error_pct": 0.0,
+      "dead_click_pct": 40.0,
+      "rage_click_pct": 0.0,
+      "error_click_pct": 0.0
+    }
+  ],
+  "bot_countries": [
+    {
+      "key": "China",
+      "human_sessions": 3,
+      "bot_sessions": 85,
+      "distinct_users": 3,
+      "pages_per_session": 1.0,
+      "bot_share": 0.9659,
+      "bot_to_human_ratio": 28.3333,
+      "dead_clicks": 0,
+      "dead_click_pct": 0.0,
+      "excessive_scrolls": 0,
+      "excessive_scroll_pct": 0.0,
+      "rage_clicks": 0,
+      "rage_click_pct": 0.0,
+      "quickback_clicks": 0,
+      "quickback_pct": 0.0,
+      "script_errors": 0,
+      "script_error_pct": 0.0,
+      "error_clicks": 0,
+      "error_click_pct": 0.0,
+      "ux_sessions_base": 3,
+      "average_scroll_depth": 5.0,
+      "total_time_sec": 0,
+      "active_time_sec": 0
+    },
+    {
+      "key": "Singapore",
+      "human_sessions": 4,
+      "bot_sessions": 55,
+      "distinct_users": 4,
+      "pages_per_session": 1.0,
+      "bot_share": 0.9322,
+      "bot_to_human_ratio": 13.75,
+      "dead_clicks": 0,
+      "dead_click_pct": 0.0,
+      "excessive_scrolls": 0,
+      "excessive_scroll_pct": 0.0,
+      "rage_clicks": 0,
+      "rage_click_pct": 0.0,
+      "quickback_clicks": 0,
+      "quickback_pct": 0.0,
+      "script_errors": 0,
+      "script_error_pct": 0.0,
+      "error_clicks": 0,
+      "error_click_pct": 0.0,
+      "ux_sessions_base": 4,
+      "average_scroll_depth": 28.75,
+      "total_time_sec": 1,
+      "active_time_sec": 1
+    },
+    {
+      "key": "United States",
+      "human_sessions": 37,
+      "bot_sessions": 15,
+      "distinct_users": 37,
+      "pages_per_session": 1.0,
+      "bot_share": 0.2885,
+      "bot_to_human_ratio": 0.4054,
+      "dead_clicks": 0,
+      "dead_click_pct": 0.0,
+      "excessive_scrolls": 0,
+      "excessive_scroll_pct": 0.0,
+      "rage_clicks": 0,
+      "rage_click_pct": 0.0,
+      "quickback_clicks": 0,
+      "quickback_pct": 0.0,
+      "script_errors": 0,
+      "script_error_pct": 0.0,
+      "error_clicks": 0,
+      "error_click_pct": 0.0,
+      "ux_sessions_base": 37,
+      "average_scroll_depth": 20.19,
+      "total_time_sec": 13,
+      "active_time_sec": 11
+    }
+  ],
+  "geo_bounce_anomalies": [],
+  "channel_totals": {
+    "Other": 76,
+    "OrganicSearch": 57,
+    "Direct": 10,
+    "Referral": 2
+  },
+  "channel_drops": [],
+  "url_faults": [],
+  "upptime_health": {
+    "all_up": true,
+    "endpoints": [
+      {
+        "slug": "dr-sumaiya-com",
+        "name": "DrSumaiya.com",
+        "url": "https://drsumaiya.com",
+        "status": "up",
+        "uptime_day": "100.00%",
+        "uptime_week": "100.00%",
+        "time_day_ms": 246,
+        "time_week_ms": 269,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
+        "transitions_24h": 0,
+        "down_checks_24h": 0,
+        "status_issues_24h": 0,
+        "latency_spike": false,
+        "flapping_or_down": false
+      },
+      {
+        "slug": "dr-sumaiya-inquiry-form",
+        "name": "DrSumaiya - Inquiry Form",
+        "url": "https://drsumaiya.com/inquiry-form/",
+        "status": "up",
+        "uptime_day": "100.00%",
+        "uptime_week": "100.00%",
+        "time_day_ms": 410,
+        "time_week_ms": 480,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
+        "transitions_24h": 0,
+        "down_checks_24h": 0,
+        "status_issues_24h": 0,
+        "latency_spike": false,
+        "flapping_or_down": false
+      },
+      {
+        "slug": "dr-sumaiya-booking-form",
+        "name": "DrSumaiya - Booking Form",
+        "url": "https://drsumaiya.com/form/",
+        "status": "up",
+        "uptime_day": "100.00%",
+        "uptime_week": "100.00%",
+        "time_day_ms": 366,
+        "time_week_ms": 453,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
+        "transitions_24h": 0,
+        "down_checks_24h": 0,
+        "status_issues_24h": 0,
+        "latency_spike": false,
+        "flapping_or_down": false
+      },
+      {
+        "slug": "dr-sumaiya-success-stories-post",
+        "name": "DrSumaiya - Success Stories Post",
+        "url": "https://drsumaiya.com/post/transforming-health-and-lives-real-success-stories-from-dr-sumaiyas-nutricare-clinic/",
+        "status": "up",
+        "uptime_day": "100.00%",
+        "uptime_week": "100.00%",
+        "time_day_ms": 342,
+        "time_week_ms": 380,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
+        "transitions_24h": 0,
+        "down_checks_24h": 0,
+        "status_issues_24h": 0,
+        "latency_spike": false,
+        "flapping_or_down": false
+      },
+      {
+        "slug": "dr-sumaiya-db-and-rest-api",
+        "name": "DrSumaiya - DB & REST API",
+        "url": "https://drsumaiya.com/wp-json/",
+        "status": "up",
+        "uptime_day": "100.00%",
+        "uptime_week": "100.00%",
+        "time_day_ms": 396,
+        "time_week_ms": 491,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
+        "transitions_24h": 0,
+        "down_checks_24h": 0,
+        "status_issues_24h": 0,
+        "latency_spike": false,
+        "flapping_or_down": false
+      },
+      {
+        "slug": "dr-sumaiya-form-assets-css",
+        "name": "DrSumaiya - Form Assets (CSS)",
+        "url": "https://drsumaiya.com/wp-content/plugins/leadformplugin/basic_form_styling.css",
+        "status": "up",
+        "uptime_day": "100.00%",
+        "uptime_week": "100.00%",
+        "time_day_ms": 35,
+        "time_week_ms": 143,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
+        "transitions_24h": 0,
+        "down_checks_24h": 0,
+        "status_issues_24h": 0,
+        "latency_spike": false,
+        "flapping_or_down": false
+      }
+    ],
+    "latency_spikes": [],
+    "flapping_or_down": []
+  },
+  "forms_all_pass": true,
+  "popularity_context": {
+    "available": true,
+    "views_24h": 81,
+    "views_7d": 855,
+    "daily_avg_7d": 122.1
+  },
+  "correlations": [
+    {
+      "id": "browser-os-ux-regression",
+      "severity": "medium",
+      "title": "Browser / OS Specific UX Friction",
+      "signals": [
+        "Edge / Windows (10 sessions): dead_clicks 40.0%"
+      ],
+      "likely_root_cause": "Browser-specific JS compatibility issue (e.g., iOS Safari WebKit, in-app WebView, or Edge CSS/script handling).",
+      "recommended_actions": [
+        "Reproduce on the flagged Browser/OS pairing (check Clarity session recordings filtered by Browser & OS).",
+        "Audit polyfills, date/input widgets, and click handlers on affected browsers."
+      ]
+    }
+  ]
+}

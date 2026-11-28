@@ -1,0 +1,93 @@
+name: Clarity UX & Anomaly Correlation CI
+on:
+  schedule:
+    # Morning core run (2 calls: URL + Device) at 02:00 UTC (07:30 AM IST)
+    - cron: "0 2 * * *"
+    # Evening full run (5 calls: URL, Device, Browser+OS, Country, Channel+Source) at 14:00 UTC (07:30 PM IST)
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: "Clarity API budget profile (auto: core at <12:00 UTC, full at >=12:00 UTC)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - core
+          - full
+      skip_fetch:
+        description: "Skip Clarity API calls and re-run correlation on existing clarity/latest.json"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ${{ github.repository }}-clarity-insights
+  cancel-in-progress: false
+
+jobs:
+  clarity-insights:
+    name: "Audit: Clarity UX & Upptime Correlation"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+          token: ${{ secrets.GH_PAT || github.token }}
+          fetch-depth: 0
+
+      - name: Setup Python & uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Collect Microsoft Clarity Insights
+        env:
+          CLARITY_API_TOKEN: ${{ secrets.CLARITY_API_TOKEN }}
+        run: |
+          if [ "${{ inputs.skip_fetch }}" = "true" ]; then
+            uv run python scripts/collect_clarity_insights.py --skip-fetch
+          else
+            uv run python scripts/collect_clarity_insights.py --profile "${{ inputs.profile || 'auto' }}" --conditional-os
+          fi
+
+      - name: Correlate Clarity, Upptime, Forms & Popularity
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT || github.token }}
+        run: |
+          uv run python scripts/correlate_anomalies.py --repo "${{ github.repository }}"
+
+      - name: Manage Clarity Anomaly Issues
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT || github.token }}
+        run: |
+          if [ -f clarity/anomalies.json ]; then
+            uv run python scripts/manage_clarity_issues.py "${{ github.repository }}"
+          fi
+
+      - name: Add Step Summary
+        if: always()
+        run: |
+          if [ -f clarity/summary.md ]; then
+            cat clarity/summary.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Commit Clarity Telemetry
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add clarity/
+          if git diff --staged --quiet; then
+            echo "No Clarity telemetry changes to commit"
+          else
+            git commit -m "🔍 Update Clarity UX & Anomaly Correlation Report [$(date -u +%Y-%m-%d)]"
+            git pull --rebase
+            git push
+          fi

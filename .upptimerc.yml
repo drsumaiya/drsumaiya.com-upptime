@@ -62,6 +62,8 @@ status-website:
       href: "#broken-links-section"
     - title: Popularity
       href: "#popularity-section"
+    - title: UX Health
+      href: "#ux-health-section"
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
 

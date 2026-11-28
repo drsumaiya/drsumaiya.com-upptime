@@ -34,6 +34,8 @@
   let sentinelData = null;
   let popularityData = null;
   let currentPopularitySiteIndex = 0;
+  let uxHealthData = null;
+  let uxAnomaliesData = null;
 
   const METRIC_CONFIG = {
     performance: {
@@ -200,6 +202,31 @@
       console.warn("Could not fetch page views popularity data:", e);
       popularityData = null;
     }
+  }
+
+  async function fetchUxHealthData() {
+    const base = "https://raw.githubusercontent.com/drsumaiya/drsumaiya.com-upptime/master/clarity";
+    try {
+      const [latestRes, anomaliesRes] = await Promise.all([
+        fetch(`${base}/latest.json`, { cache: "no-store" }),
+        fetch(`${base}/anomalies.json`, { cache: "no-store" })
+      ]);
+      uxHealthData = latestRes.ok ? await latestRes.json() : null;
+      uxAnomaliesData = anomaliesRes.ok ? await anomaliesRes.json() : null;
+    } catch (e) {
+      console.warn("Could not fetch Clarity UX health data:", e);
+      uxHealthData = null;
+      uxAnomaliesData = null;
+    }
+  }
+
+  function escapeHtml(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
   }
 
   function renderGauge(label, score) {
@@ -974,17 +1001,291 @@
     });
   }
 
+  function ensureUxHealthContainer() {
+    let container = document.getElementById("ux-health-container");
+    if (!container) {
+      container = document.createElement("div");
+      container.id = "ux-health-container";
+      container.className = "container";
+      const popContainer = document.getElementById("popularity-container");
+      if (popContainer && popContainer.nextSibling) {
+        popContainer.parentNode.insertBefore(container, popContainer.nextSibling);
+      } else {
+        const footer = document.querySelector("footer");
+        if (footer && footer.parentNode) {
+          footer.parentNode.insertBefore(container, footer);
+        } else {
+          const target = document.querySelector("main") || document.body;
+          target.appendChild(container);
+        }
+      }
+    }
+    return container;
+  }
+
+  function renderUxHealthDashboard() {
+    const container = ensureUxHealthContainer();
+    const primary = uxHealthData && (uxHealthData.primary || (uxHealthData.projects && uxHealthData.projects[0]));
+    if (!primary) {
+      container.innerHTML = "";
+      return;
+    }
+
+    const totals = primary.totals || {};
+    const devices = primary.devices || {};
+    const overallStatus = (uxAnomaliesData && uxAnomaliesData.overall_status) || "healthy";
+    const baselineDays = uxAnomaliesData && typeof uxAnomaliesData.baseline_days === "number" ? uxAnomaliesData.baseline_days : 0;
+    const baselineMode = (uxAnomaliesData && uxAnomaliesData.baseline_mode) || "cold_start_hard_thresholds";
+    const correlations = (uxAnomaliesData && uxAnomaliesData.correlations) || [];
+    const timeHuman = primary.timestamp || "Recently";
+
+    let statusPill = '<span class="sentinel-status-pill sentinel-pill-clean">✅ Real-User UX Healthy</span>';
+    if (overallStatus === "critical") {
+      statusPill = `<span class="sentinel-status-pill sentinel-pill-fault">🚨 ${correlations.length} Critical Correlation(s)</span>`;
+    } else if (overallStatus === "warning") {
+      statusPill = `<span class="sentinel-status-pill ux-pill-warn">⚠️ ${correlations.length || 1} UX/Traffic Warning</span>`;
+    }
+
+    const humanSess = (totals.human_sessions || 0).toLocaleString();
+    const distinctUsers = (totals.project_distinct_users ?? totals.distinct_users ?? 0).toLocaleString();
+    const botSess = (totals.bot_sessions || 0).toLocaleString();
+    const botSharePct = ((totals.bot_share || 0) * 100).toFixed(1);
+    const scriptErrs = totals.script_errors || 0;
+    const deadClicks = totals.dead_clicks || 0;
+    const rageClicks = totals.rage_clicks || 0;
+    const quickbacks = totals.quickback_clicks || 0;
+    const scrollDepth = Number(totals.average_scroll_depth || 0).toFixed(1);
+    const activeTime = Number(totals.average_active_time_sec || 0).toFixed(0);
+
+    let corrHtml = "";
+    if (correlations.length > 0) {
+      corrHtml = correlations.map(c => {
+        const cls = c.severity === "high" ? "ux-correlation-high" : "ux-correlation-medium";
+        const icon = c.severity === "high" ? "🔴" : "🟡";
+        const sigs = (c.signals || []).map(s => `<li>${escapeHtml(s)}</li>`).join("");
+        return `
+          <div class="ux-correlation-card ${cls}">
+            <div style="font-weight: 700; color: var(--psi-text); margin-bottom: 4px;">${icon} ${escapeHtml(c.title)}</div>
+            <div style="font-size: 13px; color: var(--psi-text-muted); margin-bottom: 6px;">${escapeHtml(c.likely_root_cause)}</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 12px; color: var(--psi-text-muted);">${sigs}</ul>
+          </div>
+        `;
+      }).join("");
+    } else {
+      corrHtml = `
+        <div class="sentinel-clean-banner" style="margin-bottom: 16px;">
+          <span style="font-size: 20px;">✨</span>
+          <div>
+            <strong>All Clarity UX &amp; Upptime Signals Correlated Cleanly:</strong> Zero silent frontend breakages, mobile regressions, or bot-induced latency spikes detected (${baselineDays}d baseline: <code>${escapeHtml(baselineMode)}</code>).
+          </div>
+        </div>
+      `;
+    }
+
+    const deviceRows = ["Mobile", "PC", "Tablet"]
+      .filter(k => devices[k])
+      .map(k => {
+        const d = devices[k];
+        return `
+          <tr>
+            <td><strong>${escapeHtml(k)}</strong></td>
+            <td style="text-align: right;">${(d.human_sessions || 0).toLocaleString()}</td>
+            <td style="text-align: right;">${(d.bot_sessions || 0).toLocaleString()}</td>
+            <td style="text-align: right;">${Number(d.dead_click_pct || 0).toFixed(1)}%</td>
+            <td style="text-align: right;">${d.script_errors || 0}</td>
+            <td style="text-align: right;">${Number(d.average_scroll_depth || 0).toFixed(1)}%</td>
+            <td style="text-align: right;">${d.active_time_sec || 0}s</td>
+          </tr>
+        `;
+      }).join("");
+
+    const hotspotRows = (primary.bot_hotspots || []).slice(0, 5).map(h => `
+      <tr>
+        <td><a href="${escapeHtml(h.key)}" target="_blank" rel="noopener" style="color: var(--psi-accent); text-decoration: none;">${escapeHtml(h.key.replace(/^https?:\/\/[^/]+/, "") || "/")}</a></td>
+        <td style="text-align: right; font-weight: 700;">${(h.bot_sessions || 0).toLocaleString()}</td>
+        <td style="text-align: right;">${(h.human_sessions || 0).toLocaleString()}</td>
+        <td style="text-align: right;">${((h.bot_share || 0) * 100).toFixed(0)}%</td>
+      </tr>
+    `).join("");
+
+    const countryRows = (primary.countries || []).slice(0, 6).map(c => `
+      <tr>
+        <td><strong>${escapeHtml(c.key)}</strong></td>
+        <td style="text-align: right;">${(c.human_sessions || 0).toLocaleString()}</td>
+        <td style="text-align: right;">${(c.bot_sessions || 0).toLocaleString()}</td>
+        <td style="text-align: right;">${((c.bot_share || 0) * 100).toFixed(0)}%</td>
+      </tr>
+    `).join("");
+
+    const channelRows = (primary.channels_sources || []).slice(0, 6).map(ch => `
+      <tr>
+        <td><strong>${escapeHtml(ch.key)}</strong></td>
+        <td style="text-align: right;">${(ch.human_sessions || 0).toLocaleString()}</td>
+        <td style="text-align: right;">${Number(ch.dead_click_pct || 0).toFixed(1)}%</td>
+        <td style="text-align: right;">${Number(ch.average_scroll_depth || 0).toFixed(1)}%</td>
+      </tr>
+    `).join("");
+
+    const browserOsRows = (primary.browser_os || []).slice(0, 6).map(b => `
+      <tr>
+        <td><strong>${escapeHtml(b.key)}</strong></td>
+        <td style="text-align: right;">${(b.human_sessions || 0).toLocaleString()}</td>
+        <td style="text-align: right;">${Number(b.dead_click_pct || 0).toFixed(1)}%</td>
+        <td style="text-align: right;">${b.script_errors || 0}</td>
+      </tr>
+    `).join("");
+
+    const extraInsightsHtml = (countryRows || channelRows || browserOsRows) ? `
+      <div class="popularity-tables-grid" style="margin-top: 16px;">
+        <div class="popularity-column">
+          <h3 style="font-size: 15px; font-weight: 700; margin: 0 0 8px 0; color: var(--psi-text);">🌍 Top Countries &amp; Channels</h3>
+          <div class="sentinel-table-wrapper" style="margin-top: 8px;">
+            <table class="sentinel-table">
+              <thead>
+                <tr>
+                  <th>Country</th>
+                  <th style="text-align: right;">Human</th>
+                  <th style="text-align: right;">Bots</th>
+                  <th style="text-align: right;">Bot %</th>
+                </tr>
+              </thead>
+              <tbody>${countryRows || '<tr><td colspan="4">Pending evening full run</td></tr>'}</tbody>
+            </table>
+          </div>
+          ${channelRows ? `
+          <div class="sentinel-table-wrapper" style="margin-top: 12px;">
+            <table class="sentinel-table">
+              <thead>
+                <tr>
+                  <th>Channel / Source</th>
+                  <th style="text-align: right;">Human</th>
+                  <th style="text-align: right;">Dead %</th>
+                  <th style="text-align: right;">Scroll</th>
+                </tr>
+              </thead>
+              <tbody>${channelRows}</tbody>
+            </table>
+          </div>` : ""}
+        </div>
+        <div class="popularity-column">
+          <h3 style="font-size: 15px; font-weight: 700; margin: 0 0 8px 0; color: var(--psi-text);">🌐 Browser × OS Breakdown</h3>
+          <div class="sentinel-table-wrapper" style="margin-top: 8px;">
+            <table class="sentinel-table">
+              <thead>
+                <tr>
+                  <th>Browser / OS</th>
+                  <th style="text-align: right;">Human</th>
+                  <th style="text-align: right;">Dead %</th>
+                  <th style="text-align: right;">JS Err</th>
+                </tr>
+              </thead>
+              <tbody>${browserOsRows || '<tr><td colspan="4">Pending evening full run</td></tr>'}</tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    ` : "";
+
+    container.innerHTML = `
+      <section id="ux-health-section" class="sentinel-section">
+        <div class="sentinel-card">
+          <div class="sentinel-header">
+            <div>
+              <h2 class="sentinel-title">🔍 Real-User UX &amp; Bot Telemetry (${escapeHtml(primary.project_name || "DrSumaiya.com")})</h2>
+              <div class="sentinel-subtitle">Microsoft Clarity real-user friction correlated with Upptime availability &amp; latency • Audited ${escapeHtml(timeHuman)}</div>
+            </div>
+            ${statusPill}
+          </div>
+
+          <div class="sentinel-grid" style="grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));">
+            <div class="sentinel-site-card">
+              <div class="sentinel-site-name">
+                <span>👥 Human Sessions</span>
+                <span style="color: var(--psi-accent); font-weight: 800;">${humanSess}</span>
+              </div>
+              <div class="sentinel-site-meta">${distinctUsers} distinct users (24h)</div>
+            </div>
+            <div class="sentinel-site-card">
+              <div class="sentinel-site-name">
+                <span>🤖 Bot Share</span>
+                <span style="font-weight: 800;">${botSharePct}%</span>
+              </div>
+              <div class="sentinel-site-meta">${botSess} bot sessions vs ${humanSess} human</div>
+            </div>
+            <div class="sentinel-site-card">
+              <div class="sentinel-site-name">
+                <span>⚠️ UX Friction</span>
+                <span style="font-weight: 800; color: ${scriptErrs > 0 ? "#ff4e42" : "#0cce6b"};">${scriptErrs} JS / ${deadClicks} Dead</span>
+              </div>
+              <div class="sentinel-site-meta">${rageClicks} rage clicks • ${quickbacks} quickbacks</div>
+            </div>
+            <div class="sentinel-site-card">
+              <div class="sentinel-site-name">
+                <span>📜 Engagement</span>
+                <span style="font-weight: 800;">${scrollDepth}%</span>
+              </div>
+              <div class="sentinel-site-meta">Avg scroll depth • ${activeTime}s active time</div>
+            </div>
+          </div>
+
+          ${corrHtml}
+
+          <div class="popularity-tables-grid">
+            <div class="popularity-column">
+              <h3 style="font-size: 15px; font-weight: 700; margin: 0 0 8px 0; color: var(--psi-text);">📱 Device Isolation</h3>
+              <div class="sentinel-table-wrapper" style="margin-top: 8px;">
+                <table class="sentinel-table">
+                  <thead>
+                    <tr>
+                      <th>Device</th>
+                      <th style="text-align: right;">Human</th>
+                      <th style="text-align: right;">Bots</th>
+                      <th style="text-align: right;">Dead %</th>
+                      <th style="text-align: right;">JS Err</th>
+                      <th style="text-align: right;">Scroll</th>
+                      <th style="text-align: right;">Active</th>
+                    </tr>
+                  </thead>
+                  <tbody>${deviceRows || '<tr><td colspan="7">No device data</td></tr>'}</tbody>
+                </table>
+              </div>
+            </div>
+            <div class="popularity-column">
+              <h3 style="font-size: 15px; font-weight: 700; margin: 0 0 8px 0; color: var(--psi-text);">🤖 Top Bot-Hit URLs (24h)</h3>
+              <div class="sentinel-table-wrapper" style="margin-top: 8px;">
+                <table class="sentinel-table">
+                  <thead>
+                    <tr>
+                      <th>Path</th>
+                      <th style="text-align: right;">Bots</th>
+                      <th style="text-align: right;">Human</th>
+                      <th style="text-align: right;">Bot %</th>
+                    </tr>
+                  </thead>
+                  <tbody>${hotspotRows || '<tr><td colspan="4">No bot hotspots recorded</td></tr>'}</tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          ${extraInsightsHtml}
+        </div>
+      </section>
+    `;
+  }
+
   async function init() {
     ensureContainer();
     ensureSentinelContainer();
     ensurePopularityContainer();
+    ensureUxHealthContainer();
 
-    // Load latest data, history, sentinel data, and popularity data in parallel
+    // Load latest data, history, sentinel data, popularity data, and Clarity UX data in parallel
     await Promise.all([
       ...SITES.map(fetchSiteData),
       ...SITES.map(fetchSiteHistory),
       fetchSentinelData(),
-      fetchPopularityData()
+      fetchPopularityData(),
+      fetchUxHealthData()
     ]);
 
     // Fallback: If siteData[slug] has 0 performance, but siteHistory[slug] has valid audits, use the latest from history!
@@ -1003,6 +1304,7 @@
     renderDashboard();
     renderSentinelDashboard();
     renderPopularityDashboard();
+    renderUxHealthDashboard();
 
     // Smoothly scroll to hash anchor if present in URL (e.g. #popularity-section)
     function scrollToHash() {
@@ -1048,13 +1350,15 @@
         if (
           !document.getElementById("pagespeed-container") ||
           !document.getElementById("broken-links-container") ||
-          !document.getElementById("popularity-container")
+          !document.getElementById("popularity-container") ||
+          !document.getElementById("ux-health-container")
         ) {
           clearTimeout(debounceTimer);
           debounceTimer = setTimeout(() => {
             renderDashboard();
             renderSentinelDashboard();
             renderPopularityDashboard();
+            renderUxHealthDashboard();
           }, 100);
         }
       });
