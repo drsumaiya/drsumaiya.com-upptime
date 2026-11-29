@@ -1,61 +1,152 @@
 {
-  "last_updated": "2026-11-28T23:38:28.674704+00:00",
+  "last_updated": "2026-11-29T06:13:31.105160+00:00",
   "total_targets": 4,
-  "passed": 1,
-  "failed": 3,
+  "passed": 4,
+  "failed": 0,
   "targets": [
     {
       "id": "drsumaiya-inquiry",
       "name": "DrSumaiya - Consultation Inquiry Form",
       "page_url": "https://drsumaiya.com/inquiry-form/",
-      "overall_status": "FAIL",
-      "failures": [
-        "Page returned HTTP None instead of 200"
-      ],
+      "overall_status": "PASS",
+      "failures": [],
       "checks": {
         "page": {
           "url": "https://drsumaiya.com/inquiry-form/",
-          "status_code": null,
-          "latency_ms": 24117.79,
-          "status": "FAIL",
-          "error": "<urlopen error [Errno 101] Network is unreachable>"
-        }
+          "status_code": 200,
+          "latency_ms": 267.85,
+          "status": "PASS",
+          "error": null
+        },
+        "dom_form": {
+          "status": "PASS",
+          "pattern": "<form\\b[^>]*class=[\"\\'][^\"\\']*nutricareLeadForm[^\"\\']*[\"\\']"
+        },
+        "dom_inputs": {
+          "status": "PASS",
+          "checked": [
+            "name",
+            "phone",
+            "email",
+            "lead_id"
+          ]
+        },
+        "submission_endpoint": {
+          "url": "https://drsumaiya.com/wp-json/nutricare/v1/submit",
+          "method": "OPTIONS",
+          "status_code": 200,
+          "latency_ms": 542.18,
+          "allow_header": "POST",
+          "status": "PASS",
+          "error": null
+        },
+        "assets": [
+          {
+            "url": "https://drsumaiya.com/wp-content/plugins/badgeplugin/assets/css/badge-styles.css",
+            "status_code": 200,
+            "bytes": 1118,
+            "latency_ms": 426.59,
+            "status": "PASS",
+            "error": null
+          },
+          {
+            "url": "https://drsumaiya.com/wp-content/plugins/drsumaiyacoreplugin/assets/css/portal-common.css",
+            "status_code": 200,
+            "bytes": 5598,
+            "latency_ms": 441.13,
+            "status": "PASS",
+            "error": null
+          },
+          {
+            "url": "https://drsumaiya.com/wp-content/plugins/leadformplugin/basic_form_styling.css",
+            "status_code": 200,
+            "bytes": 9796,
+            "latency_ms": 395.56,
+            "status": "PASS",
+            "error": null
+          }
+        ]
       }
     },
     {
       "id": "drsumaiya-booking",
       "name": "DrSumaiya - Patient History Form",
       "page_url": "https://drsumaiya.com/form/",
-      "overall_status": "FAIL",
-      "failures": [
-        "Page returned HTTP None instead of 200"
-      ],
+      "overall_status": "PASS",
+      "failures": [],
       "checks": {
         "page": {
           "url": "https://drsumaiya.com/form/",
-          "status_code": null,
-          "latency_ms": 24011.43,
-          "status": "FAIL",
-          "error": "<urlopen error [Errno 101] Network is unreachable>"
-        }
+          "status_code": 200,
+          "latency_ms": 396.63,
+          "status": "PASS",
+          "error": null
+        },
+        "dom_form": {
+          "status": "PASS",
+          "pattern": "id=[\"\\']formIframe[\"\\']"
+        },
+        "dom_inputs": {
+          "status": "PASS",
+          "checked": []
+        },
+        "iframe_target": {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdOnU6NJUiOTLHouIEhRpnqIUiNV40TfUqFLdtuflvUulLkAg/viewform?embedded=true",
+          "status_code": 200,
+          "latency_ms": 540.48,
+          "disallowed_content_found": null,
+          "status": "PASS",
+          "error": null
+        },
+        "assets": [
+          {
+            "url": "https://drsumaiya.com/wp-content/plugins/leadformplugin/basic_form_styling.css",
+            "status_code": 200,
+            "bytes": 9796,
+            "latency_ms": 155.61,
+            "status": "PASS",
+            "error": null
+          }
+        ]
       }
     },
     {
       "id": "iqs-inquiry",
       "name": "IQS - Admissions & Course Inquiry Form",
       "page_url": "https://iqs.org.in/inquiry/",
-      "overall_status": "FAIL",
-      "failures": [
-        "Page returned HTTP None instead of 200"
-      ],
+      "overall_status": "PASS",
+      "failures": [],
       "checks": {
         "page": {
           "url": "https://iqs.org.in/inquiry/",
-          "status_code": null,
-          "latency_ms": 24103.2,
-          "status": "FAIL",
-          "error": "<urlopen error [Errno 101] Network is unreachable>"
-        }
+          "status_code": 200,
+          "latency_ms": 452.62,
+          "status": "PASS",
+          "error": null
+        },
+        "dom_form": {
+          "status": "PASS",
+          "pattern": "<form\\b[^>]*class=[\"\\'][^\"\\']*iqs-inq-form[^\"\\']*[\"\\']"
+        },
+        "dom_inputs": {
+          "status": "PASS",
+          "checked": [
+            "name",
+            "phone",
+            "email",
+            "lead_id"
+          ]
+        },
+        "submission_endpoint": {
+          "url": "https://iqs.org.in/wp-json/iqs/v1/inquiry",
+          "method": "OPTIONS",
+          "status_code": 200,
+          "latency_ms": 1027.25,
+          "allow_header": "POST",
+          "status": "PASS",
+          "error": null
+        },
+        "assets": []
       }
     },
     {
@@ -68,7 +159,7 @@
         "page": {
           "url": "https://hifz.iqs.org.in/onboarding",
           "status_code": 200,
-          "latency_ms": 268.09,
+          "latency_ms": 281.35,
           "status": "PASS",
           "error": null
         },
@@ -89,7 +180,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/09dt24qk2jal7.js",
             "status_code": 200,
             "bytes": 27821,
-            "latency_ms": 242.77,
+            "latency_ms": 184.15,
             "status": "PASS",
             "error": null
           },
@@ -97,7 +188,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/0cz1d0mv5g_q7.js",
             "status_code": 200,
             "bytes": 112594,
-            "latency_ms": 115.9,
+            "latency_ms": 138.09,
             "status": "PASS",
             "error": null
           },
@@ -105,7 +196,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/0id6aevbwms6i.js",
             "status_code": 200,
             "bytes": 129047,
-            "latency_ms": 189.02,
+            "latency_ms": 119.97,
             "status": "PASS",
             "error": null
           },
@@ -113,7 +204,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/0m8u1mcp360_w.js",
             "status_code": 200,
             "bytes": 28284,
-            "latency_ms": 189.77,
+            "latency_ms": 234.68,
             "status": "PASS",
             "error": null
           },
@@ -121,7 +212,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/0nbjnie27g2st.js",
             "status_code": 200,
             "bytes": 40907,
-            "latency_ms": 166.93,
+            "latency_ms": 249.01,
             "status": "PASS",
             "error": null
           },
@@ -129,7 +220,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/0ts59z7z3lj6i.js",
             "status_code": 200,
             "bytes": 38939,
-            "latency_ms": 146.37,
+            "latency_ms": 169.9,
             "status": "PASS",
             "error": null
           }
