@@ -1,7 +1,7 @@
 {
   "name": "IQS",
   "url": "https://iqs.org.in/",
-  "timestamp": "2026-11-22T13:54:30Z",
+  "timestamp": "2026-11-29T14:53:52Z",
   "auditStatus": "success",
   "mobile": {
     "performance": 98,
@@ -13,7 +13,7 @@
       "largestContentfulPaint": "2.3 s",
       "totalBlockingTime": "0 ms",
       "cumulativeLayoutShift": "0.019",
-      "speedIndex": "1.9 s"
+      "speedIndex": "1.8 s"
     }
   },
   "desktop": {
@@ -23,10 +23,10 @@
     "seo": 100,
     "coreWebVitals": {
       "firstContentfulPaint": "0.3 s",
-      "largestContentfulPaint": "0.6 s",
+      "largestContentfulPaint": "0.5 s",
       "totalBlockingTime": "0 ms",
-      "cumulativeLayoutShift": "0.005",
-      "speedIndex": "0.6 s"
+      "cumulativeLayoutShift": "0.003",
+      "speedIndex": "0.5 s"
     }
   }
 }
