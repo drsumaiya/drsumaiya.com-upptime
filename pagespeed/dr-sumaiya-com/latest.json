@@ -1,32 +1,32 @@
 {
   "name": "DrSumaiya.com",
   "url": "https://drsumaiya.com/",
-  "timestamp": "2026-12-02T00:54:16Z",
+  "timestamp": "2026-12-03T06:02:50Z",
   "auditStatus": "success",
   "mobile": {
-    "performance": 92,
+    "performance": 71,
     "accessibility": 93,
     "bestPractices": 100,
     "seo": 92,
     "coreWebVitals": {
       "firstContentfulPaint": "1.2 s",
       "largestContentfulPaint": "3.1 s",
-      "totalBlockingTime": "140 ms",
-      "cumulativeLayoutShift": "0.033",
-      "speedIndex": "2.8 s"
+      "totalBlockingTime": "50 ms",
+      "cumulativeLayoutShift": "0.617",
+      "speedIndex": "2.1 s"
     }
   },
   "desktop": {
-    "performance": 81,
+    "performance": 98,
     "accessibility": 96,
     "bestPractices": 100,
     "seo": 92,
     "coreWebVitals": {
-      "firstContentfulPaint": "0.4 s",
-      "largestContentfulPaint": "0.8 s",
-      "totalBlockingTime": "50 ms",
-      "cumulativeLayoutShift": "0.383",
-      "speedIndex": "0.9 s"
+      "firstContentfulPaint": "0.3 s",
+      "largestContentfulPaint": "0.3 s",
+      "totalBlockingTime": "120 ms",
+      "cumulativeLayoutShift": "0.017",
+      "speedIndex": "1.1 s"
     }
   }
 }
