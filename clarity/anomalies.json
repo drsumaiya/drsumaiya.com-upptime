@@ -1,24 +1,24 @@
 {
   "date_utc": "2026-12-04",
-  "timestamp": "2026-12-04 02:50:16 UTC",
+  "timestamp": "2026-12-04 21:43:21 UTC",
   "project_id": "dr-sumaiya-com",
   "project_name": "DrSumaiya.com",
   "overall_status": "healthy",
   "baseline_days": 6,
   "baseline_mode": "cold_start_hard_thresholds",
   "summary_metrics": {
-    "human_sessions": 122,
-    "bot_sessions": 190,
-    "distinct_users": 122,
-    "bot_share": 0.609,
-    "bot_to_human_ratio": 1.5574,
-    "script_errors": 0,
-    "dead_clicks": 3,
+    "human_sessions": 189,
+    "bot_sessions": 136,
+    "distinct_users": 190,
+    "bot_share": 0.4185,
+    "bot_to_human_ratio": 0.7196,
+    "script_errors": 5,
+    "dead_clicks": 11,
     "rage_clicks": 0,
-    "quickback_clicks": 0,
+    "quickback_clicks": 2,
     "error_clicks": 0,
-    "average_scroll_depth": 21.17,
-    "average_active_time_sec": 42.68
+    "average_scroll_depth": 17.56,
+    "average_active_time_sec": 18.65
   },
   "z_metrics": {
     "script_error_pct": {
@@ -26,14 +26,14 @@
       "mad": 0.0,
       "z_score": null,
       "sample_days": 6,
-      "current": 0.0
+      "current": 0.53
     },
     "dead_click_pct": {
       "median": 3.535,
       "mad": 0.58,
       "z_score": null,
       "sample_days": 6,
-      "current": 0.82
+      "current": 2.65
     },
     "rage_click_pct": {
       "median": 0.0,
@@ -47,7 +47,7 @@
       "mad": 0.0,
       "z_score": null,
       "sample_days": 6,
-      "current": 0.0
+      "current": 1.06
     },
     "error_click_pct": {
       "median": 0.0,
@@ -61,36 +61,92 @@
       "mad": 1.2,
       "z_score": null,
       "sample_days": 6,
-      "current": 21.17
+      "current": 17.56
     },
     "average_active_time_sec": {
       "median": 26.765,
       "mad": 9.9,
       "z_score": null,
       "sample_days": 6,
-      "current": 42.68
+      "current": 18.65
     },
     "bot_share": {
       "median": 0.527,
       "mad": 0.033,
       "z_score": null,
       "sample_days": 6,
-      "current": 0.609
+      "current": 0.418
     },
     "distinct_users": {
       "median": 160.0,
       "mad": 19.5,
       "z_score": null,
       "sample_days": 6,
-      "current": 122.0
+      "current": 190.0
     }
   },
   "anomalies": [],
   "device_anomalies": [],
   "browser_os_anomalies": [],
-  "bot_countries": [],
+  "bot_countries": [
+    {
+      "key": "China",
+      "human_sessions": 2,
+      "bot_sessions": 59,
+      "distinct_users": 2,
+      "pages_per_session": 1.0,
+      "bot_share": 0.9672,
+      "bot_to_human_ratio": 29.5,
+      "dead_clicks": 0,
+      "dead_click_pct": 0.0,
+      "excessive_scrolls": 0,
+      "excessive_scroll_pct": 0.0,
+      "rage_clicks": 0,
+      "rage_click_pct": 0.0,
+      "quickback_clicks": 0,
+      "quickback_pct": 0.0,
+      "script_errors": 0,
+      "script_error_pct": 0.0,
+      "error_clicks": 0,
+      "error_click_pct": 0.0,
+      "ux_sessions_base": 2,
+      "average_scroll_depth": 9.0,
+      "total_time_sec": 152,
+      "active_time_sec": 0
+    },
+    {
+      "key": "United States",
+      "human_sessions": 35,
+      "bot_sessions": 26,
+      "distinct_users": 35,
+      "pages_per_session": 1.0,
+      "bot_share": 0.4262,
+      "bot_to_human_ratio": 0.7429,
+      "dead_clicks": 0,
+      "dead_click_pct": 0.0,
+      "excessive_scrolls": 0,
+      "excessive_scroll_pct": 0.0,
+      "rage_clicks": 0,
+      "rage_click_pct": 0.0,
+      "quickback_clicks": 0,
+      "quickback_pct": 0.0,
+      "script_errors": 0,
+      "script_error_pct": 0.0,
+      "error_clicks": 0,
+      "error_click_pct": 0.0,
+      "ux_sessions_base": 35,
+      "average_scroll_depth": 14.97,
+      "total_time_sec": 82,
+      "active_time_sec": 24
+    }
+  ],
   "geo_bounce_anomalies": [],
-  "channel_totals": {},
+  "channel_totals": {
+    "Other": 95,
+    "Direct": 51,
+    "OrganicSearch": 32,
+    "Referral": 13
+  },
   "channel_drops": [],
   "url_faults": [],
   "upptime_health": {
@@ -103,8 +159,8 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 372,
-        "time_week_ms": 309,
+        "time_day_ms": 276,
+        "time_week_ms": 290,
         "p95_ms_24h": 372,
         "max_ms_24h": 372,
         "transitions_24h": 0,
@@ -120,10 +176,10 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 252,
-        "time_week_ms": 389,
-        "p95_ms_24h": 252,
-        "max_ms_24h": 252,
+        "time_day_ms": 283,
+        "time_week_ms": 378,
+        "p95_ms_24h": 313,
+        "max_ms_24h": 313,
         "transitions_24h": 0,
         "down_checks_24h": 0,
         "status_issues_24h": 0,
@@ -137,8 +193,8 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 684,
-        "time_week_ms": 435,
+        "time_day_ms": 494,
+        "time_week_ms": 416,
         "p95_ms_24h": 684,
         "max_ms_24h": 684,
         "transitions_24h": 0,
@@ -154,8 +210,8 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 298,
-        "time_week_ms": 472,
+        "time_day_ms": 194,
+        "time_week_ms": 418,
         "p95_ms_24h": 298,
         "max_ms_24h": 298,
         "transitions_24h": 0,
@@ -171,8 +227,8 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 571,
-        "time_week_ms": 511,
+        "time_day_ms": 455,
+        "time_week_ms": 486,
         "p95_ms_24h": 571,
         "max_ms_24h": 571,
         "transitions_24h": 0,
@@ -188,8 +244,8 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 349,
-        "time_week_ms": 269,
+        "time_day_ms": 313,
+        "time_week_ms": 270,
         "p95_ms_24h": 349,
         "max_ms_24h": 349,
         "transitions_24h": 0,
