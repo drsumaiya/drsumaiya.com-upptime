@@ -1,12 +1,12 @@
 ## IQS — [`https://iqs.org.in/`](https://iqs.org.in/)
 
-> Last updated: `2026-12-04T14:11:47Z`
+> Last updated: `2026-12-05T15:01:46Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 98 |
+| Performance | 94 |
 | Accessibility | 91 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -15,10 +15,10 @@
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 1.2 s |
-| Largest Contentful Paint | 2.3 s |
-| Total Blocking Time | 0 ms |
+| Largest Contentful Paint | 3.0 s |
+| Total Blocking Time | 20 ms |
 | Cumulative Layout Shift | 0.019 |
-| Speed Index | 1.2 s |
+| Speed Index | 1.3 s |
 
 ### 🖥️ Desktop
 
@@ -33,9 +33,9 @@
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 0.3 s |
-| Largest Contentful Paint | 0.7 s |
+| Largest Contentful Paint | 0.8 s |
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.003 |
-| Speed Index | 0.5 s |
+| Speed Index | 0.4 s |
 
 ---
