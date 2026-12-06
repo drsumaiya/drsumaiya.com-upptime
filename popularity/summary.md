@@ -1,58 +1,58 @@
 # 📈 Daily Page Views & Content Popularity Report
-*Audit Timestamp: `2026-12-05 09:22:04 UTC` • Automated telemetry via Origin Stats Engine*
+*Audit Timestamp: `2026-12-06 09:03:06 UTC` • Automated telemetry via Origin Stats Engine*
 
 | Monitored Property | Health Status | 24h Views | 7-Day Views | Top Performing Article (24h) |
 | :--- | :---: | :---: | :---: | :--- |
-| **DrSumaiya.com** | 🟢 Live | **63** | 825 | [Boost Your Metabolism Naturally: Understanding and Util...](https://drsumaiya.com/post/neat-vital-for-health/) (4 views) |
-| **IQS** | 🟢 Live | **31** | 489 | [Salat al-Istikhara: How to Perform the Prayer for Guida...](https://iqs.org.in/blog/2025/09/16/salat-al-istikhara-how-to-perform-the-prayer-for-guidance-step-by-step-sunnah-guide/) (12 views) |
+| **DrSumaiya.com** | 🟢 Live | **46** | 776 | [Choosing the Right Rice for Blood Sugar Management: A D...](https://drsumaiya.com/post/choosing-the-right-rice-for-blood-sugar-management-a-dietitian-s-perspective/) (8 views) |
+| **IQS** | 🟢 Live | **29** | 471 | [Salat al-Istikhara: How to Perform the Prayer for Guida...](https://iqs.org.in/blog/2025/09/16/salat-al-istikhara-how-to-perform-the-prayer-for-guidance-step-by-step-sunnah-guide/) (8 views) |
 
 ## 🏆 DrSumaiya.com — Top Performing Content
 
 ### 📝 Top Blog Posts (Last 24 Hours)
 | Rank | Blog Post Title | Views | URL |
 | :---: | :--- | :---: | :--- |
-| **#1** | Boost Your Metabolism Naturally: Understanding and Utilizing Non-Exercise Activity Thermogenesis (NEAT) | **4** | [Read Post](https://drsumaiya.com/post/neat-vital-for-health/) |
-| **#2** | Choosing the Right Rice for Blood Sugar Management: A Dietitian’s Perspective | **4** | [Read Post](https://drsumaiya.com/post/choosing-the-right-rice-for-blood-sugar-management-a-dietitian-s-perspective/) |
-| **#3** | Thai Herbal Inhaler (Hong Thai): Safe Recipe, Real Benefits & Doctors Guide (2026) | **3** | [Read Post](https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/) |
-| **#4** | Diabetes & Periodontal Disease: The Two-Way Inflammatory Link & Clinical Nutrition Guide | **3** | [Read Post](https://drsumaiya.com/post/blood-sugar-control-and-gum-disease-in-diabetes/) |
-| **#5** | 30 Proven Tips to Lose 5 Kg in a Month for Busy Professionals: Indian Diet & Lifestyle Guide (2026) | **3** | [Read Post](https://drsumaiya.com/post/30-proven-tips-to-lose-5-kgs-in-a-month-for-busy-professionals/) |
-| **#6** | Optimum Health Series II: Effects of Glucose Spikes on Human Health | **3** | [Read Post](https://drsumaiya.com/post/optimum-health-series-ii-effects-of-glucose-spikes-on-human-health/) |
-| **#7** | Grade 1 Fatty Liver (NAFLD) Reversal: Clinical Indian Diet Protocol & SGPT/ALT Guide | **2** | [Read Post](https://drsumaiya.com/post/grade-1-fatty-liver-diet-chart-indian-protocol/) |
-| **#8** | The Physiology of Weight Loss: Water Weight, Metabolic Adaptation & Breaking Plateaus | **2** | [Read Post](https://drsumaiya.com/post/your-weight-loss-journey/) |
-| **#9** | The "Sarcopenic Liver" Trap: Why Low Muscle Mass Causes Fatty Liver & Fibrosis (November 2026 Study) | **2** | [Read Post](https://drsumaiya.com/post/sarcopenic-liver-low-muscle-mass-fatty-liver-indian-diet/) |
-| **#10** | Unlock the Power of Greens with Dr. Sumaiya's Green Spin Spinach and Dill Leaves Powder! | **1** | [Read Post](https://drsumaiya.com/post/unlock-the-power-of-greens-with-dr-sumaiyas-green-spin-spinach-and-dill-leaves-powder/) |
+| **#1** | Choosing the Right Rice for Blood Sugar Management: A Dietitian’s Perspective | **8** | [Read Post](https://drsumaiya.com/post/choosing-the-right-rice-for-blood-sugar-management-a-dietitian-s-perspective/) |
+| **#2** | Optimum Health Series II: Effects of Glucose Spikes on Human Health | **6** | [Read Post](https://drsumaiya.com/post/optimum-health-series-ii-effects-of-glucose-spikes-on-human-health/) |
+| **#3** | Top 10 Healthspan Supplements: What Actually Works (Doctors Guide 2026) | **2** | [Read Post](https://drsumaiya.com/post/top-10-supplements-for-enhancing-health-span/) |
+| **#4** | 10 Best Fertility Foods to Boost Egg Quality & Improve Conception Naturally | **2** | [Read Post](https://drsumaiya.com/post/10-foods-to-boost-your-fertility/) |
+| **#5** | PCOS Diet Plan For Insulin Resistance & Weight Loss (2026) | **1** | [Read Post](https://drsumaiya.com/post/the-role-of-weight-loss-and-healthy-lifestyle-in-managing-pcos/) |
+| **#6** | Overcoming the Hard Gainer Challenge: Effective Weight Gain Strategies When Nothing Else Works | **1** | [Read Post](https://drsumaiya.com/post/overcoming-the-hard-gainer-challenge-effective-weight-gain-strategies-when-nothing-else-works/) |
+| **#7** | Free "39 Sweeteners & Hidden Additives" Gut Safety Checklist | **1** | [Read Post](https://drsumaiya.com/post/free-39-sweeteners-hidden-additives-gut-safety-checklist-7b94e/) |
+| **#8** | 10 Best Nuts and Seeds for Health: An Indian Doctor's Clinical Nutrition & Dosing Guide (2026) | **1** | [Read Post](https://drsumaiya.com/post/nuts-and-seeds-natures-tiny-multivitamins/) |
+| **#9** | Fat Loss and Not Weight Loss | **1** | [Read Post](https://drsumaiya.com/post/fat-loss-and-not-weight-loss/) |
+| **#10** | Thai Herbal Inhaler (Hong Thai): Safe Recipe, Real Benefits & Doctors Guide (2026) | **1** | [Read Post](https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/) |
 
 ### 📄 Top Pages & Intake Forms (Last 24 Hours)
 | Rank | Page Title | Views | URL |
 | :---: | :--- | :---: | :--- |
-| **#1** | Dr. Sumaiya Petiwala | Doctor & Dietitian in Bangalore | Nutrition Clinic | **8** | [Visit Page](https://drsumaiya.com/) |
-| **#2** | Home page | **6** | [Visit Page](http://drsumaiya.com/) |
-| **#3** | About Dr. Sumaiya Petiwala | Doctor & Registered Dietitian Bengaluru | **2** | [Visit Page](https://drsumaiya.com/about/) |
-| **#4** | Patient History Form | **1** | [Visit Page](https://drsumaiya.com/form/) |
-| **#5** | Legal Terms & Clinical Governance Hub | **1** | [Visit Page](https://drsumaiya.com/legal/) |
-| **#6** | Contact | **1** | [Visit Page](https://drsumaiya.com/contact/) |
-| **#7** | High-blood-pressure nutrition consultation | **1** | [Visit Page](https://drsumaiya.com/services/hypertension-nutrition-consultation/) |
+| **#1** | Dr. Sumaiya Petiwala | Doctor & Dietitian in Bangalore | Nutrition Clinic | **5** | [Visit Page](https://drsumaiya.com/) |
+| **#2** | Home page | **3** | [Visit Page](http://drsumaiya.com/) |
+| **#3** | Patient History Form | **1** | [Visit Page](https://drsumaiya.com/form/) |
+| **#4** | Blog | **1** | [Visit Page](https://drsumaiya.com/blog/) |
+| **#5** | IBS nutrition consultation | **1** | [Visit Page](https://drsumaiya.com/services/ibs-nutrition-consultation/) |
+| **#6** | Edit Profile | **1** | [Visit Page](https://drsumaiya.com/edit-profile/) |
 
 ## 🏆 IQS — Top Performing Content
 
 ### 📝 Top Blog Posts (Last 24 Hours)
 | Rank | Blog Post Title | Views | URL |
 | :---: | :--- | :---: | :--- |
-| **#1** | Salat al-Istikhara: How to Perform the Prayer for Guidance (Step-by-Step Sunnah Guide) | **12** | [Read Post](https://iqs.org.in/blog/2025/09/16/salat-al-istikhara-how-to-perform-the-prayer-for-guidance-step-by-step-sunnah-guide/) |
-| **#2** | The 33-Year Ramadan Cycle: A Journey Through Seasons | **2** | [Read Post](https://iqs.org.in/blog/2025/03/05/the-33-year-ramadan-cycle-a-journey-through-seasons/) |
-| **#3** | The Islamic Obligation of Niqab: Understanding Face Covering in Islam | **2** | [Read Post](https://iqs.org.in/blog/2025/04/05/the-islamic-obligation-of-niqab-understanding-face-covering-in-islam/) |
-| **#4** | Muslim Ladies Prayer Places in Bengaluru | **2** | [Read Post](https://iqs.org.in/blog/2025/04/03/muslim-ladies-prayer-places-in-bengaluru/) |
-| **#5** | The Ancient Islamic Remedy of Sidr Leaves for Protection Against Black Magic and Evil Eye | **2** | [Read Post](https://iqs.org.in/blog/2023/11/12/the-ancient-islamic-remedy-of-sidr-leaves-for-protection-against-black-magic-and-evil-eye/) |
-| **#6** | Superstitions in Islam: The Meaning of Bad Omens (Tiyarah) & How to Overcome Them | Complete Theological Guide | **2** | [Read Post](https://iqs.org.in/blog/2024/06/07/the-importance-of-avoiding-superstitions-in-islam/) |
-| **#7** | Mutawatir Hadiths: Definition, Conditions, Types & Examples | Complete Islamic Guide | **1** | [Read Post](https://iqs.org.in/blog/2025/04/05/mutawatir-hadiths/) |
-| **#8** | Why Terms Like "Mohammedan" Are Considered Inappropriate in Islamic Discourse | Theological & Historical Guide | **1** | [Read Post](https://iqs.org.in/blog/2025/04/04/why-terms-like-mohammedan-are-considered-inappropriate-in-islamic-discourse/) |
-| **#9** | Full-Time Hifz Program: Complete Quran Memorization with IQS & Hifz Focus™ | **1** | [Read Post](https://iqs.org.in/blog/2024/07/20/full-time-hifz-program/) |
+| **#1** | Salat al-Istikhara: How to Perform the Prayer for Guidance (Step-by-Step Sunnah Guide) | **8** | [Read Post](https://iqs.org.in/blog/2025/09/16/salat-al-istikhara-how-to-perform-the-prayer-for-guidance-step-by-step-sunnah-guide/) |
+| **#2** | Exploring Palindromes in the Quran: A Linguistic Miracle | **3** | [Read Post](https://iqs.org.in/blog/2024/07/05/exploring-palindromes-in-the-quran-a-linguistic-miracle/) |
+| **#3** | The Ancient Islamic Remedy of Sidr Leaves for Protection Against Black Magic and Evil Eye | **3** | [Read Post](https://iqs.org.in/blog/2023/11/12/the-ancient-islamic-remedy-of-sidr-leaves-for-protection-against-black-magic-and-evil-eye/) |
+| **#4** | The Path of the Pious Predecessors: Understanding the Methodology of the Salaf | **2** | [Read Post](https://iqs.org.in/blog/2025/03/28/understanding-salaf/) |
+| **#5** | Lying: A Prohibited Act in Islam | **2** | [Read Post](https://iqs.org.in/blog/2024/06/25/lying-a-prohibited-act-in-islam/) |
+| **#6** | Ultimate Guide to Ruqya: Quranic Healing & Sunnah Practices for Spiritual Protection | **1** | [Read Post](https://iqs.org.in/blog/2025/08/03/ultimate-guide-to-ruqya-quranic-healing-sunnah-practices-for-spiritual-protection/) |
+| **#7** | The Prophet's ﷺ Definition of "Rich" Will Change How You See Your Life. | **1** | [Read Post](https://iqs.org.in/blog/2025/09/02/the-prophets-%ef%b7%ba-definition-of-rich-will-change-how-you-see-your-life/) |
+| **#8** | Unlocking Spiritual Healing: The Power of Ruqyah in Islamic Tradition | **1** | [Read Post](https://iqs.org.in/blog/2023/09/12/unlocking-spiritual-healing-the-power-of-ruqyah-in-islamic-tradition/) |
+| **#9** | The Islamic Obligation of Niqab: Understanding Face Covering in Islam | **1** | [Read Post](https://iqs.org.in/blog/2025/04/05/the-islamic-obligation-of-niqab-understanding-face-covering-in-islam/) |
+| **#10** | Friendship Day in Islam: An Authentic Perspective | **1** | [Read Post](https://iqs.org.in/blog/2025/08/03/friendship-day-in-islam-an-authentic-perspective/) |
 
 ### 📄 Top Pages & Intake Forms (Last 24 Hours)
 | Rank | Page Title | Views | URL |
 | :---: | :--- | :---: | :--- |
-| **#1** | Home - Main | **5** | [Visit Page](https://iqs.org.in/) |
-| **#2** | Islamic Courses | **1** | [Visit Page](https://iqs.org.in/islamic-courses/) |
+| **#1** | Home - Main | **3** | [Visit Page](https://iqs.org.in/) |
+| **#2** | Is it Shirk? A Practical Guide to Identifying and Avoiding Shirk in Islam | **1** | [Visit Page](https://iqs.org.in/is-it-shirk/) |
 
 ---
 *Telemetry gathered automatically via Upptime Content Popularity Engine.*
