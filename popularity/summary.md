@@ -1,35 +1,40 @@
 # 📈 Daily Page Views & Content Popularity Report
-*Audit Timestamp: `2026-12-07 10:04:09 UTC` • Automated telemetry via Origin Stats Engine*
+*Audit Timestamp: `2026-12-08 11:58:50 UTC` • Automated telemetry via Origin Stats Engine*
 
 | Monitored Property | Health Status | 24h Views | 7-Day Views | Top Performing Article (24h) |
 | :--- | :---: | :---: | :---: | :--- |
-| **DrSumaiya.com** | 🟢 Live | **99** | 749 | [Why Indians Are More Vulnerable to Heart Attacks, Diabe...](https://drsumaiya.com/post/why-indians-get-heart-attacks-diabetes-and-fatty-liver-disease/) (16 views) |
-| **IQS** | 🟢 Live | **32** | 465 | [Salat al-Istikhara: How to Perform the Prayer for Guida...](https://iqs.org.in/blog/2025/09/16/salat-al-istikhara-how-to-perform-the-prayer-for-guidance-step-by-step-sunnah-guide/) (9 views) |
+| **DrSumaiya.com** | 🟢 Live | **235** | 954 | [Thai Herbal Inhaler (Hong Thai): Safe Recipe, Real Bene...](https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/) (7 views) |
+| **IQS** | 🟢 Live | **44** | 465 | [Salat al-Istikhara: How to Perform the Prayer for Guida...](https://iqs.org.in/blog/2025/09/16/salat-al-istikhara-how-to-perform-the-prayer-for-guidance-step-by-step-sunnah-guide/) (9 views) |
 
 ## 🏆 DrSumaiya.com — Top Performing Content
 
 ### 📝 Top Blog Posts (Last 24 Hours)
 | Rank | Blog Post Title | Views | URL |
 | :---: | :--- | :---: | :--- |
-| **#1** | Why Indians Are More Vulnerable to Heart Attacks, Diabetes & Fatty Liver (MASLD) | **16** | [Read Post](https://drsumaiya.com/post/why-indians-get-heart-attacks-diabetes-and-fatty-liver-disease/) |
-| **#2** | PCOS Diet Plan For Insulin Resistance & Weight Loss (2026) | **12** | [Read Post](https://drsumaiya.com/post/the-role-of-weight-loss-and-healthy-lifestyle-in-managing-pcos/) |
-| **#3** | Choosing the Right Rice for Blood Sugar Management: A Dietitian’s Perspective | **5** | [Read Post](https://drsumaiya.com/post/choosing-the-right-rice-for-blood-sugar-management-a-dietitian-s-perspective/) |
-| **#4** | Erythritol & "Sugar-Free" Sweeteners in Diabetes: Kidney Risk, eGFR Decline & Safe Swaps (2026) | **2** | [Read Post](https://drsumaiya.com/post/erythritol-sugar-free-sweeteners-diabetes-kidney-risk/) |
-| **#5** | Media Madness: The High cost of Sensationalism of Indian Media: Spinning Stories to Ruin Lives. | **2** | [Read Post](https://drsumaiya.com/post/media-madness-the-high-cost-of-sensationalism-of-indian-media-spinning-stories-to-ruin-lives/) |
-| **#6** | 30 Proven Tips to Lose 5 Kg in a Month for Busy Professionals: Indian Diet & Lifestyle Guide (2026) | **2** | [Read Post](https://drsumaiya.com/post/30-proven-tips-to-lose-5-kgs-in-a-month-for-busy-professionals/) |
-| **#7** | Resistant Starch for Insulin Resistance & Fatty Liver: Dose Targets, HOMA-IR & Meal Plan (2026) | **2** | [Read Post](https://drsumaiya.com/post/resistant-starch-dose-insulin-resistance-fatty-liver-diet/) |
-| **#8** | Top 10 Healthspan Supplements: What Actually Works (Doctors Guide 2026) | **1** | [Read Post](https://drsumaiya.com/post/top-10-supplements-for-enhancing-health-span/) |
-| **#9** | The Batch Cooking Blueprint for Busy Professionals | **1** | [Read Post](https://drsumaiya.com/post/the-batch-cooking-blueprint-for-busy-professionals/) |
-| **#10** | Finding the Best Nutritionist Near You: A Step-by-Step Guide with Dr. Sumaiya NutriCare | **1** | [Read Post](https://drsumaiya.com/post/finding-the-best-nutritionist-near-you-a-step-by-step-guide-with-dr-sumaiya-nutricare/) |
+| **#1** | Thai Herbal Inhaler (Hong Thai): Safe Recipe, Real Benefits & Doctors Guide (2026) | **7** | [Read Post](https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/) |
+| **#2** | Why Indians Are More Vulnerable to Heart Attacks, Diabetes & Fatty Liver (MASLD) | **3** | [Read Post](https://drsumaiya.com/post/why-indians-get-heart-attacks-diabetes-and-fatty-liver-disease/) |
+| **#3** | 10 Best Fertility Foods to Boost Egg Quality & Improve Conception Naturally | **3** | [Read Post](https://drsumaiya.com/post/10-foods-to-boost-your-fertility/) |
+| **#4** | Choosing the Right Rice for Blood Sugar Management: A Dietitian’s Perspective | **3** | [Read Post](https://drsumaiya.com/post/choosing-the-right-rice-for-blood-sugar-management-a-dietitian-s-perspective/) |
+| **#5** | The "Cortisol Belly" Supplement Myth: What Magnesium Glycinate Can (and Absolutely Cannot) Do for Your Stress & Midsection | **2** | [Read Post](https://drsumaiya.com/post/magnesium-glycinate-for-cortisol-and-sleep/) |
+| **#6** | Foods for Quitting Tobacco: Craving Control & Doctors Protocol (2026) | **2** | [Read Post](https://drsumaiya.com/post/functional-foods-for-quitting-tobacco-addiction/) |
+| **#7** | Rain Therapy: The Science of Rainy Day Mood & Doctors Protocol (2026) | **2** | [Read Post](https://drsumaiya.com/post/rain-therapy-the-science-behind-why-rainy-days-boost-your-mood/) |
+| **#8** | The Vital Functions of Iron in Your Body: Deficiency Signs & Doctors Diet Guide (2026) | **2** | [Read Post](https://drsumaiya.com/post/functions-of-iron/) |
+| **#9** | Taking Mounjaro or Ozempic for Fatty Liver? Why High-Fiber Meals Beat Strict Keto (2026) | **2** | [Read Post](https://drsumaiya.com/post/glp1-keto-vs-fiber-fatty-liver-diet-guide/) |
+| **#10** | PCOS Diet Plan For Insulin Resistance & Weight Loss (2026) | **2** | [Read Post](https://drsumaiya.com/post/the-role-of-weight-loss-and-healthy-lifestyle-in-managing-pcos/) |
 
 ### 📄 Top Pages & Intake Forms (Last 24 Hours)
 | Rank | Page Title | Views | URL |
 | :---: | :--- | :---: | :--- |
-| **#1** | Dr. Sumaiya Petiwala | Doctor & Dietitian in Bangalore | Nutrition Clinic | **12** | [Visit Page](https://drsumaiya.com/) |
-| **#2** | Home page | **10** | [Visit Page](http://drsumaiya.com/) |
-| **#3** | Blog | **3** | [Visit Page](https://drsumaiya.com/blog/) |
-| **#4** | Patient History Form | **2** | [Visit Page](https://drsumaiya.com/form/) |
-| **#5** | Plans and Pricing | **1** | [Visit Page](https://drsumaiya.com/plans-pricing/) |
+| **#1** | Dr. Sumaiya Petiwala | Doctor & Dietitian in Bangalore | Nutrition Clinic | **167** | [Visit Page](https://drsumaiya.com/) |
+| **#2** | Weight-management nutrition consultation | **5** | [Visit Page](https://drsumaiya.com/services/weight-management-nutrition-consultation/) |
+| **#3** | Diabetes nutrition consultation | **5** | [Visit Page](https://drsumaiya.com/services/diabetes-nutrition-consultation/) |
+| **#4** | Home page | **4** | [Visit Page](http://drsumaiya.com/) |
+| **#5** | Fatty-liver nutrition consultation | **3** | [Visit Page](https://drsumaiya.com/services/fatty-liver-nutrition-consultation/) |
+| **#6** | Patient History Form | **2** | [Visit Page](https://drsumaiya.com/form/) |
+| **#7** | Contact | **2** | [Visit Page](https://drsumaiya.com/contact/) |
+| **#8** | Plans and Pricing | **2** | [Visit Page](https://drsumaiya.com/plans-pricing/) |
+| **#9** | PERSONALIZED NUTRITION PROTOCOL FOR HEALTH OPTIMIZATION | **1** | [Visit Page](https://drsumaiya.com/personalized-nutrition-protocol-for-health-optimization/) |
+| **#10** | Services | **1** | [Visit Page](https://drsumaiya.com/our-services/) |
 
 ## 🏆 IQS — Top Performing Content
 
@@ -37,24 +42,28 @@
 | Rank | Blog Post Title | Views | URL |
 | :---: | :--- | :---: | :--- |
 | **#1** | Salat al-Istikhara: How to Perform the Prayer for Guidance (Step-by-Step Sunnah Guide) | **9** | [Read Post](https://iqs.org.in/blog/2025/09/16/salat-al-istikhara-how-to-perform-the-prayer-for-guidance-step-by-step-sunnah-guide/) |
-| **#2** | The Islamic Obligation of Niqab: Understanding Face Covering in Islam | **3** | [Read Post](https://iqs.org.in/blog/2025/04/05/the-islamic-obligation-of-niqab-understanding-face-covering-in-islam/) |
-| **#3** | Understanding Halal and Haram in Digital Spaces: A Comprehensive Guide for Muslims | **2** | [Read Post](https://iqs.org.in/blog/2024/06/24/understanding-halal-and-haram-in-digital-spaces-a-comprehensive-guide-for-muslims/) |
-| **#4** | The Ancient Islamic Remedy of Sidr Leaves for Protection Against Black Magic and Evil Eye | **1** | [Read Post](https://iqs.org.in/blog/2023/11/12/the-ancient-islamic-remedy-of-sidr-leaves-for-protection-against-black-magic-and-evil-eye/) |
-| **#5** | The Prohibition of Begging in Light of Quranic and Sunnah Teachings | **1** | [Read Post](https://iqs.org.in/blog/2023/12/03/the-prohibition-of-begging-in-light-of-quranic-and-sunnah-teachings/) |
-| **#6** | Exploring Palindromes in the Quran: A Linguistic Miracle | **1** | [Read Post](https://iqs.org.in/blog/2024/07/05/exploring-palindromes-in-the-quran-a-linguistic-miracle/) |
-| **#7** | Friendship Day in Islam: An Authentic Perspective | **1** | [Read Post](https://iqs.org.in/blog/2025/08/03/friendship-day-in-islam-an-authentic-perspective/) |
-| **#8** | Why You Must Avoid Abbreviations like "Md" or "Mohd" for the Name "Muhammad" | **1** | [Read Post](https://iqs.org.in/blog/2023/12/02/avoid-use-of-abbreviations-like-md-or-mohd-for-the-name-muhammad/) |
-| **#9** | Sisters' Taraweeh Prayer Announcement: Ramadan 2026 Banglore Frasertown and Surrounding Area | **1** | [Read Post](https://iqs.org.in/blog/2026/02/27/sisters-taraweeh-prayer-announcement-ramadan-2026-banglore-frasertown-and-surrounding-area/) |
-| **#10** | Full-Time Hifz Program: Complete Quran Memorization with IQS & Hifz Focus™ | **1** | [Read Post](https://iqs.org.in/blog/2024/07/20/full-time-hifz-program/) |
+| **#2** | The 33-Year Ramadan Cycle: A Journey Through Seasons | **6** | [Read Post](https://iqs.org.in/blog/2025/03/05/the-33-year-ramadan-cycle-a-journey-through-seasons/) |
+| **#3** | The Ancient Islamic Remedy of Sidr Leaves for Protection Against Black Magic and Evil Eye | **1** | [Read Post](https://iqs.org.in/blog/2023/11/12/the-ancient-islamic-remedy-of-sidr-leaves-for-protection-against-black-magic-and-evil-eye/) |
+| **#4** | Marriage and General Counseling Service | **1** | [Read Post](https://iqs.org.in/blog/2024/06/05/marriage-and-general-counseling-service/) |
+| **#5** | Muslim Ladies Prayer Places in Bengaluru | **1** | [Read Post](https://iqs.org.in/blog/2025/04/03/muslim-ladies-prayer-places-in-bengaluru/) |
+| **#6** | The Complete Guide to Tajweed Errors: Lahn Jali vs. Lahn Khafi | **1** | [Read Post](https://iqs.org.in/blog/2026/10/17/tajweed-error-categories-lahn-jali-vs-khafi/) |
+| **#7** | Dargah Worship and Grave Veneration: A Clear Path to Idolatry (Shirk) | Complete Islamic Guide | **1** | [Read Post](https://iqs.org.in/blog/2025/04/28/dargah-worship-a-path-to-idolatry/) |
+| **#8** | The Ideal Daily Hifz Schedule: Structuring Sabaq, Sabqi, and Manzil for Lifelong Retention | **1** | [Read Post](https://iqs.org.in/blog/2026/10/17/ideal-daily-hifz-schedule-sabaq-sabqi-manzil/) |
+| **#9** | Unlocking Spiritual Healing: The Power of Ruqyah in Islamic Tradition | **1** | [Read Post](https://iqs.org.in/blog/2023/09/12/unlocking-spiritual-healing-the-power-of-ruqyah-in-islamic-tradition/) |
+| **#10** | How to Bring Peace & Barakah into Your Home | **1** | [Read Post](https://iqs.org.in/blog/2025/11/30/how-to-bring-peace-barakah-into-your-home/) |
 
 ### 📄 Top Pages & Intake Forms (Last 24 Hours)
 | Rank | Page Title | Views | URL |
 | :---: | :--- | :---: | :--- |
-| **#1** | Home - Main | **4** | [Visit Page](https://iqs.org.in/) |
-| **#2** | Islamic Courses | **2** | [Visit Page](https://iqs.org.in/islamic-courses/) |
-| **#3** | Home page | **1** | [Visit Page](https://iqs.org.in/) |
-| **#4** | Islamic Classes for Sisters in Bangalore | Advanced Studies & Tajweed | IQS | **1** | [Visit Page](https://iqs.org.in/islamic-classes-for-sisters-bangalore/) |
-| **#5** | Admissions & Course Inquiry | Institute of Quran and Sunnah | **1** | [Visit Page](https://iqs.org.in/inquiry/) |
+| **#1** | Home - Main | **6** | [Visit Page](https://iqs.org.in/) |
+| **#2** | Admissions & Course Inquiry | Institute of Quran and Sunnah | **4** | [Visit Page](https://iqs.org.in/inquiry/) |
+| **#3** | Islamic Courses | **3** | [Visit Page](https://iqs.org.in/islamic-courses/) |
+| **#4** | IQS Academic Prospectus & Course Brochure | **2** | [Visit Page](https://iqs.org.in/brochure/) |
+| **#5** | Sharia Ruqyah Consultation & Spiritual Counseling | **1** | [Visit Page](https://iqs.org.in/ruqya/) |
+| **#6** | Courses Offered at Institute of Quran and Sunnah | **1** | [Visit Page](https://iqs.org.in/courses-offered-at-institute-of-quran-and-sunnah/) |
+| **#7** | Hifz Quran Academy Bangalore | Full-Time & Online Memorization | IQS | **1** | [Visit Page](https://iqs.org.in/hifz-quran-bangalore/) |
+| **#8** | Sharia Ruqyah Center Bangalore | Authentic Islamic Spiritual Healing | IQS | **1** | [Visit Page](https://iqs.org.in/ruqyah-bangalore/) |
+| **#9** | Pricing For Counselling Sessions | **1** | [Visit Page](https://iqs.org.in/ruqyah-pricing/) |
 
 ---
 *Telemetry gathered automatically via Upptime Content Popularity Engine.*
