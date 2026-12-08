@@ -1,39 +1,39 @@
 {
   "date_utc": "2026-12-08",
-  "timestamp": "2026-12-08 03:15:27 UTC",
+  "timestamp": "2026-12-08 12:47:27 UTC",
   "project_id": "dr-sumaiya-com",
   "project_name": "DrSumaiya.com",
-  "overall_status": "critical",
+  "overall_status": "healthy",
   "baseline_days": 10,
   "baseline_mode": "robust_z_score",
   "summary_metrics": {
-    "human_sessions": 220,
-    "bot_sessions": 177,
-    "distinct_users": 227,
-    "bot_share": 0.4458,
-    "bot_to_human_ratio": 0.8045,
+    "human_sessions": 178,
+    "bot_sessions": 152,
+    "distinct_users": 178,
+    "bot_share": 0.4606,
+    "bot_to_human_ratio": 0.8539,
     "script_errors": 1,
-    "dead_clicks": 24,
+    "dead_clicks": 21,
     "rage_clicks": 0,
     "quickback_clicks": 0,
     "error_clicks": 0,
-    "average_scroll_depth": 16.26,
-    "average_active_time_sec": 24.09
+    "average_scroll_depth": 21.87,
+    "average_active_time_sec": 23.16
   },
   "z_metrics": {
     "script_error_pct": {
       "median": 0.0,
       "mad": 0.0,
-      "z_score": 0.3,
+      "z_score": 0.38,
       "sample_days": 10,
-      "current": 0.45
+      "current": 0.56
     },
     "dead_click_pct": {
       "median": 3.83,
       "mad": 0.665,
-      "z_score": 0.39,
+      "z_score": 0.03,
       "sample_days": 10,
-      "current": 5.0
+      "current": 3.93
     },
     "rage_click_pct": {
       "median": 0.0,
@@ -59,50 +59,96 @@
     "average_scroll_depth": {
       "median": 18.205,
       "mad": 0.825,
-      "z_score": -0.44,
+      "z_score": 0.82,
       "sample_days": 10,
-      "current": 16.26
+      "current": 21.87
     },
     "average_active_time_sec": {
       "median": 26.48,
       "mad": 6.885,
-      "z_score": -0.23,
+      "z_score": -0.33,
       "sample_days": 10,
-      "current": 24.09
+      "current": 23.16
     },
     "bot_share": {
       "median": 0.488,
       "mad": 0.056,
-      "z_score": -0.52,
+      "z_score": -0.34,
       "sample_days": 10,
-      "current": 0.446
+      "current": 0.461
     },
     "distinct_users": {
       "median": 164.5,
       "mad": 24.0,
-      "z_score": 1.76,
+      "z_score": 0.38,
       "sample_days": 10,
-      "current": 227.0
+      "current": 178.0
     }
   },
   "anomalies": [],
   "device_anomalies": [],
   "browser_os_anomalies": [],
-  "bot_countries": [],
-  "geo_bounce_anomalies": [],
-  "channel_totals": {},
-  "channel_drops": [],
-  "url_faults": [
+  "bot_countries": [
     {
-      "url": "https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/",
-      "critical_funnel": false,
-      "sessions": 10,
-      "script_errors": 1,
+      "key": "China",
+      "human_sessions": 0,
+      "bot_sessions": 81,
+      "distinct_users": 0,
+      "pages_per_session": null,
+      "bot_share": 1.0,
+      "bot_to_human_ratio": 81.0,
       "dead_clicks": 0,
+      "dead_click_pct": 0.0,
+      "excessive_scrolls": 0,
+      "excessive_scroll_pct": 0.0,
+      "rage_clicks": 0,
+      "rage_click_pct": 0.0,
+      "quickback_clicks": 0,
+      "quickback_pct": 0.0,
+      "script_errors": 0,
+      "script_error_pct": 0.0,
       "error_clicks": 0,
-      "rage_clicks": 0
+      "error_click_pct": 0.0,
+      "ux_sessions_base": 0,
+      "average_scroll_depth": 0.0,
+      "total_time_sec": 0,
+      "active_time_sec": 0
+    },
+    {
+      "key": "United States",
+      "human_sessions": 48,
+      "bot_sessions": 25,
+      "distinct_users": 48,
+      "pages_per_session": 1.0,
+      "bot_share": 0.3425,
+      "bot_to_human_ratio": 0.5208,
+      "dead_clicks": 7,
+      "dead_click_pct": 4.17,
+      "excessive_scrolls": 0,
+      "excessive_scroll_pct": 0.0,
+      "rage_clicks": 0,
+      "rage_click_pct": 0.0,
+      "quickback_clicks": 0,
+      "quickback_pct": 0.0,
+      "script_errors": 1,
+      "script_error_pct": 2.08,
+      "error_clicks": 0,
+      "error_click_pct": 0.0,
+      "ux_sessions_base": 48,
+      "average_scroll_depth": 27.92,
+      "total_time_sec": 23,
+      "active_time_sec": 12
     }
   ],
+  "geo_bounce_anomalies": [],
+  "channel_totals": {
+    "Other": 69,
+    "Direct": 54,
+    "OrganicSearch": 45,
+    "Referral": 10
+  },
+  "channel_drops": [],
+  "url_faults": [],
   "upptime_health": {
     "all_up": true,
     "endpoints": [
@@ -113,10 +159,10 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 343,
-        "time_week_ms": 302,
-        "p95_ms_24h": 343,
-        "max_ms_24h": 343,
+        "time_day_ms": 376,
+        "time_week_ms": 311,
+        "p95_ms_24h": 376,
+        "max_ms_24h": 376,
         "transitions_24h": 0,
         "down_checks_24h": 0,
         "status_issues_24h": 0,
@@ -130,10 +176,10 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 249,
-        "time_week_ms": 276,
-        "p95_ms_24h": 249,
-        "max_ms_24h": 249,
+        "time_day_ms": 468,
+        "time_week_ms": 300,
+        "p95_ms_24h": 468,
+        "max_ms_24h": 468,
         "transitions_24h": 0,
         "down_checks_24h": 0,
         "status_issues_24h": 0,
@@ -147,10 +193,10 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 191,
-        "time_week_ms": 273,
-        "p95_ms_24h": 191,
-        "max_ms_24h": 191,
+        "time_day_ms": 418,
+        "time_week_ms": 291,
+        "p95_ms_24h": 418,
+        "max_ms_24h": 418,
         "transitions_24h": 0,
         "down_checks_24h": 0,
         "status_issues_24h": 0,
@@ -164,10 +210,10 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 265,
-        "time_week_ms": 340,
-        "p95_ms_24h": 265,
-        "max_ms_24h": 265,
+        "time_day_ms": 320,
+        "time_week_ms": 338,
+        "p95_ms_24h": 320,
+        "max_ms_24h": 320,
         "transitions_24h": 0,
         "down_checks_24h": 0,
         "status_issues_24h": 0,
@@ -181,10 +227,10 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 278,
-        "time_week_ms": 430,
-        "p95_ms_24h": 278,
-        "max_ms_24h": 278,
+        "time_day_ms": 641,
+        "time_week_ms": 457,
+        "p95_ms_24h": 641,
+        "max_ms_24h": 641,
         "transitions_24h": 0,
         "down_checks_24h": 0,
         "status_issues_24h": 0,
@@ -198,10 +244,10 @@
         "status": "up",
         "uptime_day": "100.00%",
         "uptime_week": "100.00%",
-        "time_day_ms": 118,
-        "time_week_ms": 300,
-        "p95_ms_24h": 118,
-        "max_ms_24h": 118,
+        "time_day_ms": 334,
+        "time_week_ms": 305,
+        "p95_ms_24h": 334,
+        "max_ms_24h": 334,
         "transitions_24h": 0,
         "down_checks_24h": 0,
         "status_issues_24h": 0,
@@ -215,26 +261,9 @@
   "forms_all_pass": true,
   "popularity_context": {
     "available": true,
-    "views_24h": 99,
-    "views_7d": 749,
-    "daily_avg_7d": 107.0
+    "views_24h": 235,
+    "views_7d": 954,
+    "daily_avg_7d": 136.3
   },
-  "correlations": [
-    {
-      "id": "silent-frontend-breakage",
-      "severity": "high",
-      "title": "Silent Frontend / UX Breakage (HTTP 200 OK)",
-      "signals": [
-        "Upptime endpoints operational (6 checked)",
-        "Synthetic forms status: PASS",
-        "Clarity UX anomalies: URL-level funnel faults"
-      ],
-      "likely_root_cause": "Broken WordPress plugin JS, theme asset conflict, or client-side form/button handler failure invisible to HTTP 200 probes.",
-      "recommended_actions": [
-        "Inspect browser console errors on affected URLs listed in clarity/summary.md.",
-        "Review recent WordPress plugin/theme updates and JS minification/defer rules.",
-        "Test /inquiry-form/ and /form/ interactive submission in mobile & desktop browsers."
-      ]
-    }
-  ]
+  "correlations": []
 }
