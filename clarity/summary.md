@@ -1,30 +1,34 @@
 # 🔍 Clarity UX & Upptime Correlation Report — DrSumaiya.com
-*Date: `2026-12-07` • Audited: `2026-12-07 10:57:26 UTC` • Profile: `core` • Status: **🟢 Healthy** • Baseline: `9d` (`robust_z_score`)*
+*Date: `2026-12-08` • Audited: `2026-12-08 03:15:27 UTC` • Profile: `core` • Status: **🔴 Critical** • Baseline: `10d` (`robust_z_score`)*
 
 ## 📊 Daily Real-User & Bot Summary
 | Metric | Value | Baseline Median | Robust Z-Score |
 | :--- | :---: | :---: | :---: |
-| **Human Sessions** | 196 | — | `—` |
-| **Distinct Users (Project)** | 201 | 161.0 | `1.04` |
-| **Bot Sessions** | 151 | — | `—` |
-| **Bot Share (`bots / all`)** | 43.5% | 49.7% | `-0.64` |
-| **Script Errors (`%`)** | 0 (0.00%) | 0.0 | `0.0` |
-| **Dead Clicks (`%`)** | 14 (4.08%) | 3.64 | `0.15` |
+| **Human Sessions** | 220 | — | `—` |
+| **Distinct Users (Project)** | 227 | 164.5 | `1.76` |
+| **Bot Sessions** | 177 | — | `—` |
+| **Bot Share (`bots / all`)** | 44.6% | 48.8% | `-0.52` |
+| **Script Errors (`%`)** | 1 (0.45%) | 0.0 | `0.3` |
+| **Dead Clicks (`%`)** | 24 (5.00%) | 3.83 | `0.39` |
 | **Rage Clicks (`%`)** | 0 (0.00%) | 0.0 | `0.0` |
 | **Quickbacks (`%`)** | 0 (0.00%) | 0.0 | `0.0` |
-| **Avg Scroll Depth** | 15.9% | 18.46 | `-0.56` |
-| **Avg Active Time** | 22.1s | 26.53 | `-0.38` |
+| **Avg Scroll Depth** | 16.3% | 18.205 | `-0.44` |
+| **Avg Active Time** | 24.1s | 26.48 | `-0.23` |
 
 ## 🔗 Cross-Source Correlation Findings
-*No cross-source anomalies or frontend/infra correlations triggered.*
+### 🔴 HIGH: Silent Frontend / UX Breakage (HTTP 200 OK) (`silent-frontend-breakage`)
+- **Likely Root Cause:** Broken WordPress plugin JS, theme asset conflict, or client-side form/button handler failure invisible to HTTP 200 probes.
+- Signal: Upptime endpoints operational (6 checked)
+- Signal: Synthetic forms status: PASS
+- Signal: Clarity UX anomalies: URL-level funnel faults
 
 ## 📱 Device Isolation (Mobile vs PC vs Tablet)
 | Device | Human Sessions | Bot Sessions | Dead Click % | Rage Click % | Script Errors | Scroll Depth | Active Time |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Mobile** | 142 | 88 | 4.93% | 0.00% | 0 | 13.5% | 22s |
-| **PC** | 54 | 62 | 3.70% | 0.00% | 0 | 25.3% | 23s |
-| **Tablet** | 4 | 0 | 0.00% | 0.00% | 0 | 14.0% | 13s |
-| **Other** | 0 | 2 | 0.00% | 0.00% | 0 | 0.0% | 0s |
+| **Mobile** | 163 | 107 | 6.13% | 0.00% | 1 | 16.6% | 31s |
+| **PC** | 62 | 62 | 3.23% | 0.00% | 0 | 16.1% | 7s |
+| **Tablet** | 2 | 0 | 0.00% | 0.00% | 0 | 8.0% | 4s |
+| **Other** | 0 | 7 | 0.00% | 0.00% | 0 | 0.0% | 0s |
 
 ## ⚡ Upptime Infrastructure Context (24h vs 7d)
 | Endpoint | Status | 24h Avg | 7d Avg | 24h p95 | Latency Spike |
@@ -39,11 +43,11 @@
 ## 🤖 Top Bot Traffic Hotspots (24h)
 | URL | Bot Sessions | Human Sessions | Bot Share |
 | :--- | :---: | :---: | :---: |
-| `https://drsumaiya.com/` | **11** | 22 | 33.3% |
-| `https://drsumaiya.com/blog/` | **9** | 7 | 56.2% |
-| `https://drsumaiya.com/post/category/lifestyle-medicine/` | **6** | 2 | 75.0% |
-| `https://drsumaiya.com/post/top-10-supplements-for-enhancing-health-span/` | **4** | 0 | 100.0% |
-| `https://drsumaiya.com/post/12-kitchen-ingredients-to-gain-muscles/` | **4** | 0 | 100.0% |
-| `https://drsumaiya.com/post/why-you-should-eat-the-rainbow-the-surprising-benefits-of-colorful-eating/` | **3** | 0 | 100.0% |
-| `https://drsumaiya.com/about/` | **3** | 0 | 100.0% |
-| `https://drsumaiya.com/post/functional-foods-for-quitting-tobacco-addiction/` | **3** | 2 | 60.0% |
+| `https://drsumaiya.com/` | **21** | 22 | 48.8% |
+| `https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/` | **9** | 10 | 47.4% |
+| `https://drsumaiya.com/blog/` | **6** | 0 | 100.0% |
+| `https://drsumaiya.com/post/functional-foods-for-quitting-tobacco-addiction/` | **5** | 2 | 71.4% |
+| `https://drsumaiya.com/post/the-ultimate-guide-to-mass-gainers-benefits-risks-and-how-to-choose-the-right-one/` | **3** | 0 | 100.0% |
+| `https://drsumaiya.com/post/category/healthy-eating/` | **3** | 0 | 100.0% |
+| `https://drsumaiya.com/post/all-about-air-frying-part-1/` | **3** | 0 | 100.0% |
+| `https://drsumaiya.com/contact/` | **3** | 0 | 100.0% |

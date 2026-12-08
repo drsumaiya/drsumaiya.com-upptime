@@ -1,88 +1,88 @@
 {
-  "date_utc": "2026-12-07",
-  "timestamp": "2026-12-07 10:57:26 UTC",
+  "date_utc": "2026-12-08",
+  "timestamp": "2026-12-08 03:15:27 UTC",
   "project_id": "dr-sumaiya-com",
   "project_name": "DrSumaiya.com",
-  "overall_status": "healthy",
-  "baseline_days": 9,
+  "overall_status": "critical",
+  "baseline_days": 10,
   "baseline_mode": "robust_z_score",
   "summary_metrics": {
-    "human_sessions": 196,
-    "bot_sessions": 151,
-    "distinct_users": 201,
-    "bot_share": 0.4352,
-    "bot_to_human_ratio": 0.7704,
-    "script_errors": 0,
-    "dead_clicks": 14,
+    "human_sessions": 220,
+    "bot_sessions": 177,
+    "distinct_users": 227,
+    "bot_share": 0.4458,
+    "bot_to_human_ratio": 0.8045,
+    "script_errors": 1,
+    "dead_clicks": 24,
     "rage_clicks": 0,
     "quickback_clicks": 0,
     "error_clicks": 0,
-    "average_scroll_depth": 15.95,
-    "average_active_time_sec": 22.07
+    "average_scroll_depth": 16.26,
+    "average_active_time_sec": 24.09
   },
   "z_metrics": {
     "script_error_pct": {
       "median": 0.0,
       "mad": 0.0,
-      "z_score": 0.0,
-      "sample_days": 9,
-      "current": 0.0
+      "z_score": 0.3,
+      "sample_days": 10,
+      "current": 0.45
     },
     "dead_click_pct": {
-      "median": 3.64,
-      "mad": 0.78,
-      "z_score": 0.15,
-      "sample_days": 9,
-      "current": 4.08
+      "median": 3.83,
+      "mad": 0.665,
+      "z_score": 0.39,
+      "sample_days": 10,
+      "current": 5.0
     },
     "rage_click_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 9,
+      "sample_days": 10,
       "current": 0.0
     },
     "quickback_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 9,
+      "sample_days": 10,
       "current": 0.0
     },
     "error_click_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 9,
+      "sample_days": 10,
       "current": 0.0
     },
     "average_scroll_depth": {
-      "median": 18.46,
-      "mad": 0.9,
-      "z_score": -0.56,
-      "sample_days": 9,
-      "current": 15.95
+      "median": 18.205,
+      "mad": 0.825,
+      "z_score": -0.44,
+      "sample_days": 10,
+      "current": 16.26
     },
     "average_active_time_sec": {
-      "median": 26.53,
-      "mad": 7.88,
-      "z_score": -0.38,
-      "sample_days": 9,
-      "current": 22.07
+      "median": 26.48,
+      "mad": 6.885,
+      "z_score": -0.23,
+      "sample_days": 10,
+      "current": 24.09
     },
     "bot_share": {
-      "median": 0.497,
-      "mad": 0.066,
-      "z_score": -0.64,
-      "sample_days": 9,
-      "current": 0.435
+      "median": 0.488,
+      "mad": 0.056,
+      "z_score": -0.52,
+      "sample_days": 10,
+      "current": 0.446
     },
     "distinct_users": {
-      "median": 161.0,
-      "mad": 26.0,
-      "z_score": 1.04,
-      "sample_days": 9,
-      "current": 201.0
+      "median": 164.5,
+      "mad": 24.0,
+      "z_score": 1.76,
+      "sample_days": 10,
+      "current": 227.0
     }
   },
   "anomalies": [],
@@ -92,7 +92,17 @@
   "geo_bounce_anomalies": [],
   "channel_totals": {},
   "channel_drops": [],
-  "url_faults": [],
+  "url_faults": [
+    {
+      "url": "https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/",
+      "critical_funnel": false,
+      "sessions": 10,
+      "script_errors": 1,
+      "dead_clicks": 0,
+      "error_clicks": 0,
+      "rage_clicks": 0
+    }
+  ],
   "upptime_health": {
     "all_up": true,
     "endpoints": [
@@ -209,5 +219,22 @@
     "views_7d": 749,
     "daily_avg_7d": 107.0
   },
-  "correlations": []
+  "correlations": [
+    {
+      "id": "silent-frontend-breakage",
+      "severity": "high",
+      "title": "Silent Frontend / UX Breakage (HTTP 200 OK)",
+      "signals": [
+        "Upptime endpoints operational (6 checked)",
+        "Synthetic forms status: PASS",
+        "Clarity UX anomalies: URL-level funnel faults"
+      ],
+      "likely_root_cause": "Broken WordPress plugin JS, theme asset conflict, or client-side form/button handler failure invisible to HTTP 200 probes.",
+      "recommended_actions": [
+        "Inspect browser console errors on affected URLs listed in clarity/summary.md.",
+        "Review recent WordPress plugin/theme updates and JS minification/defer rules.",
+        "Test /inquiry-form/ and /form/ interactive submission in mobile & desktop browsers."
+      ]
+    }
+  ]
 }
