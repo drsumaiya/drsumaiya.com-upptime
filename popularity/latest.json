@@ -1,35 +1,21 @@
 {
-  "timestamp": "2026-12-08 11:58:50 UTC",
+  "timestamp": "2026-12-09 13:02:44 UTC",
   "sites": [
     {
       "name": "DrSumaiya.com",
       "slug": "dr-sumaiya-com",
       "domain": "https://drsumaiya.com",
       "status": "online",
-      "timestamp": "2026-12-08 11:58:50 UTC",
-      "views_24h": 235,
-      "views_7d": 954,
+      "timestamp": "2026-12-09 13:02:44 UTC",
+      "views_24h": 55,
+      "views_7d": 930,
       "pages_24h": [
         {
           "post_id": 1373,
           "title": "Dr. Sumaiya Petiwala | Doctor & Dietitian in Bangalore | Nutrition Clinic",
           "url": "https://drsumaiya.com/",
           "type": "page",
-          "views": 167
-        },
-        {
-          "post_id": 5018,
-          "title": "Weight-management nutrition consultation",
-          "url": "https://drsumaiya.com/services/weight-management-nutrition-consultation/",
-          "type": "page",
-          "views": 5
-        },
-        {
-          "post_id": 5014,
-          "title": "Diabetes nutrition consultation",
-          "url": "https://drsumaiya.com/services/diabetes-nutrition-consultation/",
-          "type": "page",
-          "views": 5
+          "views": 8
         },
         {
           "post_id": 0,
@@ -39,13 +25,6 @@
           "views": 4
         },
         {
-          "post_id": 5016,
-          "title": "Fatty-liver nutrition consultation",
-          "url": "https://drsumaiya.com/services/fatty-liver-nutrition-consultation/",
-          "type": "page",
-          "views": 3
-        },
-        {
           "post_id": 1839,
           "title": "Patient History Form",
           "url": "https://drsumaiya.com/form/",
@@ -53,9 +32,9 @@
           "views": 2
         },
         {
-          "post_id": 1402,
-          "title": "Contact",
-          "url": "https://drsumaiya.com/contact/",
+          "post_id": 5015,
+          "title": "PCOS nutrition consultation",
+          "url": "https://drsumaiya.com/services/pcos-nutrition-consultation/",
           "type": "page",
           "views": 2
         },
@@ -67,109 +46,74 @@
           "views": 2
         },
         {
-          "post_id": 3876,
-          "title": "PERSONALIZED NUTRITION PROTOCOL FOR HEALTH OPTIMIZATION",
-          "url": "https://drsumaiya.com/personalized-nutrition-protocol-for-health-optimization/",
+          "post_id": 1399,
+          "title": "About Dr. Sumaiya Petiwala | Doctor & Registered Dietitian Bengaluru",
+          "url": "https://drsumaiya.com/about/",
           "type": "page",
           "views": 1
         },
         {
-          "post_id": 2072,
-          "title": "Services",
-          "url": "https://drsumaiya.com/our-services/",
-          "type": "page",
-          "views": 1
-        },
-        {
-          "post_id": 5019,
-          "title": "IBS nutrition consultation",
-          "url": "https://drsumaiya.com/services/ibs-nutrition-consultation/",
-          "type": "page",
-          "views": 1
-        },
-        {
-          "post_id": 4125,
-          "title": "BMI REFERENCE TABLE",
-          "url": "https://drsumaiya.com/bmi-reference-table/",
+          "post_id": 1402,
+          "title": "Contact",
+          "url": "https://drsumaiya.com/contact/",
           "type": "page",
           "views": 1
         }
       ],
       "posts_24h": [
         {
-          "post_id": 4081,
-          "title": "Thai Herbal Inhaler (Hong Thai): Safe Recipe, Real Benefits & Doctors Guide (2026)",
-          "url": "https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/",
+          "post_id": 5053,
+          "title": "The \"Cortisol Belly\" Supplement Myth: What Magnesium Glycinate Can (and Absolutely Cannot) Do for Your Stress & Midsection",
+          "url": "https://drsumaiya.com/post/magnesium-glycinate-for-cortisol-and-sleep/",
           "type": "post",
-          "views": 7
+          "views": 4
         },
         {
-          "post_id": 1677,
-          "title": "Why Indians Are More Vulnerable to Heart Attacks, Diabetes & Fatty Liver (MASLD)",
-          "url": "https://drsumaiya.com/post/why-indians-get-heart-attacks-diabetes-and-fatty-liver-disease/",
+          "post_id": 1723,
+          "title": "30 Proven Tips to Lose 5 Kg in a Month for Busy Professionals: Indian Diet & Lifestyle Guide (2026)",
+          "url": "https://drsumaiya.com/post/30-proven-tips-to-lose-5-kgs-in-a-month-for-busy-professionals/",
           "type": "post",
-          "views": 3
+          "views": 2
         },
         {
-          "post_id": 4039,
-          "title": "10 Best Fertility Foods to Boost Egg Quality & Improve Conception Naturally",
-          "url": "https://drsumaiya.com/post/10-foods-to-boost-your-fertility/",
+          "post_id": 4053,
+          "title": "Monthly Grocery Costs in Bangalore: How to Eat Nutritiously on Any Budget (2026 Guide)",
+          "url": "https://drsumaiya.com/post/monthly-grocery-costs-in-bangalore-how-to-eat-nutritiously-on-any-budget-in-2025/",
           "type": "post",
-          "views": 3
+          "views": 2
+        },
+        {
+          "post_id": 1589,
+          "title": "How to Maximize Results with a Registered Dietitian in India: Clinical Weight Loss Guide (2026)",
+          "url": "https://drsumaiya.com/post/maximizing-the-benefits-of-your-weight-loss-package-with-a-registered-dietitian/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 1591,
+          "title": "Green Chili vs. Red Chili in Indian Cooking: Clinical Nutrition, Capsaicin & Gut Health Guide",
+          "url": "https://drsumaiya.com/post/chillies/",
+          "type": "post",
+          "views": 2
         },
         {
           "post_id": 1866,
           "title": "Choosing the Right Rice for Blood Sugar Management: A Dietitian\u2019s Perspective",
           "url": "https://drsumaiya.com/post/choosing-the-right-rice-for-blood-sugar-management-a-dietitian-s-perspective/",
           "type": "post",
-          "views": 3
+          "views": 2
         },
         {
-          "post_id": 5053,
-          "title": "The \"Cortisol Belly\" Supplement Myth: What Magnesium Glycinate Can (and Absolutely Cannot) Do for Your Stress & Midsection",
-          "url": "https://drsumaiya.com/post/magnesium-glycinate-for-cortisol-and-sleep/",
+          "post_id": 4344,
+          "title": "7 Types of Stool: Bristol Stool Chart Explained by a Doctor (2026)",
+          "url": "https://drsumaiya.com/post/7-types-of-stool-and-what-each-one-says-about-your-gut/",
           "type": "post",
           "views": 2
         },
         {
-          "post_id": 1679,
-          "title": "Foods for Quitting Tobacco: Craving Control & Doctors Protocol (2026)",
-          "url": "https://drsumaiya.com/post/functional-foods-for-quitting-tobacco-addiction/",
-          "type": "post",
-          "views": 2
-        },
-        {
-          "post_id": 3863,
-          "title": "Rain Therapy: The Science of Rainy Day Mood & Doctors Protocol (2026)",
-          "url": "https://drsumaiya.com/post/rain-therapy-the-science-behind-why-rainy-days-boost-your-mood/",
-          "type": "post",
-          "views": 2
-        },
-        {
-          "post_id": 1630,
-          "title": "The Vital Functions of Iron in Your Body: Deficiency Signs & Doctors Diet Guide (2026)",
-          "url": "https://drsumaiya.com/post/functions-of-iron/",
-          "type": "post",
-          "views": 2
-        },
-        {
-          "post_id": 5352,
-          "title": "Taking Mounjaro or Ozempic for Fatty Liver? Why High-Fiber Meals Beat Strict Keto (2026)",
-          "url": "https://drsumaiya.com/post/glp1-keto-vs-fiber-fatty-liver-diet-guide/",
-          "type": "post",
-          "views": 2
-        },
-        {
-          "post_id": 1641,
-          "title": "PCOS Diet Plan For Insulin Resistance & Weight Loss (2026)",
-          "url": "https://drsumaiya.com/post/the-role-of-weight-loss-and-healthy-lifestyle-in-managing-pcos/",
-          "type": "post",
-          "views": 2
-        },
-        {
-          "post_id": 3906,
-          "title": "Flower Power: 10 Floral Ingredients That Beautify and Heal Skin",
-          "url": "https://drsumaiya.com/post/flower-power-10-floral-ingredients-that-beautify-and-heal-skin/",
+          "post_id": 1616,
+          "title": "Choosing the Right Cereals & Millets for Blood Sugar: A Dietitian\u2019s Guide",
+          "url": "https://drsumaiya.com/post/choosing-the-right-cereals-for-blood-sugar-management-a-dietitians-perspective/",
           "type": "post",
           "views": 1
         },
@@ -181,23 +125,114 @@
           "views": 1
         },
         {
-          "post_id": 4715,
-          "title": "CoQ10: Clinical Benefits, Ubiquinol vs. Ubiquinone, Dosing & Safety Guide",
-          "url": "https://drsumaiya.com/post/coq10-benefits-best-forms-dosing-and-side-effects/",
+          "post_id": 1625,
+          "title": "Top 10 Healthspan Supplements: What Actually Works (Doctors Guide 2026)",
+          "url": "https://drsumaiya.com/post/top-10-supplements-for-enhancing-health-span/",
           "type": "post",
           "views": 1
         },
         {
-          "post_id": 5032,
-          "title": "10 Best Nuts and Seeds for Health: An Indian Doctor's Clinical Nutrition & Dosing Guide (2026)",
-          "url": "https://drsumaiya.com/post/nuts-and-seeds-natures-tiny-multivitamins/",
+          "post_id": 2282,
+          "title": "Tailored Nutrition for Ramadan: Dr. Sumaiya's Expert Tips",
+          "url": "https://drsumaiya.com/post/tailored-nutrition-for-ramadan-dr-sumaiyas-expert-tips/",
           "type": "post",
           "views": 1
         },
         {
-          "post_id": 1650,
-          "title": "Is Air Frying Healthy in India? Clinical Benefits, Acrylamide Risks & Doctors Guide (2026)",
-          "url": "https://drsumaiya.com/post/all-about-air-frying-part-1/",
+          "post_id": 4961,
+          "title": "The \"Sugar-Free\" Mithai Trap: How to Protect Your Blood Sugar, Gut, and HbA1c From Navratri to Diwali",
+          "url": "https://drsumaiya.com/post/diwali-diabetes-diet-and-blood-sugar-control/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 1687,
+          "title": "How Registered Dietitians Are Filling the Nutrition Knowledge Gap in Healthcare",
+          "url": "https://drsumaiya.com/post/how-registered-dietitians-are-filling-the-nutrition-knowledge-gap-in-healthcare/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 3732,
+          "title": "Meal Sequencing for Blood Sugar & Digestion: The Clinical Eating Order Guide",
+          "url": "https://drsumaiya.com/post/meal-sequencing-the-smart-way-to-eat-for-better-blood-sugar-control-digestion-and-satiety/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 4963,
+          "title": "TSH \"Normal\" But Still Bloated & Exhausted? The Hidden Thyroid-SIBO Connection Sabotaging Your Gut and Medication",
+          "url": "https://drsumaiya.com/post/hypothyroidism-bloating-and-gut-health/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 1721,
+          "title": "Why You Should Eat the Rainbow: The Surprising Benefits of Colorful Eating",
+          "url": "https://drsumaiya.com/post/why-you-should-eat-the-rainbow-the-surprising-benefits-of-colorful-eating/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 3964,
+          "title": "Overcoming the Hard Gainer Challenge: Effective Weight Gain Strategies When Nothing Else Works",
+          "url": "https://drsumaiya.com/post/overcoming-the-hard-gainer-challenge-effective-weight-gain-strategies-when-nothing-else-works/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 4020,
+          "title": "Top 20 Best Dietitians & Nutritionists in Bangalore (2026 Guide)",
+          "url": "https://drsumaiya.com/post/best-dietitians-nutritionists-in-bangalore/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 1586,
+          "title": "15 High-GI Indian Foods That Spike Blood Sugar: Doctor-Reviewed Swaps (2026)",
+          "url": "https://drsumaiya.com/post/foods-that-spike-blood-glucose-what-to-avoid-for-better-health/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 1727,
+          "title": "Breastfeeding Guidelines for New Moms: Latch, Supply & Diet",
+          "url": "https://drsumaiya.com/post/breastfeeding-guidelines-for-new-moms/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 5152,
+          "title": "Normal BMI But High Belly Fat? Why the Body Roundness Index (BRI) & GGT Catch Hidden Fatty Liver",
+          "url": "https://drsumaiya.com/post/body-roundness-index-bri-visceral-fat-fatty-liver-india/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 4081,
+          "title": "Thai Herbal Inhaler (Hong Thai): Safe Recipe, Real Benefits & Doctors Guide (2026)",
+          "url": "https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 5160,
+          "title": "Resistant Starch for Insulin Resistance & Fatty Liver: Dose Targets, HOMA-IR & Meal Plan (2026)",
+          "url": "https://drsumaiya.com/post/resistant-starch-dose-insulin-resistance-fatty-liver-diet/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 4323,
+          "title": "Scientific Analysis of Postpartum and Newborn Massage (Malish): Pros, Cons & Precautions",
+          "url": "https://drsumaiya.com/post/scientific-analysis-of-postpartum-and-newborn-massage-malish-pros-cons-precautions/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 5297,
+          "title": "IVF-Specific Nutrition: A Guide to Optimizing Your Diet for a Successful Pregnancy",
+          "url": "https://drsumaiya.com/post/ivf-specific-nutrition-a-guide-to-optimizing-your-diet-for-a-successful-pregnancy/",
           "type": "post",
           "views": 1
         },
@@ -205,55 +240,6 @@
           "post_id": 1615,
           "title": "The Physiology of Weight Loss: Water Weight, Metabolic Adaptation & Breaking Plateaus",
           "url": "https://drsumaiya.com/post/your-weight-loss-journey/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 1723,
-          "title": "30 Proven Tips to Lose 5 Kg in a Month for Busy Professionals: Indian Diet & Lifestyle Guide (2026)",
-          "url": "https://drsumaiya.com/post/30-proven-tips-to-lose-5-kgs-in-a-month-for-busy-professionals/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 5075,
-          "title": "Suddenly Intolerant to Dairy, Wheat & Nuts? New October 2026 Research Shows Missing Gut Bacteria\u2014Not Just the Food\u2014May Be to Blame",
-          "url": "https://drsumaiya.com/post/gut-bacteria-deficiency-and-food-intolerance/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 1726,
-          "title": "Keto vs Paleo vs Vegan in India: Pros, Cons & Doctors Diet Guide (2026)",
-          "url": "https://drsumaiya.com/post/the-pros-and-cons-of-popular-diets-keto-paleo-vegan-and-more/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 5311,
-          "title": "IBS Bloating & Belly Fat: Why Cutting Foods Isn't Enough to Heal Your Gut (2026)",
-          "url": "https://drsumaiya.com/post/ibs-bloating-leaky-gut-belly-fat-diet-guide/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 1636,
-          "title": "Mouth Ulcers Treatment & Diet: Nutrient Deficiencies, Indian Foods & Doctors Protocol (2026)",
-          "url": "https://drsumaiya.com/post/mouth-ulcers-causes-and-management/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 4672,
-          "title": "Frozen Food vs. Fresh: Which Is More Nutritious? A Clinical Dietitian's Guide",
-          "url": "https://drsumaiya.com/post/frozen-food-vs-fresh-nutrition/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 1645,
-          "title": "Sustainable Diets: How Recycling and Food Choices Impact Our Planet and Health",
-          "url": "https://drsumaiya.com/post/sustainable-diets-how-recycling-and-food-choices-impact-our-planet-and-health/",
           "type": "post",
           "views": 1
         }
@@ -264,28 +250,7 @@
           "title": "Dr. Sumaiya Petiwala | Doctor & Dietitian in Bangalore | Nutrition Clinic",
           "url": "https://drsumaiya.com/",
           "type": "page",
-          "views": 167
-        },
-        {
-          "post_id": 4081,
-          "title": "Thai Herbal Inhaler (Hong Thai): Safe Recipe, Real Benefits & Doctors Guide (2026)",
-          "url": "https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/",
-          "type": "post",
-          "views": 7
-        },
-        {
-          "post_id": 5018,
-          "title": "Weight-management nutrition consultation",
-          "url": "https://drsumaiya.com/services/weight-management-nutrition-consultation/",
-          "type": "page",
-          "views": 5
-        },
-        {
-          "post_id": 5014,
-          "title": "Diabetes nutrition consultation",
-          "url": "https://drsumaiya.com/services/diabetes-nutrition-consultation/",
-          "type": "page",
-          "views": 5
+          "views": 8
         },
         {
           "post_id": 0,
@@ -295,32 +260,11 @@
           "views": 4
         },
         {
-          "post_id": 1677,
-          "title": "Why Indians Are More Vulnerable to Heart Attacks, Diabetes & Fatty Liver (MASLD)",
-          "url": "https://drsumaiya.com/post/why-indians-get-heart-attacks-diabetes-and-fatty-liver-disease/",
+          "post_id": 5053,
+          "title": "The \"Cortisol Belly\" Supplement Myth: What Magnesium Glycinate Can (and Absolutely Cannot) Do for Your Stress & Midsection",
+          "url": "https://drsumaiya.com/post/magnesium-glycinate-for-cortisol-and-sleep/",
           "type": "post",
-          "views": 3
-        },
-        {
-          "post_id": 4039,
-          "title": "10 Best Fertility Foods to Boost Egg Quality & Improve Conception Naturally",
-          "url": "https://drsumaiya.com/post/10-foods-to-boost-your-fertility/",
-          "type": "post",
-          "views": 3
-        },
-        {
-          "post_id": 1866,
-          "title": "Choosing the Right Rice for Blood Sugar Management: A Dietitian\u2019s Perspective",
-          "url": "https://drsumaiya.com/post/choosing-the-right-rice-for-blood-sugar-management-a-dietitian-s-perspective/",
-          "type": "post",
-          "views": 3
-        },
-        {
-          "post_id": 5016,
-          "title": "Fatty-liver nutrition consultation",
-          "url": "https://drsumaiya.com/services/fatty-liver-nutrition-consultation/",
-          "type": "page",
-          "views": 3
+          "views": 4
         },
         {
           "post_id": 1839,
@@ -330,51 +274,44 @@
           "views": 2
         },
         {
-          "post_id": 5053,
-          "title": "The \"Cortisol Belly\" Supplement Myth: What Magnesium Glycinate Can (and Absolutely Cannot) Do for Your Stress & Midsection",
-          "url": "https://drsumaiya.com/post/magnesium-glycinate-for-cortisol-and-sleep/",
-          "type": "post",
-          "views": 2
-        },
-        {
-          "post_id": 1679,
-          "title": "Foods for Quitting Tobacco: Craving Control & Doctors Protocol (2026)",
-          "url": "https://drsumaiya.com/post/functional-foods-for-quitting-tobacco-addiction/",
-          "type": "post",
-          "views": 2
-        },
-        {
-          "post_id": 3863,
-          "title": "Rain Therapy: The Science of Rainy Day Mood & Doctors Protocol (2026)",
-          "url": "https://drsumaiya.com/post/rain-therapy-the-science-behind-why-rainy-days-boost-your-mood/",
-          "type": "post",
-          "views": 2
-        },
-        {
-          "post_id": 1402,
-          "title": "Contact",
-          "url": "https://drsumaiya.com/contact/",
+          "post_id": 5015,
+          "title": "PCOS nutrition consultation",
+          "url": "https://drsumaiya.com/services/pcos-nutrition-consultation/",
           "type": "page",
           "views": 2
         },
         {
-          "post_id": 1630,
-          "title": "The Vital Functions of Iron in Your Body: Deficiency Signs & Doctors Diet Guide (2026)",
-          "url": "https://drsumaiya.com/post/functions-of-iron/",
+          "post_id": 1723,
+          "title": "30 Proven Tips to Lose 5 Kg in a Month for Busy Professionals: Indian Diet & Lifestyle Guide (2026)",
+          "url": "https://drsumaiya.com/post/30-proven-tips-to-lose-5-kgs-in-a-month-for-busy-professionals/",
           "type": "post",
           "views": 2
         },
         {
-          "post_id": 5352,
-          "title": "Taking Mounjaro or Ozempic for Fatty Liver? Why High-Fiber Meals Beat Strict Keto (2026)",
-          "url": "https://drsumaiya.com/post/glp1-keto-vs-fiber-fatty-liver-diet-guide/",
+          "post_id": 4053,
+          "title": "Monthly Grocery Costs in Bangalore: How to Eat Nutritiously on Any Budget (2026 Guide)",
+          "url": "https://drsumaiya.com/post/monthly-grocery-costs-in-bangalore-how-to-eat-nutritiously-on-any-budget-in-2025/",
           "type": "post",
           "views": 2
         },
         {
-          "post_id": 1641,
-          "title": "PCOS Diet Plan For Insulin Resistance & Weight Loss (2026)",
-          "url": "https://drsumaiya.com/post/the-role-of-weight-loss-and-healthy-lifestyle-in-managing-pcos/",
+          "post_id": 1589,
+          "title": "How to Maximize Results with a Registered Dietitian in India: Clinical Weight Loss Guide (2026)",
+          "url": "https://drsumaiya.com/post/maximizing-the-benefits-of-your-weight-loss-package-with-a-registered-dietitian/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 1591,
+          "title": "Green Chili vs. Red Chili in Indian Cooking: Clinical Nutrition, Capsaicin & Gut Health Guide",
+          "url": "https://drsumaiya.com/post/chillies/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 1866,
+          "title": "Choosing the Right Rice for Blood Sugar Management: A Dietitian\u2019s Perspective",
+          "url": "https://drsumaiya.com/post/choosing-the-right-rice-for-blood-sugar-management-a-dietitian-s-perspective/",
           "type": "post",
           "views": 2
         },
@@ -386,16 +323,16 @@
           "views": 2
         },
         {
-          "post_id": 3876,
-          "title": "PERSONALIZED NUTRITION PROTOCOL FOR HEALTH OPTIMIZATION",
-          "url": "https://drsumaiya.com/personalized-nutrition-protocol-for-health-optimization/",
-          "type": "page",
-          "views": 1
+          "post_id": 4344,
+          "title": "7 Types of Stool: Bristol Stool Chart Explained by a Doctor (2026)",
+          "url": "https://drsumaiya.com/post/7-types-of-stool-and-what-each-one-says-about-your-gut/",
+          "type": "post",
+          "views": 2
         },
         {
-          "post_id": 3906,
-          "title": "Flower Power: 10 Floral Ingredients That Beautify and Heal Skin",
-          "url": "https://drsumaiya.com/post/flower-power-10-floral-ingredients-that-beautify-and-heal-skin/",
+          "post_id": 1616,
+          "title": "Choosing the Right Cereals & Millets for Blood Sugar: A Dietitian\u2019s Guide",
+          "url": "https://drsumaiya.com/post/choosing-the-right-cereals-for-blood-sugar-management-a-dietitians-perspective/",
           "type": "post",
           "views": 1
         },
@@ -407,100 +344,135 @@
           "views": 1
         },
         {
-          "post_id": 4715,
-          "title": "CoQ10: Clinical Benefits, Ubiquinol vs. Ubiquinone, Dosing & Safety Guide",
-          "url": "https://drsumaiya.com/post/coq10-benefits-best-forms-dosing-and-side-effects/",
+          "post_id": 1625,
+          "title": "Top 10 Healthspan Supplements: What Actually Works (Doctors Guide 2026)",
+          "url": "https://drsumaiya.com/post/top-10-supplements-for-enhancing-health-span/",
           "type": "post",
           "views": 1
         },
         {
-          "post_id": 5032,
-          "title": "10 Best Nuts and Seeds for Health: An Indian Doctor's Clinical Nutrition & Dosing Guide (2026)",
-          "url": "https://drsumaiya.com/post/nuts-and-seeds-natures-tiny-multivitamins/",
+          "post_id": 2282,
+          "title": "Tailored Nutrition for Ramadan: Dr. Sumaiya's Expert Tips",
+          "url": "https://drsumaiya.com/post/tailored-nutrition-for-ramadan-dr-sumaiyas-expert-tips/",
           "type": "post",
           "views": 1
         },
         {
-          "post_id": 1650,
-          "title": "Is Air Frying Healthy in India? Clinical Benefits, Acrylamide Risks & Doctors Guide (2026)",
-          "url": "https://drsumaiya.com/post/all-about-air-frying-part-1/",
+          "post_id": 4961,
+          "title": "The \"Sugar-Free\" Mithai Trap: How to Protect Your Blood Sugar, Gut, and HbA1c From Navratri to Diwali",
+          "url": "https://drsumaiya.com/post/diwali-diabetes-diet-and-blood-sugar-control/",
           "type": "post",
           "views": 1
         },
         {
-          "post_id": 2072,
-          "title": "Services",
-          "url": "https://drsumaiya.com/our-services/",
+          "post_id": 1687,
+          "title": "How Registered Dietitians Are Filling the Nutrition Knowledge Gap in Healthcare",
+          "url": "https://drsumaiya.com/post/how-registered-dietitians-are-filling-the-nutrition-knowledge-gap-in-healthcare/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 3732,
+          "title": "Meal Sequencing for Blood Sugar & Digestion: The Clinical Eating Order Guide",
+          "url": "https://drsumaiya.com/post/meal-sequencing-the-smart-way-to-eat-for-better-blood-sugar-control-digestion-and-satiety/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 4963,
+          "title": "TSH \"Normal\" But Still Bloated & Exhausted? The Hidden Thyroid-SIBO Connection Sabotaging Your Gut and Medication",
+          "url": "https://drsumaiya.com/post/hypothyroidism-bloating-and-gut-health/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 1399,
+          "title": "About Dr. Sumaiya Petiwala | Doctor & Registered Dietitian Bengaluru",
+          "url": "https://drsumaiya.com/about/",
           "type": "page",
           "views": 1
         },
         {
-          "post_id": 5019,
-          "title": "IBS nutrition consultation",
-          "url": "https://drsumaiya.com/services/ibs-nutrition-consultation/",
+          "post_id": 1721,
+          "title": "Why You Should Eat the Rainbow: The Surprising Benefits of Colorful Eating",
+          "url": "https://drsumaiya.com/post/why-you-should-eat-the-rainbow-the-surprising-benefits-of-colorful-eating/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 3964,
+          "title": "Overcoming the Hard Gainer Challenge: Effective Weight Gain Strategies When Nothing Else Works",
+          "url": "https://drsumaiya.com/post/overcoming-the-hard-gainer-challenge-effective-weight-gain-strategies-when-nothing-else-works/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 1402,
+          "title": "Contact",
+          "url": "https://drsumaiya.com/contact/",
           "type": "page",
+          "views": 1
+        },
+        {
+          "post_id": 4020,
+          "title": "Top 20 Best Dietitians & Nutritionists in Bangalore (2026 Guide)",
+          "url": "https://drsumaiya.com/post/best-dietitians-nutritionists-in-bangalore/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 1586,
+          "title": "15 High-GI Indian Foods That Spike Blood Sugar: Doctor-Reviewed Swaps (2026)",
+          "url": "https://drsumaiya.com/post/foods-that-spike-blood-glucose-what-to-avoid-for-better-health/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 1727,
+          "title": "Breastfeeding Guidelines for New Moms: Latch, Supply & Diet",
+          "url": "https://drsumaiya.com/post/breastfeeding-guidelines-for-new-moms/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 5152,
+          "title": "Normal BMI But High Belly Fat? Why the Body Roundness Index (BRI) & GGT Catch Hidden Fatty Liver",
+          "url": "https://drsumaiya.com/post/body-roundness-index-bri-visceral-fat-fatty-liver-india/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 4081,
+          "title": "Thai Herbal Inhaler (Hong Thai): Safe Recipe, Real Benefits & Doctors Guide (2026)",
+          "url": "https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 5160,
+          "title": "Resistant Starch for Insulin Resistance & Fatty Liver: Dose Targets, HOMA-IR & Meal Plan (2026)",
+          "url": "https://drsumaiya.com/post/resistant-starch-dose-insulin-resistance-fatty-liver-diet/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 4323,
+          "title": "Scientific Analysis of Postpartum and Newborn Massage (Malish): Pros, Cons & Precautions",
+          "url": "https://drsumaiya.com/post/scientific-analysis-of-postpartum-and-newborn-massage-malish-pros-cons-precautions/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 5297,
+          "title": "IVF-Specific Nutrition: A Guide to Optimizing Your Diet for a Successful Pregnancy",
+          "url": "https://drsumaiya.com/post/ivf-specific-nutrition-a-guide-to-optimizing-your-diet-for-a-successful-pregnancy/",
+          "type": "post",
           "views": 1
         },
         {
           "post_id": 1615,
           "title": "The Physiology of Weight Loss: Water Weight, Metabolic Adaptation & Breaking Plateaus",
           "url": "https://drsumaiya.com/post/your-weight-loss-journey/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 1723,
-          "title": "30 Proven Tips to Lose 5 Kg in a Month for Busy Professionals: Indian Diet & Lifestyle Guide (2026)",
-          "url": "https://drsumaiya.com/post/30-proven-tips-to-lose-5-kgs-in-a-month-for-busy-professionals/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 5075,
-          "title": "Suddenly Intolerant to Dairy, Wheat & Nuts? New October 2026 Research Shows Missing Gut Bacteria\u2014Not Just the Food\u2014May Be to Blame",
-          "url": "https://drsumaiya.com/post/gut-bacteria-deficiency-and-food-intolerance/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 1726,
-          "title": "Keto vs Paleo vs Vegan in India: Pros, Cons & Doctors Diet Guide (2026)",
-          "url": "https://drsumaiya.com/post/the-pros-and-cons-of-popular-diets-keto-paleo-vegan-and-more/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 4125,
-          "title": "BMI REFERENCE TABLE",
-          "url": "https://drsumaiya.com/bmi-reference-table/",
-          "type": "page",
-          "views": 1
-        },
-        {
-          "post_id": 5311,
-          "title": "IBS Bloating & Belly Fat: Why Cutting Foods Isn't Enough to Heal Your Gut (2026)",
-          "url": "https://drsumaiya.com/post/ibs-bloating-leaky-gut-belly-fat-diet-guide/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 1636,
-          "title": "Mouth Ulcers Treatment & Diet: Nutrient Deficiencies, Indian Foods & Doctors Protocol (2026)",
-          "url": "https://drsumaiya.com/post/mouth-ulcers-causes-and-management/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 4672,
-          "title": "Frozen Food vs. Fresh: Which Is More Nutritious? A Clinical Dietitian's Guide",
-          "url": "https://drsumaiya.com/post/frozen-food-vs-fresh-nutrition/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 1645,
-          "title": "Sustainable Diets: How Recycling and Food Choices Impact Our Planet and Health",
-          "url": "https://drsumaiya.com/post/sustainable-diets-how-recycling-and-food-choices-impact-our-planet-and-health/",
           "type": "post",
           "views": 1
         }
@@ -511,21 +483,21 @@
           "title": "Dr. Sumaiya Petiwala | Doctor & Dietitian in Bangalore | Nutrition Clinic",
           "url": "https://drsumaiya.com/",
           "type": "page",
-          "views": 293
-        },
-        {
-          "post_id": 0,
-          "title": "Home page",
-          "url": "http://drsumaiya.com/",
-          "type": "home",
-          "views": 66
+          "views": 289
         },
         {
           "post_id": 1866,
           "title": "Choosing the Right Rice for Blood Sugar Management: A Dietitian\u2019s Perspective",
           "url": "https://drsumaiya.com/post/choosing-the-right-rice-for-blood-sugar-management-a-dietitian-s-perspective/",
           "type": "post",
-          "views": 57
+          "views": 58
+        },
+        {
+          "post_id": 0,
+          "title": "Home page",
+          "url": "http://drsumaiya.com/",
+          "type": "home",
+          "views": 58
         },
         {
           "post_id": 1641,
@@ -542,32 +514,32 @@
           "views": 32
         },
         {
-          "post_id": 1943,
-          "title": "Plans and Pricing",
-          "url": "https://drsumaiya.com/plans-pricing/",
-          "type": "page",
-          "views": 29
-        },
-        {
           "post_id": 5053,
           "title": "The \"Cortisol Belly\" Supplement Myth: What Magnesium Glycinate Can (and Absolutely Cannot) Do for Your Stress & Midsection",
           "url": "https://drsumaiya.com/post/magnesium-glycinate-for-cortisol-and-sleep/",
           "type": "post",
-          "views": 26
+          "views": 25
+        },
+        {
+          "post_id": 1943,
+          "title": "Plans and Pricing",
+          "url": "https://drsumaiya.com/plans-pricing/",
+          "type": "page",
+          "views": 25
         },
         {
           "post_id": 1723,
           "title": "30 Proven Tips to Lose 5 Kg in a Month for Busy Professionals: Indian Diet & Lifestyle Guide (2026)",
           "url": "https://drsumaiya.com/post/30-proven-tips-to-lose-5-kgs-in-a-month-for-busy-professionals/",
           "type": "post",
-          "views": 22
+          "views": 24
         },
         {
           "post_id": 4081,
           "title": "Thai Herbal Inhaler (Hong Thai): Safe Recipe, Real Benefits & Doctors Guide (2026)",
           "url": "https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/",
           "type": "post",
-          "views": 20
+          "views": 21
         },
         {
           "post_id": 1708,
@@ -581,28 +553,21 @@
           "title": "Patient History Form",
           "url": "https://drsumaiya.com/form/",
           "type": "page",
-          "views": 15
-        },
-        {
-          "post_id": 4039,
-          "title": "10 Best Fertility Foods to Boost Egg Quality & Improve Conception Naturally",
-          "url": "https://drsumaiya.com/post/10-foods-to-boost-your-fertility/",
-          "type": "post",
-          "views": 13
-        },
-        {
-          "post_id": 1625,
-          "title": "Top 10 Healthspan Supplements: What Actually Works (Doctors Guide 2026)",
-          "url": "https://drsumaiya.com/post/top-10-supplements-for-enhancing-health-span/",
-          "type": "post",
-          "views": 12
+          "views": 16
         },
         {
           "post_id": 1628,
           "title": "Optimum Health Series II: Effects of Glucose Spikes on Human Health",
           "url": "https://drsumaiya.com/post/optimum-health-series-ii-effects-of-glucose-spikes-on-human-health/",
           "type": "post",
-          "views": 12
+          "views": 11
+        },
+        {
+          "post_id": 3964,
+          "title": "Overcoming the Hard Gainer Challenge: Effective Weight Gain Strategies When Nothing Else Works",
+          "url": "https://drsumaiya.com/post/overcoming-the-hard-gainer-challenge-effective-weight-gain-strategies-when-nothing-else-works/",
+          "type": "post",
+          "views": 10
         },
         {
           "post_id": 1868,
@@ -612,24 +577,31 @@
           "views": 10
         },
         {
-          "post_id": 3964,
-          "title": "Overcoming the Hard Gainer Challenge: Effective Weight Gain Strategies When Nothing Else Works",
-          "url": "https://drsumaiya.com/post/overcoming-the-hard-gainer-challenge-effective-weight-gain-strategies-when-nothing-else-works/",
+          "post_id": 1625,
+          "title": "Top 10 Healthspan Supplements: What Actually Works (Doctors Guide 2026)",
+          "url": "https://drsumaiya.com/post/top-10-supplements-for-enhancing-health-span/",
           "type": "post",
           "views": 9
         },
         {
-          "post_id": 4035,
-          "title": "Beet the Odds: A Therapeutic Superfood Backed by Science",
-          "url": "https://drsumaiya.com/post/beet-the-odds-a-therapeutic-superfood-backed-by-science/",
+          "post_id": 4039,
+          "title": "10 Best Fertility Foods to Boost Egg Quality & Improve Conception Naturally",
+          "url": "https://drsumaiya.com/post/10-foods-to-boost-your-fertility/",
+          "type": "post",
+          "views": 9
+        },
+        {
+          "post_id": 1679,
+          "title": "Foods for Quitting Tobacco: Craving Control & Doctors Protocol (2026)",
+          "url": "https://drsumaiya.com/post/functional-foods-for-quitting-tobacco-addiction/",
           "type": "post",
           "views": 8
         },
         {
-          "post_id": 5018,
-          "title": "Weight-management nutrition consultation",
-          "url": "https://drsumaiya.com/services/weight-management-nutrition-consultation/",
-          "type": "page",
+          "post_id": 5160,
+          "title": "Resistant Starch for Insulin Resistance & Fatty Liver: Dose Targets, HOMA-IR & Meal Plan (2026)",
+          "url": "https://drsumaiya.com/post/resistant-starch-dose-insulin-resistance-fatty-liver-diet/",
+          "type": "post",
           "views": 8
         },
         {
@@ -640,17 +612,17 @@
           "views": 8
         },
         {
-          "post_id": 4715,
-          "title": "CoQ10: Clinical Benefits, Ubiquinol vs. Ubiquinone, Dosing & Safety Guide",
-          "url": "https://drsumaiya.com/post/coq10-benefits-best-forms-dosing-and-side-effects/",
-          "type": "post",
-          "views": 7
-        },
-        {
           "post_id": 1615,
           "title": "The Physiology of Weight Loss: Water Weight, Metabolic Adaptation & Breaking Plateaus",
           "url": "https://drsumaiya.com/post/your-weight-loss-journey/",
           "type": "post",
+          "views": 7
+        },
+        {
+          "post_id": 5018,
+          "title": "Weight-management nutrition consultation",
+          "url": "https://drsumaiya.com/services/weight-management-nutrition-consultation/",
+          "type": "page",
           "views": 7
         },
         {
@@ -661,23 +633,30 @@
           "views": 7
         },
         {
-          "post_id": 1679,
-          "title": "Foods for Quitting Tobacco: Craving Control & Doctors Protocol (2026)",
-          "url": "https://drsumaiya.com/post/functional-foods-for-quitting-tobacco-addiction/",
+          "post_id": 4715,
+          "title": "CoQ10: Clinical Benefits, Ubiquinol vs. Ubiquinone, Dosing & Safety Guide",
+          "url": "https://drsumaiya.com/post/coq10-benefits-best-forms-dosing-and-side-effects/",
           "type": "post",
-          "views": 6
+          "views": 5
         },
         {
-          "post_id": 5160,
-          "title": "Resistant Starch for Insulin Resistance & Fatty Liver: Dose Targets, HOMA-IR & Meal Plan (2026)",
-          "url": "https://drsumaiya.com/post/resistant-starch-dose-insulin-resistance-fatty-liver-diet/",
+          "post_id": 1727,
+          "title": "Breastfeeding Guidelines for New Moms: Latch, Supply & Diet",
+          "url": "https://drsumaiya.com/post/breastfeeding-guidelines-for-new-moms/",
           "type": "post",
-          "views": 6
+          "views": 5
         },
         {
-          "post_id": 1686,
-          "title": "Unlocking Fat Loss: Understanding Gut Digestion, Transit Time & Nutrient Absorption",
-          "url": "https://drsumaiya.com/post/unlocking-the-secret-to-losing-fat-understanding-digestion-and-nutrient-absorption/",
+          "post_id": 4053,
+          "title": "Monthly Grocery Costs in Bangalore: How to Eat Nutritiously on Any Budget (2026 Guide)",
+          "url": "https://drsumaiya.com/post/monthly-grocery-costs-in-bangalore-how-to-eat-nutritiously-on-any-budget-in-2025/",
+          "type": "post",
+          "views": 5
+        },
+        {
+          "post_id": 5032,
+          "title": "10 Best Nuts and Seeds for Health: An Indian Doctor's Clinical Nutrition & Dosing Guide (2026)",
+          "url": "https://drsumaiya.com/post/nuts-and-seeds-natures-tiny-multivitamins/",
           "type": "post",
           "views": 5
         },
@@ -689,9 +668,9 @@
           "views": 5
         },
         {
-          "post_id": 5032,
-          "title": "10 Best Nuts and Seeds for Health: An Indian Doctor's Clinical Nutrition & Dosing Guide (2026)",
-          "url": "https://drsumaiya.com/post/nuts-and-seeds-natures-tiny-multivitamins/",
+          "post_id": 1586,
+          "title": "15 High-GI Indian Foods That Spike Blood Sugar: Doctor-Reviewed Swaps (2026)",
+          "url": "https://drsumaiya.com/post/foods-that-spike-blood-glucose-what-to-avoid-for-better-health/",
           "type": "post",
           "views": 5
         },
@@ -703,37 +682,37 @@
           "views": 5
         },
         {
-          "post_id": 4344,
-          "title": "7 Types of Stool: Bristol Stool Chart Explained by a Doctor (2026)",
-          "url": "https://drsumaiya.com/post/7-types-of-stool-and-what-each-one-says-about-your-gut/",
+          "post_id": 1589,
+          "title": "How to Maximize Results with a Registered Dietitian in India: Clinical Weight Loss Guide (2026)",
+          "url": "https://drsumaiya.com/post/maximizing-the-benefits-of-your-weight-loss-package-with-a-registered-dietitian/",
+          "type": "post",
+          "views": 5
+        },
+        {
+          "post_id": 5071,
+          "title": "Taking Shatavari for PCOS & Irregular Periods? Why a New October 2026 Indian Clinical Review Says You Should Pause",
+          "url": "https://drsumaiya.com/post/shatavari-for-pcos-periods-and-fertility/",
           "type": "post",
           "views": 4
         },
         {
-          "post_id": 1709,
-          "title": "Mass Gainers in India: Benefits, Hidden Sugars & Doctors Healthy Bulking Guide (2026)",
-          "url": "https://drsumaiya.com/post/the-ultimate-guide-to-mass-gainers-benefits-risks-and-how-to-choose-the-right-one/",
+          "post_id": 4035,
+          "title": "Beet the Odds: A Therapeutic Superfood Backed by Science",
+          "url": "https://drsumaiya.com/post/beet-the-odds-a-therapeutic-superfood-backed-by-science/",
           "type": "post",
           "views": 4
         },
         {
-          "post_id": 4053,
-          "title": "Monthly Grocery Costs in Bangalore: How to Eat Nutritiously on Any Budget (2026 Guide)",
-          "url": "https://drsumaiya.com/post/monthly-grocery-costs-in-bangalore-how-to-eat-nutritiously-on-any-budget-in-2025/",
+          "post_id": 4620,
+          "title": "Almond Flour vs. Coconut Flour for Diabetes & PCOS: Glycemic Comparison & Roti Guide",
+          "url": "https://drsumaiya.com/post/almond-flour-vs-coconut-flour-for-diabetes-and-pcos/",
           "type": "post",
           "views": 4
         },
         {
-          "post_id": 5150,
-          "title": "The \"Sarcopenic Liver\" Trap: Why Low Muscle Mass Causes Fatty Liver & Fibrosis (November 2026 Study)",
-          "url": "https://drsumaiya.com/post/sarcopenic-liver-low-muscle-mass-fatty-liver-indian-diet/",
-          "type": "post",
-          "views": 4
-        },
-        {
-          "post_id": 1727,
-          "title": "Breastfeeding Guidelines for New Moms: Latch, Supply & Diet",
-          "url": "https://drsumaiya.com/post/breastfeeding-guidelines-for-new-moms/",
+          "post_id": 4323,
+          "title": "Scientific Analysis of Postpartum and Newborn Massage (Malish): Pros, Cons & Precautions",
+          "url": "https://drsumaiya.com/post/scientific-analysis-of-postpartum-and-newborn-massage-malish-pros-cons-precautions/",
           "type": "post",
           "views": 4
         },
@@ -752,9 +731,9 @@
           "views": 4
         },
         {
-          "post_id": 1586,
-          "title": "15 High-GI Indian Foods That Spike Blood Sugar: Doctor-Reviewed Swaps (2026)",
-          "url": "https://drsumaiya.com/post/foods-that-spike-blood-glucose-what-to-avoid-for-better-health/",
+          "post_id": 5150,
+          "title": "The \"Sarcopenic Liver\" Trap: Why Low Muscle Mass Causes Fatty Liver & Fibrosis (November 2026 Study)",
+          "url": "https://drsumaiya.com/post/sarcopenic-liver-low-muscle-mass-fatty-liver-indian-diet/",
           "type": "post",
           "views": 4
         },
@@ -766,72 +745,9 @@
           "views": 4
         },
         {
-          "post_id": 5073,
-          "title": "Low Energy, Belly Fat & Fatty Liver? New October 2026 Study Reveals Why Low Testosterone Makes Sugar Twice as Toxic to Your Liver",
-          "url": "https://drsumaiya.com/post/low-testosterone-and-fatty-liver-disease-diet/",
-          "type": "post",
-          "views": 3
-        },
-        {
-          "post_id": 5003,
-          "title": "Are \"Zero-Calorie\" Sweeteners Sabotaging Your Gut & Medications? What the 2026 Cambridge Study Found About 39 Sugar Substitutes",
-          "url": "https://drsumaiya.com/post/artificial-sweeteners-gut-microbiome-side-effects/",
-          "type": "post",
-          "views": 3
-        },
-        {
-          "post_id": 1603,
-          "title": "Best Wheat for Diabetes: Glycemic Index & Khapli Atta Guide",
-          "url": "https://drsumaiya.com/post/choosing-the-right-wheat-for-blood-sugar-management-a-dietitians-perspective/",
-          "type": "post",
-          "views": 3
-        },
-        {
-          "post_id": 2320,
-          "title": "Legal Terms & Clinical Governance Hub",
-          "url": "https://drsumaiya.com/legal/",
-          "type": "page",
-          "views": 3
-        },
-        {
-          "post_id": 5049,
-          "title": "Stanford's AI-Discovered \"Natural Ozempic\" (BRP): How to Quiet Brain Hunger & Lose Visceral Fat Without Gut Paralysis",
-          "url": "https://drsumaiya.com/post/stanford-natural-ozempic-brp-indian-satiety-diet/",
-          "type": "post",
-          "views": 3
-        },
-        {
-          "post_id": 1694,
-          "title": "Sports Nutrition in India: Athlete Diet Pyramid, Supplements & Doctors Performance Guide (2026)",
-          "url": "https://drsumaiya.com/post/optimizing-athletic-performance-a-comprehensive-guide-to-sports-nutrition-and-athletic-supplements/",
-          "type": "post",
-          "views": 3
-        },
-        {
-          "post_id": 5075,
-          "title": "Suddenly Intolerant to Dairy, Wheat & Nuts? New October 2026 Research Shows Missing Gut Bacteria\u2014Not Just the Food\u2014May Be to Blame",
-          "url": "https://drsumaiya.com/post/gut-bacteria-deficiency-and-food-intolerance/",
-          "type": "post",
-          "views": 3
-        },
-        {
-          "post_id": 5017,
-          "title": "Thyroid nutrition consultation",
-          "url": "https://drsumaiya.com/services/thyroid-nutrition-consultation/",
-          "type": "page",
-          "views": 3
-        },
-        {
           "post_id": 3970,
           "title": "Mounjaro in India: Diet Plan, Price, Side Effects & Complete Nutrition Guide (2026)",
           "url": "https://drsumaiya.com/post/mounjaro-in-india-a-nutritionists-deep-dive-into-the-new-weight-loss-diabetes-injection/",
-          "type": "post",
-          "views": 3
-        },
-        {
-          "post_id": 5071,
-          "title": "Taking Shatavari for PCOS & Irregular Periods? Why a New October 2026 Indian Clinical Review Says You Should Pause",
-          "url": "https://drsumaiya.com/post/shatavari-for-pcos-periods-and-fertility/",
           "type": "post",
           "views": 3
         },
@@ -843,6 +759,20 @@
           "views": 3
         },
         {
+          "post_id": 4963,
+          "title": "TSH \"Normal\" But Still Bloated & Exhausted? The Hidden Thyroid-SIBO Connection Sabotaging Your Gut and Medication",
+          "url": "https://drsumaiya.com/post/hypothyroidism-bloating-and-gut-health/",
+          "type": "post",
+          "views": 3
+        },
+        {
+          "post_id": 1709,
+          "title": "Mass Gainers in India: Benefits, Hidden Sugars & Doctors Healthy Bulking Guide (2026)",
+          "url": "https://drsumaiya.com/post/the-ultimate-guide-to-mass-gainers-benefits-risks-and-how-to-choose-the-right-one/",
+          "type": "post",
+          "views": 3
+        },
+        {
           "post_id": 3906,
           "title": "Flower Power: 10 Floral Ingredients That Beautify and Heal Skin",
           "url": "https://drsumaiya.com/post/flower-power-10-floral-ingredients-that-beautify-and-heal-skin/",
@@ -850,9 +780,9 @@
           "views": 3
         },
         {
-          "post_id": 4620,
-          "title": "Almond Flour vs. Coconut Flour for Diabetes & PCOS: Glycemic Comparison & Roti Guide",
-          "url": "https://drsumaiya.com/post/almond-flour-vs-coconut-flour-for-diabetes-and-pcos/",
+          "post_id": 1610,
+          "title": "Best Gut Bacteria for Weight Loss in India: Probiotic Strains & Microbiome Diet (2026)",
+          "url": "https://drsumaiya.com/post/what-is-the-best-bacteria-for-weight-loss-unraveling-the-power-of-your-gut-microbiome/",
           "type": "post",
           "views": 3
         },
@@ -861,13 +791,6 @@
           "title": "Services",
           "url": "https://drsumaiya.com/services/",
           "type": "page",
-          "views": 3
-        },
-        {
-          "post_id": 4323,
-          "title": "Scientific Analysis of Postpartum and Newborn Massage (Malish): Pros, Cons & Precautions",
-          "url": "https://drsumaiya.com/post/scientific-analysis-of-postpartum-and-newborn-massage-malish-pros-cons-precautions/",
-          "type": "post",
           "views": 3
         },
         {
@@ -906,6 +829,13 @@
           "views": 3
         },
         {
+          "post_id": 3732,
+          "title": "Meal Sequencing for Blood Sugar & Digestion: The Clinical Eating Order Guide",
+          "url": "https://drsumaiya.com/post/meal-sequencing-the-smart-way-to-eat-for-better-blood-sugar-control-digestion-and-satiety/",
+          "type": "post",
+          "views": 3
+        },
+        {
           "post_id": 4672,
           "title": "Frozen Food vs. Fresh: Which Is More Nutritious? A Clinical Dietitian's Guide",
           "url": "https://drsumaiya.com/post/frozen-food-vs-fresh-nutrition/",
@@ -913,16 +843,58 @@
           "views": 3
         },
         {
-          "post_id": 4058,
-          "title": "10 Nutrient-Dense Indian Foods to Ease Perimenopause: Clinical Guide (2026)",
-          "url": "https://drsumaiya.com/post/top-10-nutrient-rich-foods-to-ease-perimenopause-symptoms/",
+          "post_id": 4344,
+          "title": "7 Types of Stool: Bristol Stool Chart Explained by a Doctor (2026)",
+          "url": "https://drsumaiya.com/post/7-types-of-stool-and-what-each-one-says-about-your-gut/",
           "type": "post",
-          "views": 2
+          "views": 3
         },
         {
           "post_id": 4066,
           "title": "Fibre: The Hero of Your Health",
           "url": "https://drsumaiya.com/post/fibre-the-hero-of-your-health/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 4348,
+          "title": "The Silent Power of Good Nutrition: How Clinical Nutrition Rebuilds Your Metabolic Health & Longevity",
+          "url": "https://drsumaiya.com/post/the-silent-power-of-good-nutrition-the-investment-that-pays-you-back-every-single-day/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 1694,
+          "title": "Sports Nutrition in India: Athlete Diet Pyramid, Supplements & Doctors Performance Guide (2026)",
+          "url": "https://drsumaiya.com/post/optimizing-athletic-performance-a-comprehensive-guide-to-sports-nutrition-and-athletic-supplements/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 4203,
+          "title": "Best Indian Foods for Gut Health: Microbiome Restoration & Doctors Clinical Guide (2026)",
+          "url": "https://drsumaiya.com/post/gut-microbiome-friendly-foods/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 5049,
+          "title": "Stanford's AI-Discovered \"Natural Ozempic\" (BRP): How to Quiet Brain Hunger & Lose Visceral Fat Without Gut Paralysis",
+          "url": "https://drsumaiya.com/post/stanford-natural-ozempic-brp-indian-satiety-diet/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 5350,
+          "title": "Keto & High-Fat Diets Causing Constipation? How Heavy Fats Slow Your Gut & Spark Brain Fog (2026)",
+          "url": "https://drsumaiya.com/post/high-fat-keto-diet-constipation-gut-health-guide/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 4172,
+          "title": "You Love Oats. But Have You Met Its Nutritional Competitor?",
+          "url": "https://drsumaiya.com/post/you-love-oats-but-have-you-met-its-nutritional-competitor/",
           "type": "post",
           "views": 2
         }
@@ -933,58 +905,23 @@
       "slug": "iqs",
       "domain": "https://iqs.org.in",
       "status": "online",
-      "timestamp": "2026-12-08 11:58:50 UTC",
-      "views_24h": 44,
-      "views_7d": 465,
+      "timestamp": "2026-12-09 13:02:44 UTC",
+      "views_24h": 42,
+      "views_7d": 458,
       "pages_24h": [
         {
           "post_id": 1153,
           "title": "Home - Main",
           "url": "https://iqs.org.in/",
           "type": "page",
-          "views": 6
-        },
-        {
-          "post_id": 6734,
-          "title": "Admissions & Course Inquiry | Institute of Quran and Sunnah",
-          "url": "https://iqs.org.in/inquiry/",
-          "type": "page",
           "views": 4
-        },
-        {
-          "post_id": 361,
-          "title": "Islamic Courses",
-          "url": "https://iqs.org.in/islamic-courses/",
-          "type": "page",
-          "views": 3
-        },
-        {
-          "post_id": 6748,
-          "title": "IQS Academic Prospectus & Course Brochure",
-          "url": "https://iqs.org.in/brochure/",
-          "type": "page",
-          "views": 2
         },
         {
           "post_id": 6747,
           "title": "Sharia Ruqyah Consultation & Spiritual Counseling",
           "url": "https://iqs.org.in/ruqya/",
           "type": "page",
-          "views": 1
-        },
-        {
-          "post_id": 3668,
-          "title": "Courses Offered at Institute of Quran and Sunnah",
-          "url": "https://iqs.org.in/courses-offered-at-institute-of-quran-and-sunnah/",
-          "type": "page",
-          "views": 1
-        },
-        {
-          "post_id": 6729,
-          "title": "Hifz Quran Academy Bangalore | Full-Time & Online Memorization | IQS",
-          "url": "https://iqs.org.in/hifz-quran-bangalore/",
-          "type": "page",
-          "views": 1
+          "views": 3
         },
         {
           "post_id": 6731,
@@ -994,9 +931,30 @@
           "views": 1
         },
         {
-          "post_id": 3857,
-          "title": "Pricing For Counselling Sessions",
-          "url": "https://iqs.org.in/ruqyah-pricing/",
+          "post_id": 6734,
+          "title": "Admissions & Course Inquiry | Institute of Quran and Sunnah",
+          "url": "https://iqs.org.in/inquiry/",
+          "type": "page",
+          "views": 1
+        },
+        {
+          "post_id": 0,
+          "title": "Home page",
+          "url": "https://iqs.org.in/",
+          "type": "home",
+          "views": 1
+        },
+        {
+          "post_id": 6748,
+          "title": "IQS Academic Prospectus & Course Brochure",
+          "url": "https://iqs.org.in/brochure/",
+          "type": "page",
+          "views": 1
+        },
+        {
+          "post_id": 302,
+          "title": "About Us | Institute of Quran and Sunnah (IQS)",
+          "url": "https://iqs.org.in/about-us/",
           "type": "page",
           "views": 1
         }
@@ -1007,26 +965,82 @@
           "title": "Salat al-Istikhara: How to Perform the Prayer for Guidance (Step-by-Step Sunnah Guide)",
           "url": "https://iqs.org.in/blog/2025/09/16/salat-al-istikhara-how-to-perform-the-prayer-for-guidance-step-by-step-sunnah-guide/",
           "type": "post",
-          "views": 9
-        },
-        {
-          "post_id": 4707,
-          "title": "The 33-Year Ramadan Cycle: A Journey Through Seasons",
-          "url": "https://iqs.org.in/blog/2025/03/05/the-33-year-ramadan-cycle-a-journey-through-seasons/",
-          "type": "post",
-          "views": 6
+          "views": 11
         },
         {
           "post_id": 3291,
           "title": "The Ancient Islamic Remedy of Sidr Leaves for Protection Against Black Magic and Evil Eye",
           "url": "https://iqs.org.in/blog/2023/11/12/the-ancient-islamic-remedy-of-sidr-leaves-for-protection-against-black-magic-and-evil-eye/",
           "type": "post",
+          "views": 3
+        },
+        {
+          "post_id": 4190,
+          "title": "Full-Time Hifz Program: Complete Quran Memorization with IQS & Hifz Focus\u2122",
+          "url": "https://iqs.org.in/blog/2024/07/20/full-time-hifz-program/",
+          "type": "post",
+          "views": 3
+        },
+        {
+          "post_id": 4707,
+          "title": "The 33-Year Ramadan Cycle: A Journey Through Seasons",
+          "url": "https://iqs.org.in/blog/2025/03/05/the-33-year-ramadan-cycle-a-journey-through-seasons/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 6586,
+          "title": "Understanding Hadith Preservation: Why Only a Few Sahabah Narrated",
+          "url": "https://iqs.org.in/blog/2026/03/22/understanding-hadith-preservation-why-only-a-few-sahabah-narrated/",
+          "type": "post",
           "views": 1
         },
         {
-          "post_id": 3808,
-          "title": "Marriage and General Counseling Service",
-          "url": "https://iqs.org.in/blog/2024/06/05/marriage-and-general-counseling-service/",
+          "post_id": 6611,
+          "title": "Glad Tidings to the Strangers: Who Are the Ghuraba in Islam?",
+          "url": "https://iqs.org.in/blog/2026/04/04/glad-tidings-to-the-strangers-who-are-the-ghuraba/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 3465,
+          "title": "Why You Must Avoid Abbreviations like \"Md\" or \"Mohd\" for the Name \"Muhammad\"",
+          "url": "https://iqs.org.in/blog/2023/12/02/avoid-use-of-abbreviations-like-md-or-mohd-for-the-name-muhammad/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 3836,
+          "title": "Superstitions in Islam: The Meaning of Bad Omens (Tiyarah) & How to Overcome Them | Complete Theological Guide",
+          "url": "https://iqs.org.in/blog/2024/06/07/the-importance-of-avoiding-superstitions-in-islam/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 2942,
+          "title": "Alimiyat Course",
+          "url": "https://iqs.org.in/courses/alimiyat-course/",
+          "type": "lp_course",
+          "views": 1
+        },
+        {
+          "post_id": 3494,
+          "title": "The Prohibition of Begging in Light of Quranic and Sunnah Teachings",
+          "url": "https://iqs.org.in/blog/2023/12/03/the-prohibition-of-begging-in-light-of-quranic-and-sunnah-teachings/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 3993,
+          "title": "Exploring Palindromes in the Quran: A Linguistic Miracle",
+          "url": "https://iqs.org.in/blog/2024/07/05/exploring-palindromes-in-the-quran-a-linguistic-miracle/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 6815,
+          "title": "The Concept of Bid\u2018ah: Islam\u2019s Shield Against Religious Corruption",
+          "url": "https://iqs.org.in/blog/2026/10/26/concept-of-bidah-preservation-islam/",
           "type": "post",
           "views": 1
         },
@@ -1038,44 +1052,16 @@
           "views": 1
         },
         {
-          "post_id": 6811,
-          "title": "The Complete Guide to Tajweed Errors: Lahn Jali vs. Lahn Khafi",
-          "url": "https://iqs.org.in/blog/2026/10/17/tajweed-error-categories-lahn-jali-vs-khafi/",
-          "type": "post",
+          "post_id": 2939,
+          "title": "Beginners Course in Islamic Studies",
+          "url": "https://iqs.org.in/courses/beginners-course-in-islamic-studies/",
+          "type": "lp_course",
           "views": 1
         },
         {
-          "post_id": 5484,
-          "title": "Dargah Worship and Grave Veneration: A Clear Path to Idolatry (Shirk) | Complete Islamic Guide",
-          "url": "https://iqs.org.in/blog/2025/04/28/dargah-worship-a-path-to-idolatry/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 6813,
-          "title": "The Ideal Daily Hifz Schedule: Structuring Sabaq, Sabqi, and Manzil for Lifelong Retention",
-          "url": "https://iqs.org.in/blog/2026/10/17/ideal-daily-hifz-schedule-sabaq-sabqi-manzil/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 2914,
-          "title": "Unlocking Spiritual Healing: The Power of Ruqyah in Islamic Tradition",
-          "url": "https://iqs.org.in/blog/2023/09/12/unlocking-spiritual-healing-the-power-of-ruqyah-in-islamic-tradition/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 6552,
-          "title": "How to Bring Peace & Barakah into Your Home",
-          "url": "https://iqs.org.in/blog/2025/11/30/how-to-bring-peace-barakah-into-your-home/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 3836,
-          "title": "Superstitions in Islam: The Meaning of Bad Omens (Tiyarah) & How to Overcome Them | Complete Theological Guide",
-          "url": "https://iqs.org.in/blog/2024/06/07/the-importance-of-avoiding-superstitions-in-islam/",
+          "post_id": 5135,
+          "title": "Why Terms Like \"Mohammedan\" Are Considered Inappropriate in Islamic Discourse | Theological & Historical Guide",
+          "url": "https://iqs.org.in/blog/2025/04/04/why-terms-like-mohammedan-are-considered-inappropriate-in-islamic-discourse/",
           "type": "post",
           "views": 1
         }
@@ -1086,118 +1072,62 @@
           "title": "Salat al-Istikhara: How to Perform the Prayer for Guidance (Step-by-Step Sunnah Guide)",
           "url": "https://iqs.org.in/blog/2025/09/16/salat-al-istikhara-how-to-perform-the-prayer-for-guidance-step-by-step-sunnah-guide/",
           "type": "post",
-          "views": 9
-        },
-        {
-          "post_id": 4707,
-          "title": "The 33-Year Ramadan Cycle: A Journey Through Seasons",
-          "url": "https://iqs.org.in/blog/2025/03/05/the-33-year-ramadan-cycle-a-journey-through-seasons/",
-          "type": "post",
-          "views": 6
+          "views": 11
         },
         {
           "post_id": 1153,
           "title": "Home - Main",
           "url": "https://iqs.org.in/",
           "type": "page",
-          "views": 6
-        },
-        {
-          "post_id": 6734,
-          "title": "Admissions & Course Inquiry | Institute of Quran and Sunnah",
-          "url": "https://iqs.org.in/inquiry/",
-          "type": "page",
           "views": 4
-        },
-        {
-          "post_id": 361,
-          "title": "Islamic Courses",
-          "url": "https://iqs.org.in/islamic-courses/",
-          "type": "page",
-          "views": 3
-        },
-        {
-          "post_id": 6748,
-          "title": "IQS Academic Prospectus & Course Brochure",
-          "url": "https://iqs.org.in/brochure/",
-          "type": "page",
-          "views": 2
         },
         {
           "post_id": 3291,
           "title": "The Ancient Islamic Remedy of Sidr Leaves for Protection Against Black Magic and Evil Eye",
           "url": "https://iqs.org.in/blog/2023/11/12/the-ancient-islamic-remedy-of-sidr-leaves-for-protection-against-black-magic-and-evil-eye/",
           "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 3808,
-          "title": "Marriage and General Counseling Service",
-          "url": "https://iqs.org.in/blog/2024/06/05/marriage-and-general-counseling-service/",
-          "type": "post",
-          "views": 1
+          "views": 3
         },
         {
           "post_id": 6747,
           "title": "Sharia Ruqyah Consultation & Spiritual Counseling",
           "url": "https://iqs.org.in/ruqya/",
           "type": "page",
-          "views": 1
+          "views": 3
         },
         {
-          "post_id": 5125,
-          "title": "Muslim Ladies Prayer Places in Bengaluru",
-          "url": "https://iqs.org.in/blog/2025/04/03/muslim-ladies-prayer-places-in-bengaluru/",
+          "post_id": 4190,
+          "title": "Full-Time Hifz Program: Complete Quran Memorization with IQS & Hifz Focus\u2122",
+          "url": "https://iqs.org.in/blog/2024/07/20/full-time-hifz-program/",
+          "type": "post",
+          "views": 3
+        },
+        {
+          "post_id": 4707,
+          "title": "The 33-Year Ramadan Cycle: A Journey Through Seasons",
+          "url": "https://iqs.org.in/blog/2025/03/05/the-33-year-ramadan-cycle-a-journey-through-seasons/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 6586,
+          "title": "Understanding Hadith Preservation: Why Only a Few Sahabah Narrated",
+          "url": "https://iqs.org.in/blog/2026/03/22/understanding-hadith-preservation-why-only-a-few-sahabah-narrated/",
           "type": "post",
           "views": 1
         },
         {
-          "post_id": 6811,
-          "title": "The Complete Guide to Tajweed Errors: Lahn Jali vs. Lahn Khafi",
-          "url": "https://iqs.org.in/blog/2026/10/17/tajweed-error-categories-lahn-jali-vs-khafi/",
+          "post_id": 6611,
+          "title": "Glad Tidings to the Strangers: Who Are the Ghuraba in Islam?",
+          "url": "https://iqs.org.in/blog/2026/04/04/glad-tidings-to-the-strangers-who-are-the-ghuraba/",
           "type": "post",
           "views": 1
         },
         {
-          "post_id": 5484,
-          "title": "Dargah Worship and Grave Veneration: A Clear Path to Idolatry (Shirk) | Complete Islamic Guide",
-          "url": "https://iqs.org.in/blog/2025/04/28/dargah-worship-a-path-to-idolatry/",
+          "post_id": 3465,
+          "title": "Why You Must Avoid Abbreviations like \"Md\" or \"Mohd\" for the Name \"Muhammad\"",
+          "url": "https://iqs.org.in/blog/2023/12/02/avoid-use-of-abbreviations-like-md-or-mohd-for-the-name-muhammad/",
           "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 6813,
-          "title": "The Ideal Daily Hifz Schedule: Structuring Sabaq, Sabqi, and Manzil for Lifelong Retention",
-          "url": "https://iqs.org.in/blog/2026/10/17/ideal-daily-hifz-schedule-sabaq-sabqi-manzil/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 2914,
-          "title": "Unlocking Spiritual Healing: The Power of Ruqyah in Islamic Tradition",
-          "url": "https://iqs.org.in/blog/2023/09/12/unlocking-spiritual-healing-the-power-of-ruqyah-in-islamic-tradition/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 6552,
-          "title": "How to Bring Peace & Barakah into Your Home",
-          "url": "https://iqs.org.in/blog/2025/11/30/how-to-bring-peace-barakah-into-your-home/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 3668,
-          "title": "Courses Offered at Institute of Quran and Sunnah",
-          "url": "https://iqs.org.in/courses-offered-at-institute-of-quran-and-sunnah/",
-          "type": "page",
-          "views": 1
-        },
-        {
-          "post_id": 6729,
-          "title": "Hifz Quran Academy Bangalore | Full-Time & Online Memorization | IQS",
-          "url": "https://iqs.org.in/hifz-quran-bangalore/",
-          "type": "page",
           "views": 1
         },
         {
@@ -1208,6 +1138,13 @@
           "views": 1
         },
         {
+          "post_id": 2942,
+          "title": "Alimiyat Course",
+          "url": "https://iqs.org.in/courses/alimiyat-course/",
+          "type": "lp_course",
+          "views": 1
+        },
+        {
           "post_id": 6731,
           "title": "Sharia Ruqyah Center Bangalore | Authentic Islamic Spiritual Healing | IQS",
           "url": "https://iqs.org.in/ruqyah-bangalore/",
@@ -1215,10 +1152,73 @@
           "views": 1
         },
         {
-          "post_id": 3857,
-          "title": "Pricing For Counselling Sessions",
-          "url": "https://iqs.org.in/ruqyah-pricing/",
+          "post_id": 3494,
+          "title": "The Prohibition of Begging in Light of Quranic and Sunnah Teachings",
+          "url": "https://iqs.org.in/blog/2023/12/03/the-prohibition-of-begging-in-light-of-quranic-and-sunnah-teachings/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 6734,
+          "title": "Admissions & Course Inquiry | Institute of Quran and Sunnah",
+          "url": "https://iqs.org.in/inquiry/",
           "type": "page",
+          "views": 1
+        },
+        {
+          "post_id": 3993,
+          "title": "Exploring Palindromes in the Quran: A Linguistic Miracle",
+          "url": "https://iqs.org.in/blog/2024/07/05/exploring-palindromes-in-the-quran-a-linguistic-miracle/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 0,
+          "title": "Home page",
+          "url": "https://iqs.org.in/",
+          "type": "home",
+          "views": 1
+        },
+        {
+          "post_id": 6748,
+          "title": "IQS Academic Prospectus & Course Brochure",
+          "url": "https://iqs.org.in/brochure/",
+          "type": "page",
+          "views": 1
+        },
+        {
+          "post_id": 302,
+          "title": "About Us | Institute of Quran and Sunnah (IQS)",
+          "url": "https://iqs.org.in/about-us/",
+          "type": "page",
+          "views": 1
+        },
+        {
+          "post_id": 6815,
+          "title": "The Concept of Bid\u2018ah: Islam\u2019s Shield Against Religious Corruption",
+          "url": "https://iqs.org.in/blog/2026/10/26/concept-of-bidah-preservation-islam/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 5125,
+          "title": "Muslim Ladies Prayer Places in Bengaluru",
+          "url": "https://iqs.org.in/blog/2025/04/03/muslim-ladies-prayer-places-in-bengaluru/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 2939,
+          "title": "Beginners Course in Islamic Studies",
+          "url": "https://iqs.org.in/courses/beginners-course-in-islamic-studies/",
+          "type": "lp_course",
+          "views": 1
+        },
+        {
+          "post_id": 5135,
+          "title": "Why Terms Like \"Mohammedan\" Are Considered Inappropriate in Islamic Discourse | Theological & Historical Guide",
+          "url": "https://iqs.org.in/blog/2025/04/04/why-terms-like-mohammedan-are-considered-inappropriate-in-islamic-discourse/",
+          "type": "post",
           "views": 1
         }
       ],
@@ -1228,7 +1228,7 @@
           "title": "Salat al-Istikhara: How to Perform the Prayer for Guidance (Step-by-Step Sunnah Guide)",
           "url": "https://iqs.org.in/blog/2025/09/16/salat-al-istikhara-how-to-perform-the-prayer-for-guidance-step-by-step-sunnah-guide/",
           "type": "post",
-          "views": 90
+          "views": 100
         },
         {
           "post_id": 1153,
@@ -1242,14 +1242,21 @@
           "title": "The Ancient Islamic Remedy of Sidr Leaves for Protection Against Black Magic and Evil Eye",
           "url": "https://iqs.org.in/blog/2023/11/12/the-ancient-islamic-remedy-of-sidr-leaves-for-protection-against-black-magic-and-evil-eye/",
           "type": "post",
-          "views": 29
+          "views": 34
         },
         {
-          "post_id": 361,
-          "title": "Islamic Courses",
-          "url": "https://iqs.org.in/islamic-courses/",
+          "post_id": 4707,
+          "title": "The 33-Year Ramadan Cycle: A Journey Through Seasons",
+          "url": "https://iqs.org.in/blog/2025/03/05/the-33-year-ramadan-cycle-a-journey-through-seasons/",
+          "type": "post",
+          "views": 19
+        },
+        {
+          "post_id": 6747,
+          "title": "Sharia Ruqyah Consultation & Spiritual Counseling",
+          "url": "https://iqs.org.in/ruqya/",
           "type": "page",
-          "views": 23
+          "views": 17
         },
         {
           "post_id": 6734,
@@ -1259,25 +1266,11 @@
           "views": 17
         },
         {
-          "post_id": 4707,
-          "title": "The 33-Year Ramadan Cycle: A Journey Through Seasons",
-          "url": "https://iqs.org.in/blog/2025/03/05/the-33-year-ramadan-cycle-a-journey-through-seasons/",
-          "type": "post",
-          "views": 17
-        },
-        {
-          "post_id": 6731,
-          "title": "Sharia Ruqyah Center Bangalore | Authentic Islamic Spiritual Healing | IQS",
-          "url": "https://iqs.org.in/ruqyah-bangalore/",
+          "post_id": 361,
+          "title": "Islamic Courses",
+          "url": "https://iqs.org.in/islamic-courses/",
           "type": "page",
-          "views": 16
-        },
-        {
-          "post_id": 6747,
-          "title": "Sharia Ruqyah Consultation & Spiritual Counseling",
-          "url": "https://iqs.org.in/ruqya/",
-          "type": "page",
-          "views": 16
+          "views": 15
         },
         {
           "post_id": 5125,
@@ -1287,17 +1280,38 @@
           "views": 13
         },
         {
-          "post_id": 5137,
-          "title": "The Islamic Obligation of Niqab: Understanding Face Covering in Islam",
-          "url": "https://iqs.org.in/blog/2025/04/05/the-islamic-obligation-of-niqab-understanding-face-covering-in-islam/",
+          "post_id": 3465,
+          "title": "Why You Must Avoid Abbreviations like \"Md\" or \"Mohd\" for the Name \"Muhammad\"",
+          "url": "https://iqs.org.in/blog/2023/12/02/avoid-use-of-abbreviations-like-md-or-mohd-for-the-name-muhammad/",
           "type": "post",
-          "views": 11
+          "views": 12
         },
         {
           "post_id": 2942,
           "title": "Alimiyat Course",
           "url": "https://iqs.org.in/courses/alimiyat-course/",
           "type": "lp_course",
+          "views": 11
+        },
+        {
+          "post_id": 6731,
+          "title": "Sharia Ruqyah Center Bangalore | Authentic Islamic Spiritual Healing | IQS",
+          "url": "https://iqs.org.in/ruqyah-bangalore/",
+          "type": "page",
+          "views": 11
+        },
+        {
+          "post_id": 5137,
+          "title": "The Islamic Obligation of Niqab: Understanding Face Covering in Islam",
+          "url": "https://iqs.org.in/blog/2025/04/05/the-islamic-obligation-of-niqab-understanding-face-covering-in-islam/",
+          "type": "post",
+          "views": 10
+        },
+        {
+          "post_id": 5135,
+          "title": "Why Terms Like \"Mohammedan\" Are Considered Inappropriate in Islamic Discourse | Theological & Historical Guide",
+          "url": "https://iqs.org.in/blog/2025/04/04/why-terms-like-mohammedan-are-considered-inappropriate-in-islamic-discourse/",
+          "type": "post",
           "views": 10
         },
         {
@@ -1305,48 +1319,20 @@
           "title": "Exploring Palindromes in the Quran: A Linguistic Miracle",
           "url": "https://iqs.org.in/blog/2024/07/05/exploring-palindromes-in-the-quran-a-linguistic-miracle/",
           "type": "post",
-          "views": 10
-        },
-        {
-          "post_id": 3465,
-          "title": "Why You Must Avoid Abbreviations like \"Md\" or \"Mohd\" for the Name \"Muhammad\"",
-          "url": "https://iqs.org.in/blog/2023/12/02/avoid-use-of-abbreviations-like-md-or-mohd-for-the-name-muhammad/",
-          "type": "post",
-          "views": 10
-        },
-        {
-          "post_id": 6729,
-          "title": "Hifz Quran Academy Bangalore | Full-Time & Online Memorization | IQS",
-          "url": "https://iqs.org.in/hifz-quran-bangalore/",
-          "type": "page",
           "views": 9
         },
         {
-          "post_id": 5135,
-          "title": "Why Terms Like \"Mohammedan\" Are Considered Inappropriate in Islamic Discourse | Theological & Historical Guide",
-          "url": "https://iqs.org.in/blog/2025/04/04/why-terms-like-mohammedan-are-considered-inappropriate-in-islamic-discourse/",
+          "post_id": 3836,
+          "title": "Superstitions in Islam: The Meaning of Bad Omens (Tiyarah) & How to Overcome Them | Complete Theological Guide",
+          "url": "https://iqs.org.in/blog/2024/06/07/the-importance-of-avoiding-superstitions-in-islam/",
           "type": "post",
-          "views": 9
-        },
-        {
-          "post_id": 324,
-          "title": "Contact Us",
-          "url": "https://iqs.org.in/contact-us/",
-          "type": "page",
           "views": 8
         },
         {
-          "post_id": 6561,
-          "title": "Authentic Islamic Books on Marriage and the Duties of a Muslim Husband(Qur\u2019an and Authentic Sunnah Only)",
-          "url": "https://iqs.org.in/blog/2026/01/26/authentic-islamic-books-on-marriage-and-the-duties-of-a-muslim-husbandquran-and-authentic-sunnah-only/",
-          "type": "post",
-          "views": 7
-        },
-        {
-          "post_id": 3967,
-          "title": "Lying: A Prohibited Act in Islam",
-          "url": "https://iqs.org.in/blog/2024/06/25/lying-a-prohibited-act-in-islam/",
-          "type": "post",
+          "post_id": 0,
+          "title": "Home page",
+          "url": "https://iqs.org.in/",
+          "type": "home",
           "views": 7
         },
         {
@@ -1357,37 +1343,30 @@
           "views": 7
         },
         {
-          "post_id": 0,
-          "title": "Home page",
-          "url": "https://iqs.org.in/",
-          "type": "home",
-          "views": 7
-        },
-        {
-          "post_id": 3836,
-          "title": "Superstitions in Islam: The Meaning of Bad Omens (Tiyarah) & How to Overcome Them | Complete Theological Guide",
-          "url": "https://iqs.org.in/blog/2024/06/07/the-importance-of-avoiding-superstitions-in-islam/",
-          "type": "post",
-          "views": 7
-        },
-        {
-          "post_id": 302,
-          "title": "About Us | Institute of Quran and Sunnah (IQS)",
-          "url": "https://iqs.org.in/about-us/",
+          "post_id": 6729,
+          "title": "Hifz Quran Academy Bangalore | Full-Time & Online Memorization | IQS",
+          "url": "https://iqs.org.in/hifz-quran-bangalore/",
           "type": "page",
-          "views": 6
+          "views": 7
         },
         {
-          "post_id": 6479,
-          "title": "Ultimate Guide to Ruqya: Quranic Healing & Sunnah Practices for Spiritual Protection",
-          "url": "https://iqs.org.in/blog/2025/08/03/ultimate-guide-to-ruqya-quranic-healing-sunnah-practices-for-spiritual-protection/",
+          "post_id": 4190,
+          "title": "Full-Time Hifz Program: Complete Quran Memorization with IQS & Hifz Focus\u2122",
+          "url": "https://iqs.org.in/blog/2024/07/20/full-time-hifz-program/",
           "type": "post",
-          "views": 5
+          "views": 7
         },
         {
           "post_id": 4312,
           "title": "Is it Shirk? A Practical Guide to Identifying and Avoiding Shirk in Islam",
           "url": "https://iqs.org.in/is-it-shirk/",
+          "type": "page",
+          "views": 5
+        },
+        {
+          "post_id": 302,
+          "title": "About Us | Institute of Quran and Sunnah (IQS)",
+          "url": "https://iqs.org.in/about-us/",
           "type": "page",
           "views": 5
         },
@@ -1399,23 +1378,30 @@
           "views": 4
         },
         {
-          "post_id": 4190,
-          "title": "Full-Time Hifz Program: Complete Quran Memorization with IQS & Hifz Focus\u2122",
-          "url": "https://iqs.org.in/blog/2024/07/20/full-time-hifz-program/",
+          "post_id": 2914,
+          "title": "Unlocking Spiritual Healing: The Power of Ruqyah in Islamic Tradition",
+          "url": "https://iqs.org.in/blog/2023/09/12/unlocking-spiritual-healing-the-power-of-ruqyah-in-islamic-tradition/",
           "type": "post",
           "views": 4
         },
         {
-          "post_id": 278,
-          "title": "Offered Services",
-          "url": "https://iqs.org.in/service-style-2/",
+          "post_id": 324,
+          "title": "Contact Us",
+          "url": "https://iqs.org.in/contact-us/",
           "type": "page",
           "views": 3
         },
         {
-          "post_id": 3193,
-          "title": "11 Profound Benefits of Istighfaar (Seeking Forgiveness) in Islam | Comprehensive Guide",
-          "url": "https://iqs.org.in/blog/2023/10/24/11-profound-benefits-of-istighfaar-seeking-forgiveness-in-islam/",
+          "post_id": 6479,
+          "title": "Ultimate Guide to Ruqya: Quranic Healing & Sunnah Practices for Spiritual Protection",
+          "url": "https://iqs.org.in/blog/2025/08/03/ultimate-guide-to-ruqya-quranic-healing-sunnah-practices-for-spiritual-protection/",
+          "type": "post",
+          "views": 3
+        },
+        {
+          "post_id": 6613,
+          "title": "Surah Al-Kahf: Unveiling the Deception of the Dunya",
+          "url": "https://iqs.org.in/blog/2026/04/11/surah-al-kahf-unveiling-the-deception-of-the-dunya/",
           "type": "post",
           "views": 3
         },
@@ -1427,9 +1413,9 @@
           "views": 3
         },
         {
-          "post_id": 2914,
-          "title": "Unlocking Spiritual Healing: The Power of Ruqyah in Islamic Tradition",
-          "url": "https://iqs.org.in/blog/2023/09/12/unlocking-spiritual-healing-the-power-of-ruqyah-in-islamic-tradition/",
+          "post_id": 3967,
+          "title": "Lying: A Prohibited Act in Islam",
+          "url": "https://iqs.org.in/blog/2024/06/25/lying-a-prohibited-act-in-islam/",
           "type": "post",
           "views": 3
         },
@@ -1448,16 +1434,30 @@
           "views": 3
         },
         {
-          "post_id": 6727,
-          "title": "Authentic Islamic Classes in Bangalore | Athari Creed & Classical Studies | IQS",
-          "url": "https://iqs.org.in/islamic-classes-bangalore/",
-          "type": "page",
-          "views": 2
+          "post_id": 6483,
+          "title": "Friendship Day in Islam: An Authentic Perspective",
+          "url": "https://iqs.org.in/blog/2025/08/03/friendship-day-in-islam-an-authentic-perspective/",
+          "type": "post",
+          "views": 3
+        },
+        {
+          "post_id": 6811,
+          "title": "The Complete Guide to Tajweed Errors: Lahn Jali vs. Lahn Khafi",
+          "url": "https://iqs.org.in/blog/2026/10/17/tajweed-error-categories-lahn-jali-vs-khafi/",
+          "type": "post",
+          "views": 3
         },
         {
           "post_id": 6690,
           "title": "Why Artificial Intelligence Chooses Islam: The Ultimate Proof of a Flawless System",
           "url": "https://iqs.org.in/blog/2026/06/03/why-artificial-intelligence-chooses-islam-the-ultimate-proof-of-a-flawless-system/",
+          "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 3193,
+          "title": "11 Profound Benefits of Istighfaar (Seeking Forgiveness) in Islam | Comprehensive Guide",
+          "url": "https://iqs.org.in/blog/2023/10/24/11-profound-benefits-of-istighfaar-seeking-forgiveness-in-islam/",
           "type": "post",
           "views": 2
         },
@@ -1483,17 +1483,17 @@
           "views": 2
         },
         {
-          "post_id": 6613,
-          "title": "Surah Al-Kahf: Unveiling the Deception of the Dunya",
-          "url": "https://iqs.org.in/blog/2026/04/11/surah-al-kahf-unveiling-the-deception-of-the-dunya/",
-          "type": "post",
-          "views": 2
-        },
-        {
           "post_id": 4183,
           "title": "Lessons from Surah al-Kahf: Understanding the Trial of Power",
           "url": "https://iqs.org.in/blog/2024/07/20/lessons-from-surah-al-kahf-trial-of-power/",
           "type": "post",
+          "views": 2
+        },
+        {
+          "post_id": 6730,
+          "title": "Islamic Classes for Sisters in Bangalore | Advanced Studies & Tajweed | IQS",
+          "url": "https://iqs.org.in/islamic-classes-for-sisters-bangalore/",
+          "type": "page",
           "views": 2
         },
         {
@@ -1504,10 +1504,10 @@
           "views": 2
         },
         {
-          "post_id": 6730,
-          "title": "Islamic Classes for Sisters in Bangalore | Advanced Studies & Tajweed | IQS",
-          "url": "https://iqs.org.in/islamic-classes-for-sisters-bangalore/",
-          "type": "page",
+          "post_id": 6815,
+          "title": "The Concept of Bid\u2018ah: Islam\u2019s Shield Against Religious Corruption",
+          "url": "https://iqs.org.in/blog/2026/10/26/concept-of-bidah-preservation-islam/",
+          "type": "post",
           "views": 2
         },
         {
@@ -1532,9 +1532,9 @@
           "views": 2
         },
         {
-          "post_id": 6483,
-          "title": "Friendship Day in Islam: An Authentic Perspective",
-          "url": "https://iqs.org.in/blog/2025/08/03/friendship-day-in-islam-an-authentic-perspective/",
+          "post_id": 3494,
+          "title": "The Prohibition of Begging in Light of Quranic and Sunnah Teachings",
+          "url": "https://iqs.org.in/blog/2023/12/03/the-prohibition-of-begging-in-light-of-quranic-and-sunnah-teachings/",
           "type": "post",
           "views": 2
         },
@@ -1551,34 +1551,6 @@
           "url": "https://iqs.org.in/tracker-app/",
           "type": "page",
           "views": 2
-        },
-        {
-          "post_id": 2594,
-          "title": "Quranic Sciences",
-          "url": "https://iqs.org.in/blog/services/quranic-sciences/",
-          "type": "services",
-          "views": 1
-        },
-        {
-          "post_id": 6477,
-          "title": "Why Every Muslim Must Prioritize Arabic: The Language That Connects Us to Allah and Islam | Complete Guide",
-          "url": "https://iqs.org.in/blog/2025/07/31/why-every-muslim-must-prioritize-arabic-the-language-that-connects-us-to-allah-and-islam/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 3789,
-          "title": "A Guide to Healing Through Quranic Recitation",
-          "url": "https://iqs.org.in/blog/2024/08/29/a-guide-to-healing-through-quranic-recitation/",
-          "type": "post",
-          "views": 1
-        },
-        {
-          "post_id": 3732,
-          "title": "Launching 3-month Online Tajweed Course for Sisters",
-          "url": "https://iqs.org.in/blog/2024/05/04/launching-3-month-online-tajweed-course-for-sisters/",
-          "type": "post",
-          "views": 1
         },
         {
           "post_id": 4173,
@@ -1602,9 +1574,16 @@
           "views": 1
         },
         {
-          "post_id": 6815,
-          "title": "The Concept of Bid\u2018ah: Islam\u2019s Shield Against Religious Corruption",
-          "url": "https://iqs.org.in/blog/2026/10/26/concept-of-bidah-preservation-islam/",
+          "post_id": 3732,
+          "title": "Launching 3-month Online Tajweed Course for Sisters",
+          "url": "https://iqs.org.in/blog/2024/05/04/launching-3-month-online-tajweed-course-for-sisters/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 3162,
+          "title": "Supplications for Travel and Transportation in Islam",
+          "url": "https://iqs.org.in/blog/2023/10/08/supplications-for-travel-and-transportation-in-islam/",
           "type": "post",
           "views": 1
         },
@@ -1623,9 +1602,16 @@
           "views": 1
         },
         {
-          "post_id": 3162,
-          "title": "Supplications for Travel and Transportation in Islam",
-          "url": "https://iqs.org.in/blog/2023/10/08/supplications-for-travel-and-transportation-in-islam/",
+          "post_id": 5096,
+          "title": "Eid ul-Fitr 2025 in Bengaluru: Prayer Timings and Venues Across the City",
+          "url": "https://iqs.org.in/blog/2025/03/30/eid-ul-fitr-2025-in-bengaluru-prayer-timings-and-venues-across-the-city/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 6605,
+          "title": "Islamic Summer Camp for Kids in Bangalore | IQS 2026",
+          "url": "https://iqs.org.in/blog/2026/04/03/islamic-summer-camp-for-kids-in-bangalore-iqs-2026/",
           "type": "post",
           "views": 1
         },
@@ -1640,6 +1626,20 @@
           "post_id": 5165,
           "title": "The Forgotten Sunnah: Why Islam Warns Against Image-Making and Photography",
           "url": "https://iqs.org.in/blog/2025/04/10/why-islam-warns-against-image-making/",
+          "type": "post",
+          "views": 1
+        },
+        {
+          "post_id": 278,
+          "title": "Offered Services",
+          "url": "https://iqs.org.in/service-style-2/",
+          "type": "page",
+          "views": 1
+        },
+        {
+          "post_id": 6495,
+          "title": "The Prophet's \ufdfa Definition of \"Rich\" Will Change How You See Your Life.",
+          "url": "https://iqs.org.in/blog/2025/09/02/the-prophets-%ef%b7%ba-definition-of-rich-will-change-how-you-see-your-life/",
           "type": "post",
           "views": 1
         }
