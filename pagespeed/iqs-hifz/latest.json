@@ -1,17 +1,17 @@
 {
   "name": "IQS - Hifz Focus",
   "url": "https://hifz.iqs.org.in/",
-  "timestamp": "2026-12-08T17:32:24Z",
+  "timestamp": "2026-12-09T19:50:23Z",
   "auditStatus": "success",
   "mobile": {
-    "performance": 89,
+    "performance": 88,
     "accessibility": 84,
     "bestPractices": 100,
     "seo": 83,
     "coreWebVitals": {
       "firstContentfulPaint": "0.9 s",
       "largestContentfulPaint": "2.9 s",
-      "totalBlockingTime": "250 ms",
+      "totalBlockingTime": "280 ms",
       "cumulativeLayoutShift": "0.078",
       "speedIndex": "2.1 s"
     }
@@ -24,9 +24,9 @@
     "coreWebVitals": {
       "firstContentfulPaint": "0.2 s",
       "largestContentfulPaint": "0.8 s",
-      "totalBlockingTime": "10 ms",
+      "totalBlockingTime": "50 ms",
       "cumulativeLayoutShift": "0.08",
-      "speedIndex": "0.5 s"
+      "speedIndex": "0.6 s"
     }
   }
 }

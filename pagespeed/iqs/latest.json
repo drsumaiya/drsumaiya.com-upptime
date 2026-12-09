@@ -1,19 +1,19 @@
 {
   "name": "IQS",
   "url": "https://iqs.org.in/",
-  "timestamp": "2026-12-08T17:32:04Z",
+  "timestamp": "2026-12-09T19:50:15Z",
   "auditStatus": "success",
   "mobile": {
-    "performance": 100,
+    "performance": 98,
     "accessibility": 91,
     "bestPractices": 100,
     "seo": 100,
     "coreWebVitals": {
-      "firstContentfulPaint": "1.2 s",
-      "largestContentfulPaint": "1.2 s",
-      "totalBlockingTime": "10 ms",
-      "cumulativeLayoutShift": "0.019",
-      "speedIndex": "1.2 s"
+      "firstContentfulPaint": "1.3 s",
+      "largestContentfulPaint": "2.3 s",
+      "totalBlockingTime": "20 ms",
+      "cumulativeLayoutShift": "0",
+      "speedIndex": "1.7 s"
     }
   },
   "desktop": {
@@ -22,11 +22,11 @@
     "bestPractices": 96,
     "seo": 100,
     "coreWebVitals": {
-      "firstContentfulPaint": "0.3 s",
-      "largestContentfulPaint": "0.7 s",
-      "totalBlockingTime": "10 ms",
+      "firstContentfulPaint": "0.4 s",
+      "largestContentfulPaint": "0.8 s",
+      "totalBlockingTime": "0 ms",
       "cumulativeLayoutShift": "0.003",
-      "speedIndex": "0.6 s"
+      "speedIndex": "0.5 s"
     }
   }
 }
