@@ -1,152 +1,96 @@
 {
-  "date_utc": "2026-12-11",
-  "timestamp": "2026-12-11 17:35:58 UTC",
+  "date_utc": "2026-12-12",
+  "timestamp": "2026-12-12 06:50:20 UTC",
   "project_id": "dr-sumaiya-com",
   "project_name": "DrSumaiya.com",
   "overall_status": "healthy",
-  "baseline_days": 13,
+  "baseline_days": 14,
   "baseline_mode": "robust_z_score",
   "summary_metrics": {
-    "human_sessions": 144,
-    "bot_sessions": 83,
-    "distinct_users": 145,
-    "bot_share": 0.3656,
-    "bot_to_human_ratio": 0.5764,
+    "human_sessions": 154,
+    "bot_sessions": 88,
+    "distinct_users": 163,
+    "bot_share": 0.3636,
+    "bot_to_human_ratio": 0.5714,
     "script_errors": 0,
-    "dead_clicks": 14,
+    "dead_clicks": 15,
     "rage_clicks": 0,
     "quickback_clicks": 0,
     "error_clicks": 0,
-    "average_scroll_depth": 20.64,
-    "average_active_time_sec": 47.3
+    "average_scroll_depth": 23.36,
+    "average_active_time_sec": 41.09
   },
   "z_metrics": {
     "script_error_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 13,
+      "sample_days": 14,
       "current": 0.0
     },
     "dead_click_pct": {
-      "median": 3.64,
-      "mad": 0.78,
-      "z_score": 0.18,
-      "sample_days": 13,
-      "current": 4.17
+      "median": 3.785,
+      "mad": 0.71,
+      "z_score": 0.91,
+      "sample_days": 14,
+      "current": 6.49
     },
     "rage_click_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 13,
+      "sample_days": 14,
       "current": 0.0
     },
     "quickback_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 13,
+      "sample_days": 14,
       "current": 0.0
     },
     "error_click_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 13,
+      "sample_days": 14,
       "current": 0.0
     },
     "average_scroll_depth": {
-      "median": 18.54,
-      "mad": 1.73,
-      "z_score": 0.47,
-      "sample_days": 13,
-      "current": 20.64
+      "median": 18.58,
+      "mad": 1.915,
+      "z_score": 1.07,
+      "sample_days": 14,
+      "current": 23.36
     },
     "average_active_time_sec": {
-      "median": 26.53,
-      "mad": 5.99,
-      "z_score": 2.34,
-      "sample_days": 13,
-      "current": 47.3
+      "median": 26.675,
+      "mad": 7.08,
+      "z_score": 1.37,
+      "sample_days": 14,
+      "current": 41.09
     },
     "bot_share": {
-      "median": 0.461,
-      "mad": 0.032,
+      "median": 0.459,
+      "mad": 0.034,
       "z_score": -1.28,
-      "sample_days": 13,
-      "current": 0.366
+      "sample_days": 14,
+      "current": 0.364
     },
     "distinct_users": {
-      "median": 168.0,
-      "mad": 20.0,
-      "z_score": -0.78,
-      "sample_days": 13,
-      "current": 145.0
+      "median": 164.5,
+      "mad": 21.0,
+      "z_score": -0.05,
+      "sample_days": 14,
+      "current": 163.0
     }
   },
   "anomalies": [],
   "device_anomalies": [],
   "browser_os_anomalies": [],
-  "bot_countries": [
-    {
-      "key": "China",
-      "human_sessions": 0,
-      "bot_sessions": 52,
-      "distinct_users": 0,
-      "pages_per_session": null,
-      "bot_share": 1.0,
-      "bot_to_human_ratio": 52.0,
-      "dead_clicks": 0,
-      "dead_click_pct": 0.0,
-      "excessive_scrolls": 0,
-      "excessive_scroll_pct": 0.0,
-      "rage_clicks": 0,
-      "rage_click_pct": 0.0,
-      "quickback_clicks": 0,
-      "quickback_pct": 0.0,
-      "script_errors": 0,
-      "script_error_pct": 0.0,
-      "error_clicks": 0,
-      "error_click_pct": 0.0,
-      "ux_sessions_base": 0,
-      "average_scroll_depth": 0.0,
-      "total_time_sec": 0,
-      "active_time_sec": 0
-    },
-    {
-      "key": "United States",
-      "human_sessions": 31,
-      "bot_sessions": 15,
-      "distinct_users": 31,
-      "pages_per_session": 1.0,
-      "bot_share": 0.3261,
-      "bot_to_human_ratio": 0.4839,
-      "dead_clicks": 1,
-      "dead_click_pct": 3.23,
-      "excessive_scrolls": 0,
-      "excessive_scroll_pct": 0.0,
-      "rage_clicks": 0,
-      "rage_click_pct": 0.0,
-      "quickback_clicks": 0,
-      "quickback_pct": 0.0,
-      "script_errors": 0,
-      "script_error_pct": 0.0,
-      "error_clicks": 0,
-      "error_click_pct": 0.0,
-      "ux_sessions_base": 31,
-      "average_scroll_depth": 11.19,
-      "total_time_sec": 32,
-      "active_time_sec": 30
-    }
-  ],
+  "bot_countries": [],
   "geo_bounce_anomalies": [],
-  "channel_totals": {
-    "Other": 48,
-    "Direct": 33,
-    "OrganicSearch": 49,
-    "Referral": 15
-  },
+  "channel_totals": {},
   "channel_drops": [],
   "url_faults": [],
   "upptime_health": {
