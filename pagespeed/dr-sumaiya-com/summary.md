@@ -1,6 +1,6 @@
 ## DrSumaiya.com — [`https://drsumaiya.com/`](https://drsumaiya.com/)
 
-> Last updated: `2026-12-11T22:45:10Z`
+> Last updated: `2026-12-12T21:26:02Z`
 
 ### 📱 Mobile
 
@@ -16,15 +16,15 @@
 | --- | --- |
 | First Contentful Paint | 1.2 s |
 | Largest Contentful Paint | 1.2 s |
-| Total Blocking Time | 10 ms |
-| Cumulative Layout Shift | 0.017 |
-| Speed Index | 1.6 s |
+| Total Blocking Time | 20 ms |
+| Cumulative Layout Shift | 0.044 |
+| Speed Index | 1.5 s |
 
 ### 🖥️ Desktop
 
 | Category | Score |
 | --- | --- |
-| Performance | 81 |
+| Performance | 100 |
 | Accessibility | 96 |
 | Best Practices | 100 |
 | SEO | 92 |
@@ -35,7 +35,7 @@
 | First Contentful Paint | 0.3 s |
 | Largest Contentful Paint | 0.3 s |
 | Total Blocking Time | 40 ms |
-| Cumulative Layout Shift | 0.4 |
-| Speed Index | 0.6 s |
+| Cumulative Layout Shift | 0.005 |
+| Speed Index | 0.5 s |
 
 ---
