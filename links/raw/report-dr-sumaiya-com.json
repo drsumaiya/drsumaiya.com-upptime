@@ -9,7 +9,7 @@
   "remaps": 0,
   "excludes": 20,
   "errors": 0,
-  "cached": 28,
+  "cached": 30,
   "success_map": {},
   "error_map": {},
   "timeout_map": {},
@@ -18,48 +18,33 @@
   "excluded_map": {
     "https://drsumaiya.com/": [
       {
-        "url": "https://wa.me/917208660987",
-        "status": {
-          "text": "Excluded",
-          "details": "This is due to your 'exclude' values"
-        },
-        "span": {
-          "line": 265,
-          "column": 10
-        },
-        "duration": {
-          "secs": 0,
-          "nanos": 1332
-        }
-      },
-      {
-        "url": "tel:+918296129098",
-        "status": {
-          "text": "Excluded",
-          "details": "This is due to your 'exclude' values"
-        },
-        "span": {
-          "line": 270,
-          "column": 12
-        },
-        "duration": {
-          "secs": 0,
-          "nanos": 100
-        }
-      },
-      {
         "url": "https://wa.me/917208660987?text=Hi%20Dr.%20Sumaiya%2C%20I%20would%20like%20to%20inquire%20about%20a%20consultation",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 172,
+          "line": 189,
           "column": 10
         },
         "duration": {
           "secs": 0,
-          "nanos": 691
+          "nanos": 1073
+        }
+      },
+      {
+        "url": "https://wa.me/917208660987?text=Hi%20Dr.%20Sumaiya%2C%20I%20would%20like%20to%20inquire%20about%20a%20diet%20consultation",
+        "status": {
+          "text": "Excluded",
+          "details": "This is due to your 'exclude' values"
+        },
+        "span": {
+          "line": 240,
+          "column": 36
+        },
+        "duration": {
+          "secs": 0,
+          "nanos": 946
         }
       },
       {
@@ -69,12 +54,12 @@
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 272,
+          "line": 275,
           "column": 10
         },
         "duration": {
           "secs": 0,
-          "nanos": 2143
+          "nanos": 1929
         }
       },
       {
@@ -84,12 +69,12 @@
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 177,
+          "line": 180,
           "column": 10
         },
         "duration": {
           "secs": 0,
-          "nanos": 1042
+          "nanos": 280
         }
       },
       {
@@ -99,27 +84,57 @@
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 192,
+          "line": 195,
           "column": 10
         },
         "duration": {
           "secs": 0,
-          "nanos": 751
+          "nanos": 842
         }
       },
       {
-        "url": "https://in.linkedin.com/in/dr-sumaiya-petiwala-19972b21",
+        "url": "https://wa.me/917208660987?text=Hi%20Dr.%20Sumaiya%2C%20I%20would%20like%20to%20inquire%20about%20a%20consultation",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 262,
+          "line": 50,
           "column": 10
         },
         "duration": {
           "secs": 0,
-          "nanos": 24797
+          "nanos": 3031
+        }
+      },
+      {
+        "url": "tel:+918296129098",
+        "status": {
+          "text": "Excluded",
+          "details": "This is due to your 'exclude' values"
+        },
+        "span": {
+          "line": 181,
+          "column": 10
+        },
+        "duration": {
+          "secs": 0,
+          "nanos": 158
+        }
+      },
+      {
+        "url": "https://www.facebook.com/DrSumaiyaRD/",
+        "status": {
+          "text": "Excluded",
+          "details": "This is due to your 'exclude' values"
+        },
+        "span": {
+          "line": 266,
+          "column": 10
+        },
+        "duration": {
+          "secs": 0,
+          "nanos": 12268
         }
       },
       {
@@ -129,12 +144,27 @@
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 283,
+          "line": 41,
           "column": 10
         },
         "duration": {
           "secs": 0,
-          "nanos": 26880
+          "nanos": 23162
+        }
+      },
+      {
+        "url": "https://twitter.com/DrNutricare",
+        "status": {
+          "text": "Excluded",
+          "details": "This is due to your 'exclude' values"
+        },
+        "span": {
+          "line": 267,
+          "column": 10
+        },
+        "duration": {
+          "secs": 0,
+          "nanos": 480
         }
       },
       {
@@ -149,37 +179,22 @@
         },
         "duration": {
           "secs": 0,
-          "nanos": 90
+          "nanos": 148
         }
       },
       {
-        "url": "tel:+917208660987",
+        "url": "https://wa.me/917208660987",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 269,
-          "column": 12
-        },
-        "duration": {
-          "secs": 0,
-          "nanos": 481
-        }
-      },
-      {
-        "url": "https://wa.me/917208660987?text=Hi%20Dr.%20Sumaiya%2C%20I%20would%20like%20to%20inquire%20about%20a%20consultation",
-        "status": {
-          "text": "Excluded",
-          "details": "This is due to your 'exclude' values"
-        },
-        "span": {
-          "line": 47,
+          "line": 268,
           "column": 10
         },
         "duration": {
           "secs": 0,
-          "nanos": 1432
+          "nanos": 4174
         }
       },
       {
@@ -189,42 +204,12 @@
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 178,
-          "column": 10
+          "line": 273,
+          "column": 12
         },
         "duration": {
           "secs": 0,
-          "nanos": 100
-        }
-      },
-      {
-        "url": "tel:+917208660987",
-        "status": {
-          "text": "Excluded",
-          "details": "This is due to your 'exclude' values"
-        },
-        "span": {
-          "line": 185,
-          "column": 10
-        },
-        "duration": {
-          "secs": 0,
-          "nanos": 90
-        }
-      },
-      {
-        "url": "https://wa.me/917208660987?text=Hi%20Dr.%20Sumaiya%2C%20I%20would%20like%20to%20inquire%20about%20a%20consultation",
-        "status": {
-          "text": "Excluded",
-          "details": "This is due to your 'exclude' values"
-        },
-        "span": {
-          "line": 186,
-          "column": 10
-        },
-        "duration": {
-          "secs": 0,
-          "nanos": 2173
+          "nanos": 142
         }
       },
       {
@@ -234,31 +219,16 @@
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 38,
+          "line": 286,
           "column": 10
         },
         "duration": {
           "secs": 0,
-          "nanos": 13219
+          "nanos": 2608
         }
       },
       {
-        "url": "https://wa.me/917208660987?text=Hi%20Dr.%20Sumaiya%2C%20I%20would%20like%20to%20inquire%20about%20a%20diet%20consultation",
-        "status": {
-          "text": "Excluded",
-          "details": "This is due to your 'exclude' values"
-        },
-        "span": {
-          "line": 237,
-          "column": 36
-        },
-        "duration": {
-          "secs": 0,
-          "nanos": 761
-        }
-      },
-      {
-        "url": "https://www.facebook.com/DrSumaiyaRD/",
+        "url": "https://www.instagram.com/drsumaiyasnutricare/",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
@@ -269,7 +239,22 @@
         },
         "duration": {
           "secs": 0,
-          "nanos": 9444
+          "nanos": 27920
+        }
+      },
+      {
+        "url": "https://wa.me/917208660987?text=Hi%20Dr.%20Sumaiya%2C%20I%20would%20like%20to%20inquire%20about%20a%20consultation",
+        "status": {
+          "text": "Excluded",
+          "details": "This is due to your 'exclude' values"
+        },
+        "span": {
+          "line": 175,
+          "column": 10
+        },
+        "duration": {
+          "secs": 0,
+          "nanos": 878
         }
       },
       {
@@ -279,49 +264,64 @@
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 151,
+          "line": 154,
           "column": 36
         },
         "duration": {
           "secs": 0,
-          "nanos": 12719
+          "nanos": 6097
         }
       },
       {
-        "url": "https://www.instagram.com/drsumaiyasnutricare/",
+        "url": "https://in.linkedin.com/in/dr-sumaiya-petiwala-19972b21",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 260,
+          "line": 265,
           "column": 10
         },
         "duration": {
           "secs": 0,
-          "nanos": 29464
+          "nanos": 25964
         }
       },
       {
-        "url": "https://twitter.com/DrNutricare",
+        "url": "tel:+917208660987",
         "status": {
           "text": "Excluded",
           "details": "This is due to your 'exclude' values"
         },
         "span": {
-          "line": 264,
+          "line": 272,
+          "column": 12
+        },
+        "duration": {
+          "secs": 0,
+          "nanos": 358
+        }
+      },
+      {
+        "url": "tel:+917208660987",
+        "status": {
+          "text": "Excluded",
+          "details": "This is due to your 'exclude' values"
+        },
+        "span": {
+          "line": 191,
           "column": 10
         },
         "duration": {
           "secs": 0,
-          "nanos": 351
+          "nanos": 153
         }
       }
     ]
   },
   "duration": {
-    "secs": 12,
-    "nanos": 76698367
+    "secs": 10,
+    "nanos": 35558484
   },
   "detailed_stats": false
-}[Full Github Actions output](https://github.com/drsumaiya/drsumaiya.com-upptime/actions/runs/47615407479?check_suite_focus=true)
+}[Full Github Actions output](https://github.com/drsumaiya/drsumaiya.com-upptime/actions/runs/49105798920?check_suite_focus=true)
