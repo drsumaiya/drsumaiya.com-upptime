@@ -1,12 +1,12 @@
 # 🤖 Search Engine Indexing & SEO Health Report
-> Last updated: `2026-12-12 20:27:05 UTC`
+> Last updated: `2026-12-13 19:45:02 UTC`
 
 Automated daily audit of `robots.txt` directives (de-indexing guard) and XML Sitemaps.
 
 | Site | robots.txt | Sitemap | Indexing Status | Details |
 | :--- | :---: | :---: | :---: | :--- |
-| **DrSumaiya.com** | ❌ Failed | ❌ Broken | 🟥 Degraded | robots.txt fetch failed: <urlopen error [Errno 101] Network is unreachable> Sitemap fetch / parse failed: <urlopen error [Errno 101] Network is unreachable> |
-| **IQS** | ❌ Failed | ❌ Broken | 🟥 Degraded | robots.txt fetch failed: <urlopen error [Errno 101] Network is unreachable> Sitemap fetch / parse failed: <urlopen error [Errno 101] Network is unreachable> |
+| **DrSumaiya.com** | ✅ OK | ✅ Valid (4 sub-sitemaps) | 🟩 Healthy | All directives & sitemaps verified. |
+| **IQS** | ✅ OK | ✅ Valid (7 sub-sitemaps) | 🟩 Healthy | All directives & sitemaps verified. |
 | **IQS - Hifz Focus** | ✅ OK | ✅ Valid (23 URLs) | 🟩 Healthy | All directives & sitemaps verified. |
 | **Crecomy** | ✅ OK | ✅ Valid (30 URLs) | 🟩 Healthy | All directives & sitemaps verified. |
 
