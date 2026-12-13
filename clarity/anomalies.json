@@ -1,88 +1,88 @@
 {
-  "date_utc": "2026-12-12",
-  "timestamp": "2026-12-12 06:50:20 UTC",
+  "date_utc": "2026-12-13",
+  "timestamp": "2026-12-13 05:25:59 UTC",
   "project_id": "dr-sumaiya-com",
   "project_name": "DrSumaiya.com",
   "overall_status": "healthy",
-  "baseline_days": 14,
+  "baseline_days": 15,
   "baseline_mode": "robust_z_score",
   "summary_metrics": {
-    "human_sessions": 154,
-    "bot_sessions": 88,
-    "distinct_users": 163,
-    "bot_share": 0.3636,
-    "bot_to_human_ratio": 0.5714,
+    "human_sessions": 98,
+    "bot_sessions": 79,
+    "distinct_users": 100,
+    "bot_share": 0.4463,
+    "bot_to_human_ratio": 0.8061,
     "script_errors": 0,
-    "dead_clicks": 15,
+    "dead_clicks": 4,
     "rage_clicks": 0,
     "quickback_clicks": 0,
     "error_clicks": 0,
-    "average_scroll_depth": 23.36,
-    "average_active_time_sec": 41.09
+    "average_scroll_depth": 20.47,
+    "average_active_time_sec": 24.36
   },
   "z_metrics": {
     "script_error_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 14,
+      "sample_days": 15,
       "current": 0.0
     },
     "dead_click_pct": {
-      "median": 3.785,
-      "mad": 0.71,
-      "z_score": 0.91,
-      "sample_days": 14,
-      "current": 6.49
+      "median": 3.93,
+      "mad": 0.69,
+      "z_score": -0.29,
+      "sample_days": 15,
+      "current": 3.06
     },
     "rage_click_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 14,
+      "sample_days": 15,
       "current": 0.0
     },
     "quickback_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 14,
+      "sample_days": 15,
       "current": 0.0
     },
     "error_click_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 14,
+      "sample_days": 15,
       "current": 0.0
     },
     "average_scroll_depth": {
-      "median": 18.58,
-      "mad": 1.915,
-      "z_score": 1.07,
-      "sample_days": 14,
-      "current": 23.36
+      "median": 18.62,
+      "mad": 2.02,
+      "z_score": 0.42,
+      "sample_days": 15,
+      "current": 20.47
     },
     "average_active_time_sec": {
-      "median": 26.675,
-      "mad": 7.08,
-      "z_score": 1.37,
-      "sample_days": 14,
-      "current": 41.09
+      "median": 26.82,
+      "mad": 8.17,
+      "z_score": -0.2,
+      "sample_days": 15,
+      "current": 24.36
     },
     "bot_share": {
-      "median": 0.459,
-      "mad": 0.034,
-      "z_score": -1.28,
-      "sample_days": 14,
-      "current": 0.364
+      "median": 0.457,
+      "mad": 0.038,
+      "z_score": -0.14,
+      "sample_days": 15,
+      "current": 0.446
     },
     "distinct_users": {
-      "median": 164.5,
-      "mad": 21.0,
-      "z_score": -0.05,
-      "sample_days": 14,
-      "current": 163.0
+      "median": 163.0,
+      "mad": 19.0,
+      "z_score": -2.24,
+      "sample_days": 15,
+      "current": 100.0
     }
   },
   "anomalies": [],
@@ -105,11 +105,11 @@
         "uptime_week": "100.00%",
         "time_day_ms": 170,
         "time_week_ms": 280,
-        "p95_ms_24h": 170,
-        "max_ms_24h": 170,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       },
@@ -122,11 +122,11 @@
         "uptime_week": "100.00%",
         "time_day_ms": 535,
         "time_week_ms": 388,
-        "p95_ms_24h": 535,
-        "max_ms_24h": 535,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       },
@@ -139,11 +139,11 @@
         "uptime_week": "100.00%",
         "time_day_ms": 330,
         "time_week_ms": 258,
-        "p95_ms_24h": 330,
-        "max_ms_24h": 330,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       },
@@ -156,11 +156,11 @@
         "uptime_week": "100.00%",
         "time_day_ms": 424,
         "time_week_ms": 407,
-        "p95_ms_24h": 424,
-        "max_ms_24h": 424,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       },
@@ -173,11 +173,11 @@
         "uptime_week": "100.00%",
         "time_day_ms": 409,
         "time_week_ms": 427,
-        "p95_ms_24h": 409,
-        "max_ms_24h": 409,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       },
@@ -190,11 +190,11 @@
         "uptime_week": "100.00%",
         "time_day_ms": 336,
         "time_week_ms": 288,
-        "p95_ms_24h": 336,
-        "max_ms_24h": 336,
+        "p95_ms_24h": null,
+        "max_ms_24h": null,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       }
@@ -205,9 +205,9 @@
   "forms_all_pass": true,
   "popularity_context": {
     "available": true,
-    "views_24h": 105,
-    "views_7d": 976,
-    "daily_avg_7d": 139.4
+    "views_24h": 97,
+    "views_7d": 983,
+    "daily_avg_7d": 140.4
   },
   "correlations": []
 }
