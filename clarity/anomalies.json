@@ -1,165 +1,97 @@
 {
-  "date_utc": "2026-12-13",
-  "timestamp": "2026-12-13 15:29:12 UTC",
+  "date_utc": "2026-12-14",
+  "timestamp": "2026-12-14 04:42:42 UTC",
   "project_id": "dr-sumaiya-com",
   "project_name": "DrSumaiya.com",
-  "overall_status": "warning",
-  "baseline_days": 15,
+  "overall_status": "healthy",
+  "baseline_days": 16,
   "baseline_mode": "robust_z_score",
   "summary_metrics": {
-    "human_sessions": 80,
-    "bot_sessions": 81,
-    "distinct_users": 83,
-    "bot_share": 0.5031,
-    "bot_to_human_ratio": 1.0125,
+    "human_sessions": 100,
+    "bot_sessions": 128,
+    "distinct_users": 103,
+    "bot_share": 0.5614,
+    "bot_to_human_ratio": 1.28,
     "script_errors": 0,
-    "dead_clicks": 2,
+    "dead_clicks": 0,
     "rage_clicks": 0,
     "quickback_clicks": 0,
     "error_clicks": 0,
-    "average_scroll_depth": 18.95,
-    "average_active_time_sec": 23.5
+    "average_scroll_depth": 18.8,
+    "average_active_time_sec": 22.24
   },
   "z_metrics": {
     "script_error_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 15,
+      "sample_days": 16,
       "current": 0.0
     },
     "dead_click_pct": {
-      "median": 3.93,
-      "mad": 0.69,
-      "z_score": -0.48,
-      "sample_days": 15,
-      "current": 2.5
+      "median": 3.785,
+      "mad": 0.88,
+      "z_score": -1.28,
+      "sample_days": 16,
+      "current": 0.0
     },
     "rage_click_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 15,
+      "sample_days": 16,
       "current": 0.0
     },
     "quickback_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 15,
+      "sample_days": 16,
       "current": 0.0
     },
     "error_click_pct": {
       "median": 0.0,
       "mad": 0.0,
       "z_score": 0.0,
-      "sample_days": 15,
+      "sample_days": 16,
       "current": 0.0
     },
     "average_scroll_depth": {
-      "median": 18.62,
-      "mad": 2.02,
-      "z_score": 0.07,
-      "sample_days": 15,
-      "current": 18.95
+      "median": 18.785,
+      "mad": 1.915,
+      "z_score": 0.0,
+      "sample_days": 16,
+      "current": 18.8
     },
     "average_active_time_sec": {
-      "median": 26.82,
-      "mad": 8.17,
-      "z_score": -0.27,
-      "sample_days": 15,
-      "current": 23.5
+      "median": 26.675,
+      "mad": 7.08,
+      "z_score": -0.42,
+      "sample_days": 16,
+      "current": 22.24
     },
     "bot_share": {
-      "median": 0.457,
-      "mad": 0.038,
-      "z_score": 0.63,
-      "sample_days": 15,
-      "current": 0.503
+      "median": 0.459,
+      "mad": 0.039,
+      "z_score": 1.39,
+      "sample_days": 16,
+      "current": 0.561
     },
     "distinct_users": {
-      "median": 163.0,
-      "mad": 19.0,
-      "z_score": -2.84,
-      "sample_days": 15,
-      "current": 83.0
+      "median": 162.0,
+      "mad": 22.5,
+      "z_score": -1.77,
+      "sample_days": 16,
+      "current": 103.0
     }
   },
-  "anomalies": [
-    {
-      "scope": "site",
-      "metric": "distinct_users",
-      "severity": "medium",
-      "current": 83.0,
-      "baseline_median": 163.0,
-      "z_score": -2.84,
-      "reason": "robust_z_score"
-    }
-  ],
+  "anomalies": [],
   "device_anomalies": [],
   "browser_os_anomalies": [],
-  "bot_countries": [
-    {
-      "key": "China",
-      "human_sessions": 0,
-      "bot_sessions": 44,
-      "distinct_users": 0,
-      "pages_per_session": null,
-      "bot_share": 1.0,
-      "bot_to_human_ratio": 44.0,
-      "dead_clicks": 0,
-      "dead_click_pct": 0.0,
-      "excessive_scrolls": 0,
-      "excessive_scroll_pct": 0.0,
-      "rage_clicks": 0,
-      "rage_click_pct": 0.0,
-      "quickback_clicks": 0,
-      "quickback_pct": 0.0,
-      "script_errors": 0,
-      "script_error_pct": 0.0,
-      "error_clicks": 0,
-      "error_click_pct": 0.0,
-      "ux_sessions_base": 0,
-      "average_scroll_depth": 0.0,
-      "total_time_sec": 0,
-      "active_time_sec": 0
-    },
-    {
-      "key": "United States",
-      "human_sessions": 22,
-      "bot_sessions": 13,
-      "distinct_users": 22,
-      "pages_per_session": 1.0,
-      "bot_share": 0.3714,
-      "bot_to_human_ratio": 0.5909,
-      "dead_clicks": 0,
-      "dead_click_pct": 0.0,
-      "excessive_scrolls": 0,
-      "excessive_scroll_pct": 0.0,
-      "rage_clicks": 0,
-      "rage_click_pct": 0.0,
-      "quickback_clicks": 0,
-      "quickback_pct": 0.0,
-      "script_errors": 0,
-      "script_error_pct": 0.0,
-      "error_clicks": 0,
-      "error_click_pct": 0.0,
-      "ux_sessions_base": 22,
-      "average_scroll_depth": 10.48,
-      "total_time_sec": 23,
-      "active_time_sec": 23
-    }
-  ],
+  "bot_countries": [],
   "geo_bounce_anomalies": [],
-  "channel_totals": {
-    "Other": 39,
-    "OrganicSearch": 25,
-    "Direct": 11,
-    "Referral": 9
-  },
-  "channel_drops": [
-    "OrganicSearch dropped to 25 (median 45.0, z=-3.37)"
-  ],
+  "channel_totals": {},
+  "channel_drops": [],
   "url_faults": [],
   "upptime_health": {
     "all_up": true,
@@ -177,7 +109,7 @@
         "max_ms_24h": 351,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       },
@@ -194,7 +126,7 @@
         "max_ms_24h": 243,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       },
@@ -211,7 +143,7 @@
         "max_ms_24h": 446,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       },
@@ -228,7 +160,7 @@
         "max_ms_24h": 303,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       },
@@ -245,7 +177,7 @@
         "max_ms_24h": 311,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       },
@@ -262,7 +194,7 @@
         "max_ms_24h": 116,
         "transitions_24h": 0,
         "down_checks_24h": 0,
-        "status_issues_24h": 0,
+        "status_issues_24h": 1,
         "latency_spike": false,
         "flapping_or_down": false
       }
@@ -277,21 +209,5 @@
     "views_7d": 959,
     "daily_avg_7d": 137.0
   },
-  "correlations": [
-    {
-      "id": "real-traffic-drop",
-      "severity": "medium",
-      "title": "Human Traffic Drop Across Clarity & Origin Views",
-      "signals": [
-        "Clarity distinct users: 83 (baseline median 163.0)",
-        "Origin 24h views: 66 (7d avg 137.0)",
-        "OrganicSearch dropped to 25 (median 45.0, z=-3.37)"
-      ],
-      "likely_root_cause": "SEO ranking/indexing dip, broken social/campaign link, or multi-hour outage.",
-      "recommended_actions": [
-        "Check seo/latest.json, links/latest.json, and Google Search Console for indexing drops.",
-        "Verify acquisition channels (OrganicSearch vs Social/Referral) in clarity/summary.md."
-      ]
-    }
-  ]
+  "correlations": []
 }
