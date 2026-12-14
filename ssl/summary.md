@@ -1,17 +1,17 @@
 # 🔒 SSL/TLS Certificate Health & Expiry Report
-> Last updated: `2026-12-13 18:50:51 UTC`
+> Last updated: `2026-12-14 20:26:35 UTC`
 
 Automated daily audit of TLS certificates, expiration countdowns, SAN coverage, and cipher suites.
 
 | Site | Hostname | Status | Days Left | Expires On | Issuer | TLS | Details |
 | :--- | :--- | :---: | :---: | :--- | :--- | :---: | :--- |
-| **DrSumaiya.com** | `drsumaiya.com` | 🟩 Healthy | **58.4d** | 2027-02-10 | Let's Encrypt (YE1) | TLSv1.3 | Certificate valid and trusted. |
-| **DrSumaiya - Status** | `status.drsumaiya.com` | 🟩 Healthy | **38.9d** | 2027-01-21 | Let's Encrypt (YR1) | TLSv1.3 | Certificate valid and trusted. |
-| **IQS** | `iqs.org.in` | 🟩 Healthy | **57.1d** | 2027-02-08 | Let's Encrypt (YE2) | TLSv1.3 | Certificate valid and trusted. |
-| **IQS - Hifz Focus** | `hifz.iqs.org.in` | 🟩 Healthy | **61.7d** | 2027-02-13 | Google Trust Services (WR3) | TLSv1.3 | Certificate valid and trusted. |
-| **Hifz Focus App** | `hifzfocus.com` | 🟩 Healthy | **66.8d** | 2027-02-18 | Let's Encrypt (YE1) | TLSv1.3 | Certificate valid and trusted. |
-| **Crecomy** | `crecomy.com` | 🟩 Healthy | **75.6d** | 2027-02-27 | Let's Encrypt (YR1) | TLSv1.3 | Certificate valid and trusted. |
-| **Crecomy - WWW** | `www.crecomy.com` | 🟩 Healthy | **78.1d** | 2027-03-01 | Let's Encrypt (YR2) | TLSv1.3 | Certificate valid and trusted. |
+| **DrSumaiya.com** | `drsumaiya.com` | 🟩 Healthy | **57.3d** | 2027-02-10 | Let's Encrypt (YE1) | TLSv1.3 | Certificate valid and trusted. |
+| **DrSumaiya - Status** | `status.drsumaiya.com` | 🟩 Healthy | **37.8d** | 2027-01-21 | Let's Encrypt (YR1) | TLSv1.3 | Certificate valid and trusted. |
+| **IQS** | `iqs.org.in` | 🟩 Healthy | **56.0d** | 2027-02-08 | Let's Encrypt (YE2) | TLSv1.3 | Certificate valid and trusted. |
+| **IQS - Hifz Focus** | `hifz.iqs.org.in` | 🟩 Healthy | **60.6d** | 2027-02-13 | Google Trust Services (WR3) | TLSv1.3 | Certificate valid and trusted. |
+| **Hifz Focus App** | `hifzfocus.com` | 🟩 Healthy | **65.7d** | 2027-02-18 | Let's Encrypt (YE1) | TLSv1.3 | Certificate valid and trusted. |
+| **Crecomy** | `crecomy.com` | 🟩 Healthy | **74.5d** | 2027-02-27 | Let's Encrypt (YR1) | TLSv1.3 | Certificate valid and trusted. |
+| **Crecomy - WWW** | `www.crecomy.com` | 🟩 Healthy | **77.0d** | 2027-03-01 | Let's Encrypt (YR2) | TLSv1.3 | Certificate valid and trusted. |
 
 ### Diagnostic Thresholds:
 * **🚨 Critical Alert (`<= 7 days` or expired):** Immediate action required. Potential outage imminent.
