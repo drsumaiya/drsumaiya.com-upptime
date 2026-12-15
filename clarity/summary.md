@@ -1,19 +1,19 @@
 # 🔍 Clarity UX & Upptime Correlation Report — DrSumaiya.com
-*Date: `2026-12-14` • Audited: `2026-12-14 16:49:13 UTC` • Profile: `full` • Status: **🟢 Healthy** • Baseline: `16d` (`robust_z_score`)*
+*Date: `2026-12-15` • Audited: `2026-12-15 21:09:56 UTC` • Profile: `full` • Status: **🟢 Healthy** • Baseline: `17d` (`robust_z_score`)*
 
 ## 📊 Daily Real-User & Bot Summary
 | Metric | Value | Baseline Median | Robust Z-Score |
 | :--- | :---: | :---: | :---: |
-| **Human Sessions** | 131 | — | `—` |
-| **Distinct Users (Project)** | 133 | 162.0 | `-0.87` |
-| **Bot Sessions** | 137 | — | `—` |
-| **Bot Share (`bots / all`)** | 51.1% | 45.9% | `0.71` |
+| **Human Sessions** | 137 | — | `—` |
+| **Distinct Users (Project)** | 139 | 161.0 | `-0.57` |
+| **Bot Sessions** | 94 | — | `—` |
+| **Bot Share (`bots / all`)** | 40.7% | 46.1% | `-0.72` |
 | **Script Errors (`%`)** | 0 (0.00%) | 0.0 | `0.0` |
-| **Dead Clicks (`%`)** | 23 (6.87%) | 3.785 | `1.04` |
+| **Dead Clicks (`%`)** | 75 (7.30%) | 3.93 | `1.14` |
 | **Rage Clicks (`%`)** | 0 (0.00%) | 0.0 | `0.0` |
-| **Quickbacks (`%`)** | 1 (0.76%) | 0.0 | `0.26` |
-| **Avg Scroll Depth** | 18.3% | 18.785 | `-0.12` |
-| **Avg Active Time** | 24.5s | 26.675 | `-0.21` |
+| **Quickbacks (`%`)** | 0 (0.00%) | 0.0 | `0.0` |
+| **Avg Scroll Depth** | 25.0% | 18.62 | `1.43` |
+| **Avg Active Time** | 37.8s | 26.53 | `1.27` |
 
 ## 🔗 Cross-Source Correlation Findings
 *No cross-source anomalies or frontend/infra correlations triggered.*
@@ -21,71 +21,69 @@
 ## 📱 Device Isolation (Mobile vs PC vs Tablet)
 | Device | Human Sessions | Bot Sessions | Dead Click % | Rage Click % | Script Errors | Scroll Depth | Active Time |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Mobile** | 54 | 69 | 5.56% | 0.00% | 0 | 23.0% | 27s |
-| **PC** | 74 | 63 | 6.76% | 0.00% | 0 | 18.8% | 25s |
-| **Tablet** | 4 | 0 | 25.00% | 0.00% | 0 | 12.2% | 65s |
-| **Other** | 0 | 14 | 0.00% | 0.00% | 0 | 0.0% | 0s |
+| **Mobile** | 40 | 31 | 2.50% | 0.00% | 0 | 19.9% | 27s |
+| **PC** | 97 | 34 | 9.28% | 0.00% | 0 | 29.5% | 47s |
+| **Tablet** | 2 | 0 | 0.00% | 0.00% | 0 | 17.5% | 2s |
+| **Other** | 0 | 31 | 0.00% | 0.00% | 0 | 0.0% | 0s |
 
 ## 🌐 Top Browser × OS Pairings
 | Browser / OS | Human Sessions | Bot Sessions | Dead Click % | Script Errors | Scroll Depth |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Chrome / Windows** | 44 | 34 | 4.55% | 0 | 20.4% |
-| **ChromeMobile / Android** | 31 | 17 | 6.45% | 0 | 26.9% |
-| **Edge / Windows** | 20 | 0 | 15.00% | 0 | 15.2% |
-| **MobileSafari / IOS** | 12 | 11 | 8.33% | 0 | 8.8% |
-| **Chrome / MacOSX** | 6 | 3 | 0.00% | 0 | 19.5% |
-| **ChromeMobile / IOS** | 6 | 1 | 0.00% | 0 | 22.3% |
-| **GoogleApp / IOS** | 4 | 0 | 25.00% | 0 | 15.0% |
-| **Chrome / Linux** | 2 | 5 | 0.00% | 0 | 41.0% |
-| **SamsungInternet / Android** | 2 | 0 | 0.00% | 0 | 75.5% |
-| **Other / MacOSX** | 2 | 0 | 0.00% | 0 | 9.0% |
+| **Chrome / Windows** | 41 | 7 | 7.32% | 0 | 25.8% |
+| **Chrome / ChromeOS** | 20 | 0 | 15.00% | 0 | 13.8% |
+| **MobileSafari / IOS** | 18 | 11 | 0.00% | 0 | 11.1% |
+| **ChromeMobile / Android** | 16 | 17 | 6.25% | 0 | 20.0% |
+| **Chrome / Linux** | 10 | 6 | 0.00% | 0 | 65.6% |
+| **Edge / Windows** | 10 | 0 | 10.00% | 0 | 16.8% |
+| **Chrome / MacOSX** | 9 | 13 | 11.11% | 0 | 42.0% |
+| **ChromeMobile / IOS** | 8 | 2 | 0.00% | 0 | 38.6% |
+| **Safari / MacOSX** | 7 | 0 | 14.29% | 0 | 44.6% |
+| **Other / Other** | 0 | 30 | 0.00% | 0 | 0.0% |
 
 ## 🌍 Top Countries (Human vs Bot Traffic)
 | Country | Human Sessions | Bot Sessions | Bot Share | Quickback % | Scroll Depth |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **India** | 54 | 0 | 0.0% | 1.85% | 25.3% |
-| **United States** | 42 | 42 | 50.0% | 0.00% | 10.1% |
-| **Singapore** | 6 | 4 | 40.0% | 0.00% | 56.7% |
-| **Canada** | 4 | 2 | 33.3% | 0.00% | 34.0% |
-| **Germany** | 4 | 1 | 20.0% | 0.00% | 6.0% |
-| **Philippines** | 4 | 0 | 0.0% | 0.00% | 5.3% |
-| **China** | 2 | 87 | 97.8% | 0.00% | 8.0% |
-| **Ireland** | 2 | 1 | 33.3% | 0.00% | 4.5% |
-| **Hong Kong** | 2 | 1 | 33.3% | 0.00% | 9.5% |
-| **United Kingdom** | 2 | 0 | 0.0% | 0.00% | 10.0% |
+| **India** | 69 | 2 | 2.8% | 0.00% | 27.1% |
+| **United States** | 30 | 26 | 46.4% | 0.00% | 16.6% |
+| **Singapore** | 8 | 5 | 38.5% | 0.00% | 60.8% |
+| **Viet Nam** | 4 | 0 | 0.0% | 0.00% | 28.5% |
+| **China** | 3 | 51 | 94.4% | 0.00% | 7.0% |
+| **France** | 3 | 0 | 0.0% | 0.00% | 7.3% |
+| **United Kingdom** | 2 | 0 | 0.0% | 0.00% | 23.0% |
+| **Turkey** | 2 | 0 | 0.0% | 0.00% | 21.5% |
+| **Thailand** | 2 | 0 | 0.0% | 0.00% | 17.5% |
+| **Pakistan** | 2 | 0 | 0.0% | 0.00% | 7.0% |
 
 ## 📣 Acquisition Channels & Sources
 | Channel / Source | Human Sessions | Bot Sessions | Dead Click % | Quickback % | Scroll Depth |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Other / (none)** | 82 | 132 | 2.44% | 1.22% | 17.9% |
-| **Direct / drsumaiya.com** | 20 | 6 | 5.00% | 0.00% | 27.9% |
-| **OrganicSearch / google** | 16 | 0 | 25.00% | 0.00% | 22.7% |
-| **OrganicSearch / bing** | 9 | 0 | 11.11% | 0.00% | 17.0% |
-| **Referral / duckduckgo.com** | 4 | 0 | 0.00% | 0.00% | 17.8% |
-| **OrganicSearch / yahoo** | 4 | 0 | 25.00% | 0.00% | 8.7% |
-| **Direct / www.crecomy.com** | 2 | 1 | 0.00% | 0.00% | 80.0% |
-| **Referral / bing.com** | 0 | 4 | 0.00% | 0.00% | 0.0% |
-| **Direct / crecomy-dpzl8do7u-crecomy-projects.vercel.app** | 0 | 1 | 0.00% | 0.00% | 0.0% |
-| **Direct / crecomy-cw6ifq5zn-crecomy-projects.vercel.app** | 0 | 1 | 0.00% | 0.00% | 0.0% |
+| **Other / (none)** | 56 | 94 | 1.79% | 0.00% | 29.3% |
+| **Direct / drsumaiya.com** | 34 | 2 | 8.82% | 0.00% | 25.2% |
+| **OrganicSearch / google** | 30 | 0 | 16.67% | 0.00% | 27.7% |
+| **OrganicSearch / bing** | 10 | 0 | 10.00% | 0.00% | 19.9% |
+| **Referral / duckduckgo.com** | 4 | 0 | 0.00% | 0.00% | 6.5% |
+| **Referral / www.linkedin.com** | 2 | 0 | 0.00% | 0.00% | 6.0% |
+| **OrganicSearch / yahoo** | 2 | 0 | 0.00% | 0.00% | 14.0% |
+| **Direct / www.crecomy.com** | 1 | 2 | 0.00% | 0.00% | 100.0% |
 
 ## ⚡ Upptime Infrastructure Context (24h vs 7d)
 | Endpoint | Status | 24h Avg | 7d Avg | 24h p95 | Latency Spike |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **DrSumaiya.com** | `up` | 332 ms | 271 ms | 332 ms | ✅ No |
-| **DrSumaiya - Inquiry Form** | `up` | 239 ms | 367 ms | 239 ms | ✅ No |
-| **DrSumaiya - Booking Form** | `up` | 198 ms | 306 ms | 198 ms | ✅ No |
-| **DrSumaiya - Success Stories Post** | `up` | 265 ms | 348 ms | 265 ms | ✅ No |
-| **DrSumaiya - DB & REST API** | `up` | 272 ms | 365 ms | 272 ms | ✅ No |
-| **DrSumaiya - Form Assets (CSS)** | `up` | 107 ms | 243 ms | 107 ms | ✅ No |
+| **DrSumaiya.com** | `up` | 68 ms | 220 ms | 68 ms | ✅ No |
+| **DrSumaiya - Inquiry Form** | `up` | 251 ms | 331 ms | 251 ms | ✅ No |
+| **DrSumaiya - Booking Form** | `up` | 393 ms | 302 ms | 393 ms | ✅ No |
+| **DrSumaiya - Success Stories Post** | `up` | 262 ms | 339 ms | 262 ms | ✅ No |
+| **DrSumaiya - DB & REST API** | `up` | 257 ms | 301 ms | 257 ms | ✅ No |
+| **DrSumaiya - Form Assets (CSS)** | `up` | 250 ms | 229 ms | 250 ms | ✅ No |
 
 ## 🤖 Top Bot Traffic Hotspots (24h)
 | URL | Bot Sessions | Human Sessions | Bot Share |
 | :--- | :---: | :---: | :---: |
-| `https://drsumaiya.com/` | **22** | 35 | 38.6% |
-| `https://drsumaiya.com/inquiry-form/` | **10** | 6 | 62.5% |
-| `https://drsumaiya.com/post/high-fat-keto-diet-constipation-gut-health-guide/` | **7** | 8 | 46.7% |
-| `https://drsumaiya.com/legal/#privacy` | **4** | 0 | 100.0% |
-| `https://drsumaiya.com/post/transforming-health-and-lives-real-success-stories-from-dr-sumaiyas-nutricare-clinic/` | **4** | 7 | 36.4% |
-| `https://drsumaiya.com/post/almond-flour-vs-coconut-flour-for-diabetes-and-pcos/` | **3** | 0 | 100.0% |
-| `https://drsumaiya.com/post/choosing-the-right-salt-a-registered-dietitians-complete-guide/` | **3** | 2 | 60.0% |
-| `https://drsumaiya.com/contact/` | **3** | 2 | 60.0% |
+| `https://drsumaiya.com/` | **26** | 18 | 59.1% |
+| `https://drsumaiya.com/post/choosing-the-right-salt-a-registered-dietitians-complete-guide/` | **5** | 0 | 100.0% |
+| `https://drsumaiya.com/post/the-ultimate-guide-to-mass-gainers-benefits-risks-and-how-to-choose-the-right-one/` | **4** | 0 | 100.0% |
+| `https://drsumaiya.com/blog/` | **3** | 1 | 75.0% |
+| `https://drsumaiya.com/post/choosing-the-right-rice-for-blood-sugar-management-a-dietitian-s-perspective/` | **3** | 16 | 15.8% |
+| `https://drsumaiya.com/post/what-is-the-best-bacteria-for-weight-loss-unraveling-the-power-of-your-gut-microbiome/` | **2** | 0 | 100.0% |
+| `https://drsumaiya.com/post/unlocking-the-secret-to-losing-fat-understanding-digestion-and-nutrient-absorption/` | **2** | 0 | 100.0% |
+| `https://drsumaiya.com/post/tag/water-weight/` | **2** | 0 | 100.0% |
