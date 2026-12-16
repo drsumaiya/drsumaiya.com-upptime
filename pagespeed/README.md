@@ -4,13 +4,13 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 
 ## Crecomy — [`https://crecomy.com/`](https://crecomy.com/)
 
-> Last updated: `2026-12-15T00:11:04Z`
+> Last updated: `2026-12-16T01:50:10Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 84 |
+| Performance | 85 |
 | Accessibility | 97 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -20,15 +20,15 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | --- | --- |
 | First Contentful Paint | 3.2 s |
 | Largest Contentful Paint | 3.2 s |
-| Total Blocking Time | 90 ms |
+| Total Blocking Time | 40 ms |
 | Cumulative Layout Shift | 0 |
-| Speed Index | 4.7 s |
+| Speed Index | 4.6 s |
 
 ### 🖥️ Desktop
 
 | Category | Score |
 | --- | --- |
-| Performance | 83 |
+| Performance | 85 |
 | Accessibility | 97 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -37,22 +37,22 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 0.7 s |
-| Largest Contentful Paint | 2.5 s |
-| Total Blocking Time | 150 ms |
+| Largest Contentful Paint | 2.6 s |
+| Total Blocking Time | 30 ms |
 | Cumulative Layout Shift | 0 |
-| Speed Index | 1.1 s |
+| Speed Index | 1.3 s |
 
 ---
 
 ## DrSumaiya.com — [`https://drsumaiya.com/`](https://drsumaiya.com/)
 
-> Last updated: `2026-12-15T00:10:20Z`
+> Last updated: `2026-12-16T01:49:37Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 69 |
+| Performance | 92 |
 | Accessibility | 93 |
 | Best Practices | 100 |
 | SEO | 92 |
@@ -61,16 +61,16 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 1.3 s |
-| Largest Contentful Paint | 3.2 s |
-| Total Blocking Time | 90 ms |
-| Cumulative Layout Shift | 0.683 |
-| Speed Index | 2.4 s |
+| Largest Contentful Paint | 1.3 s |
+| Total Blocking Time | 350 ms |
+| Cumulative Layout Shift | 0.012 |
+| Speed Index | 1.6 s |
 
 ### 🖥️ Desktop
 
 | Category | Score |
 | --- | --- |
-| Performance | 100 |
+| Performance | 81 |
 | Accessibility | 96 |
 | Best Practices | 100 |
 | SEO | 92 |
@@ -79,23 +79,23 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 0.3 s |
-| Largest Contentful Paint | 0.3 s |
-| Total Blocking Time | 50 ms |
-| Cumulative Layout Shift | 0.021 |
-| Speed Index | 0.8 s |
+| Largest Contentful Paint | 0.5 s |
+| Total Blocking Time | 20 ms |
+| Cumulative Layout Shift | 0.409 |
+| Speed Index | 0.7 s |
 
 ---
 
 ## IQS - Hifz Focus — [`https://hifz.iqs.org.in/`](https://hifz.iqs.org.in/)
 
-> Last updated: `2026-12-15T00:10:21Z`
+> Last updated: `2026-12-16T01:49:58Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 94 |
-| Accessibility | 89 |
+| Performance | 78 |
+| Accessibility | 84 |
 | Best Practices | 100 |
 | SEO | 83 |
 
@@ -104,15 +104,15 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | --- | --- |
 | First Contentful Paint | 0.9 s |
 | Largest Contentful Paint | 2.9 s |
-| Total Blocking Time | 0 ms |
+| Total Blocking Time | 640 ms |
 | Cumulative Layout Shift | 0.078 |
-| Speed Index | 1.8 s |
+| Speed Index | 2.5 s |
 
 ### 🖥️ Desktop
 
 | Category | Score |
 | --- | --- |
-| Performance | 97 |
+| Performance | 98 |
 | Accessibility | 84 |
 | Best Practices | 100 |
 | SEO | 83 |
@@ -120,23 +120,23 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 **Core Web Vitals (Desktop)**
 | Metric | Value |
 | --- | --- |
-| First Contentful Paint | 0.4 s |
+| First Contentful Paint | 0.3 s |
 | Largest Contentful Paint | 0.8 s |
-| Total Blocking Time | 80 ms |
+| Total Blocking Time | 20 ms |
 | Cumulative Layout Shift | 0.08 |
-| Speed Index | 0.6 s |
+| Speed Index | 0.9 s |
 
 ---
 
 ## IQS — [`https://iqs.org.in/`](https://iqs.org.in/)
 
-> Last updated: `2026-12-15T00:10:10Z`
+> Last updated: `2026-12-16T01:49:22Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 99 |
+| Performance | 98 |
 | Accessibility | 91 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -145,10 +145,10 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 1.2 s |
-| Largest Contentful Paint | 2.1 s |
+| Largest Contentful Paint | 2.3 s |
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.019 |
-| Speed Index | 1.8 s |
+| Speed Index | 1.2 s |
 
 ### 🖥️ Desktop
 
@@ -162,11 +162,11 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 **Core Web Vitals (Desktop)**
 | Metric | Value |
 | --- | --- |
-| First Contentful Paint | 0.4 s |
-| Largest Contentful Paint | 0.6 s |
+| First Contentful Paint | 0.3 s |
+| Largest Contentful Paint | 0.8 s |
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.003 |
-| Speed Index | 0.5 s |
+| Speed Index | 0.4 s |
 
 ---
 
