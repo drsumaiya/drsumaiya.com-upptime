@@ -1,12 +1,12 @@
 ## IQS — [`https://iqs.org.in/`](https://iqs.org.in/)
 
-> Last updated: `2026-12-17T12:14:02Z`
+> Last updated: `2026-12-18T11:52:31Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 96 |
+| Performance | 100 |
 | Accessibility | 91 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -14,11 +14,11 @@
 **Core Web Vitals (Mobile)**
 | Metric | Value |
 | --- | --- |
-| First Contentful Paint | 1.3 s |
-| Largest Contentful Paint | 2.8 s |
+| First Contentful Paint | 1.2 s |
+| Largest Contentful Paint | 1.2 s |
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.019 |
-| Speed Index | 1.3 s |
+| Speed Index | 1.4 s |
 
 ### 🖥️ Desktop
 
@@ -36,6 +36,6 @@
 | Largest Contentful Paint | 0.8 s |
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.003 |
-| Speed Index | 0.7 s |
+| Speed Index | 0.6 s |
 
 ---
