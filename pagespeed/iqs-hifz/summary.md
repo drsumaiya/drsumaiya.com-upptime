@@ -1,6 +1,6 @@
 ## IQS - Hifz Focus — [`https://hifz.iqs.org.in/`](https://hifz.iqs.org.in/)
 
-> Last updated: `2026-12-18T11:52:36Z`
+> Last updated: `2026-12-19T11:21:30Z`
 
 ### 📱 Mobile
 
@@ -15,27 +15,27 @@
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 0.9 s |
-| Largest Contentful Paint | 2.9 s |
-| Total Blocking Time | 20 ms |
+| Largest Contentful Paint | 2.8 s |
+| Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.078 |
-| Speed Index | 1.8 s |
+| Speed Index | 2.0 s |
 
 ### 🖥️ Desktop
 
 | Category | Score |
 | --- | --- |
 | Performance | 98 |
-| Accessibility | 84 |
+| Accessibility | 88 |
 | Best Practices | 100 |
 | SEO | 83 |
 
 **Core Web Vitals (Desktop)**
 | Metric | Value |
 | --- | --- |
-| First Contentful Paint | 0.3 s |
+| First Contentful Paint | 0.2 s |
 | Largest Contentful Paint | 0.8 s |
-| Total Blocking Time | 30 ms |
+| Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.08 |
-| Speed Index | 0.5 s |
+| Speed Index | 0.4 s |
 
 ---
