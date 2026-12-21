@@ -1,89 +1,57 @@
 # 🔍 Clarity UX & Upptime Correlation Report — DrSumaiya.com
-*Date: `2026-12-20` • Audited: `2026-12-20 18:00:32 UTC` • Profile: `full` • Status: **🟢 Healthy** • Baseline: `21d` (`robust_z_score`)*
+*Date: `2026-12-21` • Audited: `2026-12-21 08:21:49 UTC` • Profile: `core` • Status: **🔴 Critical** • Baseline: `22d` (`robust_z_score`)*
 
 ## 📊 Daily Real-User & Bot Summary
 | Metric | Value | Baseline Median | Robust Z-Score |
 | :--- | :---: | :---: | :---: |
-| **Human Sessions** | 170 | — | `—` |
-| **Distinct Users (Project)** | 170 | 161.0 | `0.28` |
-| **Bot Sessions** | 61 | — | `—` |
-| **Bot Share (`bots / all`)** | 26.4% | 43.5% | `-1.87` |
-| **Script Errors (`%`)** | 0 (0.00%) | 0.0 | `0.0` |
-| **Dead Clicks (`%`)** | 4 (1.76%) | 3.64 | `-0.63` |
+| **Human Sessions** | 252 | — | `—` |
+| **Distinct Users (Project)** | 253 | 162.0 | `2.79` |
+| **Bot Sessions** | 65 | — | `—` |
+| **Bot Share (`bots / all`)** | 20.5% | 43.3% | `-2.34` |
+| **Script Errors (`%`)** | 5 (1.98%) | 0.0 | `1.34` |
+| **Dead Clicks (`%`)** | 6 (1.98%) | 3.535 | `-0.52` |
 | **Rage Clicks (`%`)** | 0 (0.00%) | 0.0 | `0.0` |
 | **Quickbacks (`%`)** | 0 (0.00%) | 0.0 | `0.0` |
-| **Avg Scroll Depth** | 11.2% | 18.54 | `-1.65` |
-| **Avg Active Time** | 15.3s | 26.43 | `-1.27` |
+| **Avg Scroll Depth** | 22.7% | 18.5 | `0.95` |
+| **Avg Active Time** | 18.9s | 25.475 | `-0.78` |
 
 ## 🔗 Cross-Source Correlation Findings
-*No cross-source anomalies or frontend/infra correlations triggered.*
+### 🔴 HIGH: Silent Frontend / UX Breakage (HTTP 200 OK) (`silent-frontend-breakage`)
+- **Likely Root Cause:** Broken WordPress plugin JS, theme asset conflict, or client-side form/button handler failure invisible to HTTP 200 probes.
+- Signal: Upptime endpoints operational (6 checked)
+- Signal: Synthetic forms status: PASS
+- Signal: Clarity UX anomalies: URL-level funnel faults
+
+### 🔴 HIGH: Endpoint Instability / Status Flapping (`upptime-flapping`)
+- **Likely Root Cause:** Intermittent origin 5xx errors, TLS/WAF drops, or upstream hosting instability.
+- Signal: Affected endpoints: DrSumaiya.com, DrSumaiya - Inquiry Form, DrSumaiya - Booking Form, DrSumaiya - Success Stories Post, DrSumaiya - DB & REST API, DrSumaiya - Form Assets (CSS)
 
 ## 📱 Device Isolation (Mobile vs PC vs Tablet)
 | Device | Human Sessions | Bot Sessions | Dead Click % | Rage Click % | Script Errors | Scroll Depth | Active Time |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Mobile** | 71 | 30 | 2.82% | 0.00% | 0 | 11.8% | 19s |
-| **PC** | 97 | 28 | 0.00% | 0.00% | 0 | 10.7% | 12s |
-| **Tablet** | 2 | 0 | 50.00% | 0.00% | 0 | 16.0% | 50s |
-| **Other** | 0 | 8 | 0.00% | 0.00% | 0 | 0.0% | 0s |
-
-## 🌐 Top Browser × OS Pairings
-| Browser / OS | Human Sessions | Bot Sessions | Dead Click % | Script Errors | Scroll Depth |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Chrome / Windows** | 44 | 6 | 0.00% | 0 | 11.2% |
-| **ChromeMobile / Android** | 38 | 20 | 5.26% | 0 | 14.0% |
-| **MobileSafari / IOS** | 22 | 9 | 4.55% | 0 | 10.8% |
-| **Chrome / MacOSX** | 21 | 9 | 0.00% | 0 | 9.1% |
-| **Chrome / Linux** | 15 | 11 | 0.00% | 0 | 6.1% |
-| **Edge / Windows** | 9 | 0 | 0.00% | 0 | 20.1% |
-| **Safari / MacOSX** | 8 | 0 | 0.00% | 0 | 10.6% |
-| **EdgeMobile / IOS** | 7 | 0 | 0.00% | 0 | 8.3% |
-| **ChromeMobile / IOS** | 6 | 0 | 0.00% | 0 | 6.5% |
-| **Other / Other** | 0 | 5 | 0.00% | 0 | 0.0% |
-
-## 🌍 Top Countries (Human vs Bot Traffic)
-| Country | Human Sessions | Bot Sessions | Bot Share | Quickback % | Scroll Depth |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **India** | 62 | 3 | 4.6% | 0.00% | 14.5% |
-| **United States** | 26 | 20 | 43.5% | 0.00% | 12.0% |
-| **Germany** | 12 | 0 | 0.0% | 0.00% | 4.8% |
-| **United Kingdom** | 11 | 0 | 0.0% | 0.00% | 9.7% |
-| **Philippines** | 8 | 0 | 0.0% | 0.00% | 9.9% |
-| **Morocco** | 7 | 0 | 0.0% | 0.00% | 8.3% |
-| **Singapore** | 6 | 8 | 57.1% | 0.00% | 10.5% |
-| **Australia** | 6 | 0 | 0.0% | 0.00% | 21.8% |
-| **Netherlands** | 5 | 0 | 0.0% | 0.00% | 4.2% |
-| **Japan** | 5 | 0 | 0.0% | 0.00% | 6.0% |
-
-## 📣 Acquisition Channels & Sources
-| Channel / Source | Human Sessions | Bot Sessions | Dead Click % | Quickback % | Scroll Depth |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Other / (none)** | 87 | 64 | 1.15% | 0.00% | 6.9% |
-| **OrganicSearch / google** | 40 | 1 | 0.00% | 0.00% | 14.0% |
-| **OrganicSearch / bing** | 16 | 0 | 6.25% | 0.00% | 17.3% |
-| **Direct / drsumaiya.com** | 16 | 0 | 6.25% | 0.00% | 23.6% |
-| **OrganicSearch / yahoo** | 6 | 0 | 0.00% | 0.00% | 6.0% |
-| **Referral / duckduckgo.com** | 4 | 0 | 0.00% | 0.00% | 12.2% |
-| **Referral / www.drsumaiya.com** | 1 | 0 | 0.00% | 0.00% | 9.0% |
-| **Direct / www.crecomy.com** | 0 | 3 | 0.00% | 0.00% | 0.0% |
+| **Mobile** | 68 | 31 | 2.94% | 0.00% | 0 | 15.8% | 29s |
+| **PC** | 183 | 32 | 1.64% | 0.00% | 5 | 25.4% | 15s |
+| **Tablet** | 2 | 0 | 0.00% | 0.00% | 0 | 7.0% | 3s |
+| **Other** | 0 | 3 | 0.00% | 0.00% | 0 | 0.0% | 0s |
 
 ## ⚡ Upptime Infrastructure Context (24h vs 7d)
 | Endpoint | Status | 24h Avg | 7d Avg | 24h p95 | Latency Spike |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **DrSumaiya.com** | `up` | 138 ms | 215 ms | 138 ms | ✅ No |
-| **DrSumaiya - Inquiry Form** | `up` | 90 ms | 183 ms | 90 ms | ✅ No |
-| **DrSumaiya - Booking Form** | `up` | 72 ms | 222 ms | 72 ms | ✅ No |
-| **DrSumaiya - Success Stories Post** | `up` | 109 ms | 340 ms | 109 ms | ✅ No |
-| **DrSumaiya - DB & REST API** | `up` | 113 ms | 319 ms | 113 ms | ✅ No |
-| **DrSumaiya - Form Assets (CSS)** | `up` | 44 ms | 139 ms | 44 ms | ✅ No |
+| **DrSumaiya.com** | `up` | 77 ms | 169 ms | 77 ms | ✅ No |
+| **DrSumaiya - Inquiry Form** | `up` | 251 ms | 184 ms | 251 ms | ✅ No |
+| **DrSumaiya - Booking Form** | `up` | 13 ms | 150 ms | 13 ms | ✅ No |
+| **DrSumaiya - Success Stories Post** | `up` | 17 ms | 292 ms | 17 ms | ✅ No |
+| **DrSumaiya - DB & REST API** | `up` | 251 ms | 309 ms | 251 ms | ✅ No |
+| **DrSumaiya - Form Assets (CSS)** | `up` | 11 ms | 122 ms | 11 ms | ✅ No |
 
 ## 🤖 Top Bot Traffic Hotspots (24h)
 | URL | Bot Sessions | Human Sessions | Bot Share |
 | :--- | :---: | :---: | :---: |
-| `https://drsumaiya.com/` | **18** | 18 | 50.0% |
-| `https://drsumaiya.com/post/choosing-the-right-wheat-for-blood-sugar-management-a-dietitians-perspective/` | **5** | 2 | 71.4% |
-| `https://drsumaiya.com/post/the-ultimate-guide-to-mass-gainers-benefits-risks-and-how-to-choose-the-right-one/` | **4** | 0 | 100.0% |
-| `https://drsumaiya.com/post/hong-thai-herbal-inhaler-recipe-disclosed-traditional-thai-relief-at-home/` | **4** | 23 | 14.8% |
-| `https://drsumaiya.com/post/erythritol-sugar-free-sweeteners-diabetes-kidney-risk/` | **3** | 0 | 100.0% |
-| `https://drsumaiya.com/post/choosing-the-right-salt-a-registered-dietitians-complete-guide/` | **3** | 6 | 33.3% |
-| `https://drsumaiya.com/post/your-weight-loss-journey/` | **2** | 0 | 100.0% |
-| `https://drsumaiya.com/post/tag/fenugreek/` | **2** | 0 | 100.0% |
+| `https://drsumaiya.com/` | **21** | 34 | 38.2% |
+| `https://drsumaiya.com/inquiry-form/` | **7** | 8 | 46.7% |
+| `https://drsumaiya.com/post/transforming-health-and-lives-real-success-stories-from-dr-sumaiyas-nutricare-clinic/` | **6** | 6 | 50.0% |
+| `https://drsumaiya.com/post/category/lifestyle-medicine/` | **4** | 0 | 100.0% |
+| `https://drsumaiya.com/post/the-ultimate-guide-to-mass-gainers-benefits-risks-and-how-to-choose-the-right-one/` | **3** | 2 | 60.0% |
+| `https://drsumaiya.com/post/hypothyroidism-bloating-and-gut-health/` | **2** | 0 | 100.0% |
+| `https://drsumaiya.com/post/almond-flour-vs-coconut-flour-for-diabetes-and-pcos/` | **2** | 0 | 100.0% |
+| `https://drsumaiya.com/post/7-types-of-stool-and-what-each-one-says-about-your-gut/` | **2** | 2 | 50.0% |
