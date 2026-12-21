@@ -1,39 +1,39 @@
 {
   "date_utc": "2026-12-21",
-  "timestamp": "2026-12-21 08:21:49 UTC",
+  "timestamp": "2026-12-21 21:53:33 UTC",
   "project_id": "dr-sumaiya-com",
   "project_name": "DrSumaiya.com",
   "overall_status": "critical",
   "baseline_days": 22,
   "baseline_mode": "robust_z_score",
   "summary_metrics": {
-    "human_sessions": 252,
-    "bot_sessions": 65,
-    "distinct_users": 253,
-    "bot_share": 0.205,
-    "bot_to_human_ratio": 0.2579,
-    "script_errors": 5,
-    "dead_clicks": 6,
+    "human_sessions": 444,
+    "bot_sessions": 67,
+    "distinct_users": 448,
+    "bot_share": 0.1311,
+    "bot_to_human_ratio": 0.1509,
+    "script_errors": 28,
+    "dead_clicks": 36,
     "rage_clicks": 0,
     "quickback_clicks": 0,
     "error_clicks": 0,
-    "average_scroll_depth": 22.74,
-    "average_active_time_sec": 18.87
+    "average_scroll_depth": 24.23,
+    "average_active_time_sec": 15.38
   },
   "z_metrics": {
     "script_error_pct": {
       "median": 0.0,
       "mad": 0.0,
-      "z_score": 1.34,
+      "z_score": 4.26,
       "sample_days": 22,
-      "current": 1.98
+      "current": 6.31
     },
     "dead_click_pct": {
       "median": 3.535,
       "mad": 0.86,
-      "z_score": -0.52,
+      "z_score": -0.28,
       "sample_days": 22,
-      "current": 1.98
+      "current": 2.7
     },
     "rage_click_pct": {
       "median": 0.0,
@@ -59,46 +59,134 @@
     "average_scroll_depth": {
       "median": 18.5,
       "mad": 1.915,
-      "z_score": 0.95,
+      "z_score": 1.29,
       "sample_days": 22,
-      "current": 22.74
+      "current": 24.23
     },
     "average_active_time_sec": {
       "median": 25.475,
       "mad": 5.74,
-      "z_score": -0.78,
+      "z_score": -1.19,
       "sample_days": 22,
-      "current": 18.87
+      "current": 15.38
     },
     "bot_share": {
       "median": 0.433,
       "mad": 0.066,
-      "z_score": -2.34,
+      "z_score": -3.1,
       "sample_days": 22,
-      "current": 0.205
+      "current": 0.131
     },
     "distinct_users": {
       "median": 162.0,
       "mad": 22.0,
-      "z_score": 2.79,
+      "z_score": 8.77,
       "sample_days": 22,
-      "current": 253.0
+      "current": 448.0
     }
   },
-  "anomalies": [],
+  "anomalies": [
+    {
+      "scope": "site",
+      "metric": "script_error_pct",
+      "severity": "high",
+      "current": 6.31,
+      "baseline_median": 0.0,
+      "z_score": 4.26,
+      "reason": "hard_threshold"
+    }
+  ],
   "device_anomalies": [],
-  "browser_os_anomalies": [],
-  "bot_countries": [],
+  "browser_os_anomalies": [
+    {
+      "browser_os": "Chrome / ChromeOS",
+      "sessions": 264,
+      "severity": "high",
+      "reasons": [
+        "script_errors 10.23%"
+      ],
+      "script_error_pct": 10.23,
+      "dead_click_pct": 3.03,
+      "rage_click_pct": 0.0,
+      "error_click_pct": 0.0
+    }
+  ],
+  "bot_countries": [
+    {
+      "key": "United States",
+      "human_sessions": 186,
+      "bot_sessions": 26,
+      "distinct_users": 186,
+      "pages_per_session": 1.0,
+      "bot_share": 0.1226,
+      "bot_to_human_ratio": 0.1398,
+      "dead_clicks": 16,
+      "dead_click_pct": 3.76,
+      "excessive_scrolls": 0,
+      "excessive_scroll_pct": 0.0,
+      "rage_clicks": 0,
+      "rage_click_pct": 0.0,
+      "quickback_clicks": 0,
+      "quickback_pct": 0.0,
+      "script_errors": 14,
+      "script_error_pct": 7.53,
+      "error_clicks": 0,
+      "error_click_pct": 0.0,
+      "ux_sessions_base": 186,
+      "average_scroll_depth": 25.61,
+      "total_time_sec": 32,
+      "active_time_sec": 12
+    },
+    {
+      "key": "China",
+      "human_sessions": 0,
+      "bot_sessions": 22,
+      "distinct_users": 0,
+      "pages_per_session": null,
+      "bot_share": 1.0,
+      "bot_to_human_ratio": 22.0,
+      "dead_clicks": 0,
+      "dead_click_pct": 0.0,
+      "excessive_scrolls": 0,
+      "excessive_scroll_pct": 0.0,
+      "rage_clicks": 0,
+      "rage_click_pct": 0.0,
+      "quickback_clicks": 0,
+      "quickback_pct": 0.0,
+      "script_errors": 0,
+      "script_error_pct": 0.0,
+      "error_clicks": 0,
+      "error_click_pct": 0.0,
+      "ux_sessions_base": 0,
+      "average_scroll_depth": 0.0,
+      "total_time_sec": 0,
+      "active_time_sec": 0
+    }
+  ],
   "geo_bounce_anomalies": [],
-  "channel_totals": {},
+  "channel_totals": {
+    "Other": 299,
+    "OrganicSearch": 92,
+    "Direct": 49,
+    "Referral": 8
+  },
   "channel_drops": [],
   "url_faults": [
     {
       "url": "https://drsumaiya.com/book-online/",
       "critical_funnel": false,
-      "sessions": 12,
-      "script_errors": 5,
-      "dead_clicks": 0,
+      "sessions": 51,
+      "script_errors": 23,
+      "dead_clicks": 2,
+      "error_clicks": 0,
+      "rage_clicks": 0
+    },
+    {
+      "url": "https://drsumaiya.com/book-online/#cewa_origin_url=https://rating.ewoq.google.com/u/0/task?encryptedTemplateKey=00f22454cdac2f3c12f5a82ba9194bd946f6e57211864cb285255120d71ba666d35f2e6598bfdc745eaee2aa170b8c4eab54749607bd30e3366519504e1fa3c38a8054ed15c0724e26&encryptedEvalRef=00f22454cd19a0f7c1630f151a534f42421f279837ffdf630ad770b3edbb1e92e243cdd92e6df82cc6",
+      "critical_funnel": false,
+      "sessions": 10,
+      "script_errors": 3,
+      "dead_clicks": 4,
       "error_clicks": 0,
       "rage_clicks": 0
     }
@@ -330,13 +418,26 @@
       "signals": [
         "Upptime endpoints operational (6 checked)",
         "Synthetic forms status: PASS",
-        "Clarity UX anomalies: URL-level funnel faults"
+        "Clarity UX anomalies: script_error_pct"
       ],
       "likely_root_cause": "Broken WordPress plugin JS, theme asset conflict, or client-side form/button handler failure invisible to HTTP 200 probes.",
       "recommended_actions": [
         "Inspect browser console errors on affected URLs listed in clarity/summary.md.",
         "Review recent WordPress plugin/theme updates and JS minification/defer rules.",
         "Test /inquiry-form/ and /form/ interactive submission in mobile & desktop browsers."
+      ]
+    },
+    {
+      "id": "browser-os-ux-regression",
+      "severity": "high",
+      "title": "Browser / OS Specific UX Friction",
+      "signals": [
+        "Chrome / ChromeOS (264 sessions): script_errors 10.23%"
+      ],
+      "likely_root_cause": "Browser-specific JS compatibility issue (e.g., iOS Safari WebKit, in-app WebView, or Edge CSS/script handling).",
+      "recommended_actions": [
+        "Reproduce on the flagged Browser/OS pairing (check Clarity session recordings filtered by Browser & OS).",
+        "Audit polyfills, date/input widgets, and click handlers on affected browsers."
       ]
     },
     {
