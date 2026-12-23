@@ -1,6 +1,6 @@
 ## IQS — [`https://iqs.org.in/`](https://iqs.org.in/)
 
-> Last updated: `2026-12-22T13:19:48Z`
+> Last updated: `2026-12-23T12:58:25Z`
 
 ### 📱 Mobile
 
@@ -18,7 +18,7 @@
 | Largest Contentful Paint | 2.3 s |
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.019 |
-| Speed Index | 1.7 s |
+| Speed Index | 1.5 s |
 
 ### 🖥️ Desktop
 
@@ -33,9 +33,9 @@
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 0.3 s |
-| Largest Contentful Paint | 0.8 s |
-| Total Blocking Time | 10 ms |
-| Cumulative Layout Shift | 0.003 |
-| Speed Index | 0.5 s |
+| Largest Contentful Paint | 0.7 s |
+| Total Blocking Time | 0 ms |
+| Cumulative Layout Shift | 0.005 |
+| Speed Index | 0.4 s |
 
 ---
