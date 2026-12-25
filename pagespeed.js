@@ -23,6 +23,11 @@
       name: "Crecomy",
       slug: "crecomy",
       url: "https://crecomy.com/"
+    },
+    {
+      name: "DrSumaiya - App",
+      slug: "drsumaiya-app",
+      url: "https://app.drsumaiya.com/"
     }
   ];
 
