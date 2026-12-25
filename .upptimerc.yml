@@ -40,6 +40,8 @@ sites:
 
   - name: DrSumaiya - App
     url: https://app.drsumaiya.com/
+  - name: DrSumaiya - App Intake
+    url: https://app.drsumaiya.com/intake
   - name: DrSumaiya - App API Health
     url: https://app.drsumaiya.com/api/health
 
