@@ -32,6 +32,9 @@ jobs:
           - name: "Crecomy"
             url: "https://crecomy.com"
             slug: "crecomy"
+          - name: "DrSumaiya - App"
+            url: "https://app.drsumaiya.com"
+            slug: "drsumaiya-app"
     steps:
       - name: Checkout
         uses: actions/checkout@v6

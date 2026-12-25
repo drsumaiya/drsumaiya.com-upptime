@@ -42,6 +42,13 @@ TARGETS = [
         "robots_url": "https://crecomy.com/robots.txt",
         "sitemap_url": "https://www.crecomy.com/sitemap.xml",
         "slug": "crecomy"
+    },
+    {
+        "name": "DrSumaiya - App",
+        "domain": "https://app.drsumaiya.com",
+        "robots_url": "https://app.drsumaiya.com/robots.txt",
+        "sitemap_url": "https://app.drsumaiya.com/sitemap.xml",
+        "slug": "drsumaiya-app"
     }
 ]
 

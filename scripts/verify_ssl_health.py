@@ -66,6 +66,12 @@ TARGETS = [
         "hostname": "www.crecomy.com",
         "port": 443,
         "slug": "crecomy-www"
+    },
+    {
+        "name": "DrSumaiya - App",
+        "hostname": "app.drsumaiya.com",
+        "port": 443,
+        "slug": "drsumaiya-app"
     }
 ]
 

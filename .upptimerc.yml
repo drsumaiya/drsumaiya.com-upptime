@@ -38,6 +38,11 @@ sites:
   - name: Crecomy - Pricing
     url: https://www.crecomy.com/en/pricing
 
+  - name: DrSumaiya - App
+    url: https://app.drsumaiya.com/
+  - name: DrSumaiya - App API Health
+    url: https://app.drsumaiya.com/api/health
+
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
