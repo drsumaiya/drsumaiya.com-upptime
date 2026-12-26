@@ -1,24 +1,24 @@
 {
   "date_utc": "2026-12-26",
-  "timestamp": "2026-12-26 08:06:49 UTC",
+  "timestamp": "2026-12-26 18:30:35 UTC",
   "project_id": "dr-sumaiya-com",
   "project_name": "DrSumaiya.com",
   "overall_status": "healthy",
   "baseline_days": 27,
   "baseline_mode": "robust_z_score",
   "summary_metrics": {
-    "human_sessions": 66,
-    "bot_sessions": 72,
-    "distinct_users": 66,
-    "bot_share": 0.5217,
-    "bot_to_human_ratio": 1.0909,
+    "human_sessions": 89,
+    "bot_sessions": 65,
+    "distinct_users": 93,
+    "bot_share": 0.4221,
+    "bot_to_human_ratio": 0.7303,
     "script_errors": 0,
-    "dead_clicks": 0,
+    "dead_clicks": 1,
     "rage_clicks": 0,
-    "quickback_clicks": 1,
+    "quickback_clicks": 0,
     "error_clicks": 0,
-    "average_scroll_depth": 15.89,
-    "average_active_time_sec": 21.56
+    "average_scroll_depth": 20.35,
+    "average_active_time_sec": 30.72
   },
   "z_metrics": {
     "script_error_pct": {
@@ -31,9 +31,9 @@
     "dead_click_pct": {
       "median": 3.43,
       "mad": 0.93,
-      "z_score": -1.16,
+      "z_score": -0.78,
       "sample_days": 27,
-      "current": 0.0
+      "current": 1.12
     },
     "rage_click_pct": {
       "median": 0.0,
@@ -45,9 +45,9 @@
     "quickback_pct": {
       "median": 0.0,
       "mad": 0.0,
-      "z_score": 0.51,
+      "z_score": 0.0,
       "sample_days": 27,
-      "current": 1.51
+      "current": 0.0
     },
     "error_click_pct": {
       "median": 0.0,
@@ -59,38 +59,94 @@
     "average_scroll_depth": {
       "median": 18.95,
       "mad": 1.91,
-      "z_score": -0.69,
+      "z_score": 0.31,
       "sample_days": 27,
-      "current": 15.89
+      "current": 20.35
     },
     "average_active_time_sec": {
       "median": 26.3,
       "mad": 7.37,
-      "z_score": -0.43,
+      "z_score": 0.4,
       "sample_days": 27,
-      "current": 21.56
+      "current": 30.72
     },
     "bot_share": {
       "median": 0.431,
       "mad": 0.067,
-      "z_score": 0.92,
+      "z_score": -0.09,
       "sample_days": 27,
-      "current": 0.522
+      "current": 0.422
     },
     "distinct_users": {
       "median": 161.0,
       "mad": 28.0,
-      "z_score": -2.29,
+      "z_score": -1.64,
       "sample_days": 27,
-      "current": 66.0
+      "current": 93.0
     }
   },
   "anomalies": [],
   "device_anomalies": [],
   "browser_os_anomalies": [],
-  "bot_countries": [],
+  "bot_countries": [
+    {
+      "key": "China",
+      "human_sessions": 0,
+      "bot_sessions": 32,
+      "distinct_users": 0,
+      "pages_per_session": null,
+      "bot_share": 1.0,
+      "bot_to_human_ratio": 32.0,
+      "dead_clicks": 0,
+      "dead_click_pct": 0.0,
+      "excessive_scrolls": 0,
+      "excessive_scroll_pct": 0.0,
+      "rage_clicks": 0,
+      "rage_click_pct": 0.0,
+      "quickback_clicks": 0,
+      "quickback_pct": 0.0,
+      "script_errors": 0,
+      "script_error_pct": 0.0,
+      "error_clicks": 0,
+      "error_click_pct": 0.0,
+      "ux_sessions_base": 0,
+      "average_scroll_depth": 0.0,
+      "total_time_sec": 0,
+      "active_time_sec": 0
+    },
+    {
+      "key": "United States",
+      "human_sessions": 19,
+      "bot_sessions": 22,
+      "distinct_users": 19,
+      "pages_per_session": 1.0,
+      "bot_share": 0.5366,
+      "bot_to_human_ratio": 1.1579,
+      "dead_clicks": 0,
+      "dead_click_pct": 0.0,
+      "excessive_scrolls": 0,
+      "excessive_scroll_pct": 0.0,
+      "rage_clicks": 0,
+      "rage_click_pct": 0.0,
+      "quickback_clicks": 0,
+      "quickback_pct": 0.0,
+      "script_errors": 0,
+      "script_error_pct": 0.0,
+      "error_clicks": 0,
+      "error_click_pct": 0.0,
+      "ux_sessions_base": 19,
+      "average_scroll_depth": 15.95,
+      "total_time_sec": 24,
+      "active_time_sec": 24
+    }
+  ],
   "geo_bounce_anomalies": [],
-  "channel_totals": {},
+  "channel_totals": {
+    "OrganicSearch": 37,
+    "Other": 29,
+    "Direct": 19,
+    "Referral": 10
+  },
   "channel_drops": [],
   "url_faults": [],
   "upptime_health": {
@@ -190,8 +246,8 @@
         "uptime_week": "99.97%",
         "time_day_ms": 73,
         "time_week_ms": 210,
-        "p95_ms_24h": 76,
-        "max_ms_24h": 76,
+        "p95_ms_24h": 69,
+        "max_ms_24h": 69,
         "transitions_24h": 0,
         "down_checks_24h": 0,
         "status_issues_24h": 0,
