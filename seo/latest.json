@@ -1,95 +1,77 @@
 {
-  "timestamp": "2026-12-26 11:28:34 UTC",
-  "has_critical_error": false,
+  "timestamp": "2026-12-27 11:37:27 UTC",
+  "has_critical_error": true,
   "results": [
     {
       "site": "DrSumaiya.com",
       "slug": "dr-sumaiya-com",
-      "timestamp": "2026-12-26 11:28:34 UTC",
+      "timestamp": "2026-12-27 11:37:27 UTC",
       "robots": {
-        "status": 200,
-        "valid": true,
+        "status": null,
+        "valid": false,
         "disallow_all": false,
-        "sitemap_directive": "https://drsumaiya.com/video-sitemap.xml",
-        "errors": [],
+        "sitemap_directive": null,
+        "errors": [
+          "robots.txt fetch failed: HTTP Error 403: Forbidden"
+        ],
         "warnings": []
       },
       "sitemap": {
-        "status": 200,
-        "valid": true,
+        "status": null,
+        "valid": false,
         "has_leading_whitespace": false,
-        "child_sitemaps_count": 4,
+        "child_sitemaps_count": 0,
         "urls_count": 0,
-        "child_sitemaps_probed": [
-          {
-            "url": "https://drsumaiya.com/post-sitemap.xml",
-            "status": 200,
-            "ok": true
-          },
-          {
-            "url": "https://drsumaiya.com/page-sitemap.xml",
-            "status": 200,
-            "ok": true
-          },
-          {
-            "url": "https://drsumaiya.com/category-sitemap.xml",
-            "status": 200,
-            "ok": true
-          }
+        "child_sitemaps_probed": [],
+        "errors": [
+          "Sitemap fetch / parse failed: HTTP Error 403: Forbidden"
         ],
-        "errors": [],
         "warnings": []
       },
-      "is_ok": true,
-      "errors": [],
+      "is_ok": false,
+      "errors": [
+        "robots.txt fetch failed: HTTP Error 403: Forbidden",
+        "Sitemap fetch / parse failed: HTTP Error 403: Forbidden"
+      ],
       "warnings": []
     },
     {
       "site": "IQS",
       "slug": "iqs",
-      "timestamp": "2026-12-26 11:28:34 UTC",
+      "timestamp": "2026-12-27 11:37:27 UTC",
       "robots": {
-        "status": 200,
-        "valid": true,
+        "status": null,
+        "valid": false,
         "disallow_all": false,
-        "sitemap_directive": "https://iqs.org.in/wp-sitemap.xml",
-        "errors": [],
+        "sitemap_directive": null,
+        "errors": [
+          "robots.txt fetch failed: HTTP Error 403: Forbidden"
+        ],
         "warnings": []
       },
       "sitemap": {
-        "status": 200,
-        "valid": true,
+        "status": null,
+        "valid": false,
         "has_leading_whitespace": false,
-        "child_sitemaps_count": 7,
+        "child_sitemaps_count": 0,
         "urls_count": 0,
-        "child_sitemaps_probed": [
-          {
-            "url": "https://iqs.org.in/wp-sitemap-posts-post-1.xml",
-            "status": 200,
-            "ok": true
-          },
-          {
-            "url": "https://iqs.org.in/wp-sitemap-posts-page-1.xml",
-            "status": 200,
-            "ok": true
-          },
-          {
-            "url": "https://iqs.org.in/wp-sitemap-posts-lp_course-1.xml",
-            "status": 200,
-            "ok": true
-          }
+        "child_sitemaps_probed": [],
+        "errors": [
+          "Sitemap fetch / parse failed: HTTP Error 403: Forbidden"
         ],
-        "errors": [],
         "warnings": []
       },
-      "is_ok": true,
-      "errors": [],
+      "is_ok": false,
+      "errors": [
+        "robots.txt fetch failed: HTTP Error 403: Forbidden",
+        "Sitemap fetch / parse failed: HTTP Error 403: Forbidden"
+      ],
       "warnings": []
     },
     {
       "site": "IQS - Hifz Focus",
       "slug": "iqs-hifz",
-      "timestamp": "2026-12-26 11:28:34 UTC",
+      "timestamp": "2026-12-27 11:37:27 UTC",
       "robots": {
         "status": 200,
         "valid": true,
@@ -115,7 +97,7 @@
     {
       "site": "Crecomy",
       "slug": "crecomy",
-      "timestamp": "2026-12-26 11:28:34 UTC",
+      "timestamp": "2026-12-27 11:37:27 UTC",
       "robots": {
         "status": 200,
         "valid": true,
@@ -141,7 +123,7 @@
     {
       "site": "DrSumaiya - App",
       "slug": "drsumaiya-app",
-      "timestamp": "2026-12-26 11:28:34 UTC",
+      "timestamp": "2026-12-27 11:37:27 UTC",
       "robots": {
         "status": 200,
         "valid": true,
@@ -155,7 +137,7 @@
         "valid": true,
         "has_leading_whitespace": false,
         "child_sitemaps_count": 0,
-        "urls_count": 7,
+        "urls_count": 23,
         "child_sitemaps_probed": [],
         "errors": [],
         "warnings": []

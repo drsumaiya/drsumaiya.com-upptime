@@ -1,15 +1,15 @@
 # 🤖 Search Engine Indexing & SEO Health Report
-> Last updated: `2026-12-26 11:28:34 UTC`
+> Last updated: `2026-12-27 11:37:27 UTC`
 
 Automated daily audit of `robots.txt` directives (de-indexing guard) and XML Sitemaps.
 
 | Site | robots.txt | Sitemap | Indexing Status | Details |
 | :--- | :---: | :---: | :---: | :--- |
-| **DrSumaiya.com** | ✅ OK | ✅ Valid (4 sub-sitemaps) | 🟩 Healthy | All directives & sitemaps verified. |
-| **IQS** | ✅ OK | ✅ Valid (7 sub-sitemaps) | 🟩 Healthy | All directives & sitemaps verified. |
+| **DrSumaiya.com** | ❌ Failed | ❌ Broken | 🟥 Degraded | robots.txt fetch failed: HTTP Error 403: Forbidden Sitemap fetch / parse failed: HTTP Error 403: Forbidden |
+| **IQS** | ❌ Failed | ❌ Broken | 🟥 Degraded | robots.txt fetch failed: HTTP Error 403: Forbidden Sitemap fetch / parse failed: HTTP Error 403: Forbidden |
 | **IQS - Hifz Focus** | ✅ OK | ✅ Valid (23 URLs) | 🟩 Healthy | All directives & sitemaps verified. |
 | **Crecomy** | ✅ OK | ✅ Valid (30 URLs) | 🟩 Healthy | All directives & sitemaps verified. |
-| **DrSumaiya - App** | ✅ OK | ✅ Valid (7 URLs) | 🟩 Healthy | All directives & sitemaps verified. |
+| **DrSumaiya - App** | ✅ OK | ✅ Valid (23 URLs) | 🟩 Healthy | All directives & sitemaps verified. |
 
 ### Diagnostic Rules:
 * **Robots.txt De-Indexing Guard**: Verifies that `Disallow: /` is NOT present for `User-agent: *`.
