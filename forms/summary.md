@@ -1,16 +1,40 @@
 # 📋 Lead Intake & Form Health Summary
 
-**Last Probe Run:** `2026-12-27 04:50:47 UTC`  
-**Total Targets:** 4 | **Passed:** 1 | **Failed:** 3
+**Last Probe Run:** `2026-12-27 12:49:43 UTC`  
+**Total Targets:** 4 | **Passed:** 3 | **Failed:** 1
 
 | Form Target | Page Status | Submission Route | Assets Verified | Health |
 | :--- | :---: | :---: | :---: | :---: |
-| [DrSumaiya - Consultation Inquiry Form](https://drsumaiya.com/inquiry-form/) | HTTP None (24098.97ms) | Client-side | 0 assets | 🔴 **FAIL** |
-| [DrSumaiya - Patient History Form](https://drsumaiya.com/form/) | HTTP None (24025.32ms) | Client-side | 0 assets | 🔴 **FAIL** |
-| [IQS - Admissions & Course Inquiry Form](https://iqs.org.in/inquiry/) | HTTP None (24098.8ms) | Client-side | 0 assets | 🔴 **FAIL** |
-| [Hifz Focus - Student Onboarding Form](https://hifz.iqs.org.in/onboarding) | HTTP 200 (122.93ms) | Client-side | 6 assets | 🟢 **PASS** |
+| [DrSumaiya - Consultation Inquiry Form](https://drsumaiya.com/inquiry-form/) | HTTP 200 (405.05ms) | `OPTIONS` 200 | 3 assets | 🟢 **PASS** |
+| [DrSumaiya - Patient History Form](https://drsumaiya.com/form/) | HTTP 200 (665.21ms) | Iframe HTTP 200 | 1 assets | 🔴 **FAIL** |
+| [IQS - Admissions & Course Inquiry Form](https://iqs.org.in/inquiry/) | HTTP 200 (166.29ms) | `OPTIONS` 200 | 0 assets | 🟢 **PASS** |
+| [Hifz Focus - Student Onboarding Form](https://hifz.iqs.org.in/onboarding) | HTTP 200 (147.25ms) | Client-side | 6 assets | 🟢 **PASS** |
 
 ## Detailed Target Breakdown
 
 ### DrSumaiya - Consultation Inquiry Form
 - **URL:** https://drsumaiya.com/inquiry-form/
+- **DOM Container Status:** `PASS`
+- **Inputs Checked:** `PASS`
+- **REST Submission Route:** `https://drsumaiya.com/wp-json/nutricare/v1/submit` (OPTIONS -> HTTP 200, Allow: `POST`)
+
+### DrSumaiya - Patient History Form
+- **URL:** https://drsumaiya.com/form/
+- **DOM Container Status:** `FAIL`
+- **Inputs Checked:** `PASS`
+- **Embedded Form Target:** `https://docs.google.com/forms/d/e/1FAIpQLSdOnU6NJUiOTLHouIEhRpnqIUiNV40TfUqFLdtuflvUulLkAg/viewform?embedded=true` (HTTP 200)
+
+> [!CAUTION]
+> - ⚠️ DOM missing expected form container matching /id=["\']formIframe["\']/
+
+### IQS - Admissions & Course Inquiry Form
+- **URL:** https://iqs.org.in/inquiry/
+- **DOM Container Status:** `PASS`
+- **Inputs Checked:** `PASS`
+- **REST Submission Route:** `https://iqs.org.in/wp-json/iqs/v1/inquiry` (OPTIONS -> HTTP 200, Allow: `POST`)
+
+### Hifz Focus - Student Onboarding Form
+- **URL:** https://hifz.iqs.org.in/onboarding
+- **DOM Container Status:** `PASS`
+- **Inputs Checked:** `PASS`
+
