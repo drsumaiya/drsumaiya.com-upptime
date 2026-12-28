@@ -1,32 +1,32 @@
 {
   "name": "Crecomy",
   "url": "https://crecomy.com/",
-  "timestamp": "2026-12-27T12:31:46Z",
+  "timestamp": "2026-12-28T15:21:52Z",
   "auditStatus": "success",
   "mobile": {
-    "performance": 61,
+    "performance": 84,
     "accessibility": 97,
     "bestPractices": 100,
     "seo": 100,
     "coreWebVitals": {
-      "firstContentfulPaint": "3.1 s",
-      "largestContentfulPaint": "12.4 s",
-      "totalBlockingTime": "340 ms",
+      "firstContentfulPaint": "3.2 s",
+      "largestContentfulPaint": "3.2 s",
+      "totalBlockingTime": "60 ms",
       "cumulativeLayoutShift": "0",
-      "speedIndex": "3.1 s"
+      "speedIndex": "4.7 s"
     }
   },
   "desktop": {
-    "performance": 77,
+    "performance": 73,
     "accessibility": 97,
     "bestPractices": 100,
     "seo": 100,
     "coreWebVitals": {
       "firstContentfulPaint": "0.7 s",
-      "largestContentfulPaint": "2.7 s",
-      "totalBlockingTime": "210 ms",
+      "largestContentfulPaint": "2.6 s",
+      "totalBlockingTime": "290 ms",
       "cumulativeLayoutShift": "0",
-      "speedIndex": "1.4 s"
+      "speedIndex": "1.2 s"
     }
   }
 }

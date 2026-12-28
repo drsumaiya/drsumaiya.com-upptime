@@ -4,13 +4,13 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 
 ## Crecomy — [`https://crecomy.com/`](https://crecomy.com/)
 
-> Last updated: `2026-12-27T12:31:46Z`
+> Last updated: `2026-12-28T15:21:52Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 61 |
+| Performance | 84 |
 | Accessibility | 97 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -18,17 +18,17 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 **Core Web Vitals (Mobile)**
 | Metric | Value |
 | --- | --- |
-| First Contentful Paint | 3.1 s |
-| Largest Contentful Paint | 12.4 s |
-| Total Blocking Time | 340 ms |
+| First Contentful Paint | 3.2 s |
+| Largest Contentful Paint | 3.2 s |
+| Total Blocking Time | 60 ms |
 | Cumulative Layout Shift | 0 |
-| Speed Index | 3.1 s |
+| Speed Index | 4.7 s |
 
 ### 🖥️ Desktop
 
 | Category | Score |
 | --- | --- |
-| Performance | 77 |
+| Performance | 73 |
 | Accessibility | 97 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -37,22 +37,22 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 0.7 s |
-| Largest Contentful Paint | 2.7 s |
-| Total Blocking Time | 210 ms |
+| Largest Contentful Paint | 2.6 s |
+| Total Blocking Time | 290 ms |
 | Cumulative Layout Shift | 0 |
-| Speed Index | 1.4 s |
+| Speed Index | 1.2 s |
 
 ---
 
 ## DrSumaiya.com — [`https://drsumaiya.com/`](https://drsumaiya.com/)
 
-> Last updated: `2026-12-27T12:30:35Z`
+> Last updated: `2026-12-28T15:20:44Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 72 |
+| Performance | 75 |
 | Accessibility | 93 |
 | Best Practices | 100 |
 | SEO | 92 |
@@ -61,16 +61,16 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 1.2 s |
-| Largest Contentful Paint | 3.2 s |
-| Total Blocking Time | 70 ms |
-| Cumulative Layout Shift | 0.523 |
-| Speed Index | 1.9 s |
+| Largest Contentful Paint | 1.2 s |
+| Total Blocking Time | 0 ms |
+| Cumulative Layout Shift | 1.081 |
+| Speed Index | 2.5 s |
 
 ### 🖥️ Desktop
 
 | Category | Score |
 | --- | --- |
-| Performance | 80 |
+| Performance | 100 |
 | Accessibility | 97 |
 | Best Practices | 100 |
 | SEO | 92 |
@@ -79,22 +79,22 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 0.4 s |
-| Largest Contentful Paint | 0.8 s |
-| Total Blocking Time | 30 ms |
-| Cumulative Layout Shift | 0.402 |
-| Speed Index | 1.0 s |
+| Largest Contentful Paint | 0.4 s |
+| Total Blocking Time | 0 ms |
+| Cumulative Layout Shift | 0.005 |
+| Speed Index | 0.5 s |
 
 ---
 
 ## DrSumaiya - App — [`https://app.drsumaiya.com/`](https://app.drsumaiya.com/)
 
-> Last updated: `2026-12-27T12:30:28Z`
+> Last updated: `2026-12-28T15:21:09Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 94 |
+| Performance | 95 |
 | Accessibility | 94 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -104,15 +104,15 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | --- | --- |
 | First Contentful Paint | 1.1 s |
 | Largest Contentful Paint | 1.1 s |
-| Total Blocking Time | 180 ms |
+| Total Blocking Time | 110 ms |
 | Cumulative Layout Shift | 0 |
-| Speed Index | 4.8 s |
+| Speed Index | 5.4 s |
 
 ### 🖥️ Desktop
 
 | Category | Score |
 | --- | --- |
-| Performance | 99 |
+| Performance | 86 |
 | Accessibility | 94 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -122,22 +122,22 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | --- | --- |
 | First Contentful Paint | 0.3 s |
 | Largest Contentful Paint | 0.3 s |
-| Total Blocking Time | 110 ms |
+| Total Blocking Time | 290 ms |
 | Cumulative Layout Shift | 0 |
-| Speed Index | 0.5 s |
+| Speed Index | 1.6 s |
 
 ---
 
 ## IQS - Hifz Focus — [`https://hifz.iqs.org.in/`](https://hifz.iqs.org.in/)
 
-> Last updated: `2026-12-27T12:30:21Z`
+> Last updated: `2026-12-28T15:20:57Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 97 |
-| Accessibility | 89 |
+| Performance | 94 |
+| Accessibility | 84 |
 | Best Practices | 100 |
 | SEO | 83 |
 
@@ -145,10 +145,10 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 0.9 s |
-| Largest Contentful Paint | 2.4 s |
-| Total Blocking Time | 0 ms |
+| Largest Contentful Paint | 2.9 s |
+| Total Blocking Time | 40 ms |
 | Cumulative Layout Shift | 0.078 |
-| Speed Index | 1.4 s |
+| Speed Index | 2.1 s |
 
 ### 🖥️ Desktop
 
@@ -166,19 +166,19 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | Largest Contentful Paint | 0.8 s |
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.08 |
-| Speed Index | 0.7 s |
+| Speed Index | 0.5 s |
 
 ---
 
 ## IQS — [`https://iqs.org.in/`](https://iqs.org.in/)
 
-> Last updated: `2026-12-27T12:30:16Z`
+> Last updated: `2026-12-28T15:21:01Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 98 |
+| Performance | 100 |
 | Accessibility | 91 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -187,7 +187,7 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 1.3 s |
-| Largest Contentful Paint | 2.3 s |
+| Largest Contentful Paint | 1.3 s |
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.019 |
 | Speed Index | 1.5 s |
@@ -205,10 +205,10 @@ Automated daily performance tracking via [Google PageSpeed Insights / Lighthouse
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 0.3 s |
-| Largest Contentful Paint | 0.8 s |
+| Largest Contentful Paint | 0.6 s |
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.003 |
-| Speed Index | 0.4 s |
+| Speed Index | 0.6 s |
 
 ---
 

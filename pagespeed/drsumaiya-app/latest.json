@@ -1,32 +1,32 @@
 {
   "name": "DrSumaiya - App",
   "url": "https://app.drsumaiya.com/",
-  "timestamp": "2026-12-27T12:30:28Z",
+  "timestamp": "2026-12-28T15:21:09Z",
   "auditStatus": "success",
   "mobile": {
-    "performance": 94,
+    "performance": 95,
     "accessibility": 94,
     "bestPractices": 100,
     "seo": 100,
     "coreWebVitals": {
       "firstContentfulPaint": "1.1 s",
       "largestContentfulPaint": "1.1 s",
-      "totalBlockingTime": "180 ms",
+      "totalBlockingTime": "110 ms",
       "cumulativeLayoutShift": "0",
-      "speedIndex": "4.8 s"
+      "speedIndex": "5.4 s"
     }
   },
   "desktop": {
-    "performance": 99,
+    "performance": 86,
     "accessibility": 94,
     "bestPractices": 100,
     "seo": 100,
     "coreWebVitals": {
       "firstContentfulPaint": "0.3 s",
       "largestContentfulPaint": "0.3 s",
-      "totalBlockingTime": "110 ms",
+      "totalBlockingTime": "290 ms",
       "cumulativeLayoutShift": "0",
-      "speedIndex": "0.5 s"
+      "speedIndex": "1.6 s"
     }
   }
 }
