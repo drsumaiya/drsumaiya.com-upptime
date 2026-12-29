@@ -1,5 +1,5 @@
 # 🤖 Search Engine Indexing & SEO Health Report
-> Last updated: `2026-12-28 13:56:35 UTC`
+> Last updated: `2026-12-29 13:19:56 UTC`
 
 Automated daily audit of `robots.txt` directives (de-indexing guard) and XML Sitemaps.
 
@@ -9,7 +9,7 @@ Automated daily audit of `robots.txt` directives (de-indexing guard) and XML Sit
 | **IQS** | ✅ OK | ✅ Valid (7 sub-sitemaps) | 🟩 Healthy | All directives & sitemaps verified. |
 | **IQS - Hifz Focus** | ✅ OK | ✅ Valid (23 URLs) | 🟩 Healthy | All directives & sitemaps verified. |
 | **Crecomy** | ✅ OK | ✅ Valid (30 URLs) | 🟩 Healthy | All directives & sitemaps verified. |
-| **DrSumaiya - App** | ✅ OK | ✅ Valid (23 URLs) | 🟩 Healthy | All directives & sitemaps verified. |
+| **DrSumaiya - App** | ✅ OK | ✅ Valid (29 URLs) | 🟩 Healthy | All directives & sitemaps verified. |
 
 ### Diagnostic Rules:
 * **Robots.txt De-Indexing Guard**: Verifies that `Disallow: /` is NOT present for `User-agent: *`.
