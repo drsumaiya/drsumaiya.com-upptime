@@ -1,12 +1,12 @@
 ## Crecomy — [`https://crecomy.com/`](https://crecomy.com/)
 
-> Last updated: `2026-12-30T13:32:25Z`
+> Last updated: `2026-12-31T13:47:29Z`
 
 ### 📱 Mobile
 
 | Category | Score |
 | --- | --- |
-| Performance | 84 |
+| Performance | 83 |
 | Accessibility | 97 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -16,7 +16,7 @@
 | --- | --- |
 | First Contentful Paint | 3.2 s |
 | Largest Contentful Paint | 3.2 s |
-| Total Blocking Time | 100 ms |
+| Total Blocking Time | 110 ms |
 | Cumulative Layout Shift | 0 |
 | Speed Index | 4.7 s |
 
@@ -24,7 +24,7 @@
 
 | Category | Score |
 | --- | --- |
-| Performance | 76 |
+| Performance | 86 |
 | Accessibility | 97 |
 | Best Practices | 100 |
 | SEO | 100 |
@@ -33,9 +33,9 @@
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 0.7 s |
-| Largest Contentful Paint | 2.4 s |
-| Total Blocking Time | 270 ms |
+| Largest Contentful Paint | 2.5 s |
+| Total Blocking Time | 70 ms |
 | Cumulative Layout Shift | 0 |
-| Speed Index | 1.1 s |
+| Speed Index | 1.0 s |
 
 ---
