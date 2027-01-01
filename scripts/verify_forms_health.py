@@ -51,19 +51,10 @@ FORM_TARGETS = [
         "id": "drsumaiya-booking",
         "name": "DrSumaiya - Patient History Form",
         "page_url": "https://drsumaiya.com/form/",
+        "expected_final_url": "https://app.drsumaiya.com/intake",
         "dom_checks": {
-            "form_pattern": r'id=["\']formIframe["\']',
+            "form_pattern": r'id=["\']root["\']',
             "required_inputs": []
-        },
-        "iframe_target": {
-            "url": "https://docs.google.com/forms/d/e/1FAIpQLSdOnU6NJUiOTLHouIEhRpnqIUiNV40TfUqFLdtuflvUulLkAg/viewform?embedded=true",
-            "disallowed_content": [
-                "This form is no longer accepting responses",
-                "Page Not Found",
-                "form has been moved to the trash",
-                "form is no longer available",
-                "You need permission"
-            ]
         },
         "static_assets": [
             "https://drsumaiya.com/wp-content/plugins/leadformplugin/basic_form_styling.css"
@@ -117,6 +108,7 @@ def http_request(url, method="GET", headers=None, timeout=DEFAULT_TIMEOUT):
             return {
                 "success": True,
                 "status_code": response.status,
+                "final_url": response.geturl(),
                 "latency_ms": latency_ms,
                 "headers": dict(response.headers),
                 "body": content,
@@ -183,6 +175,7 @@ def probe_target(target):
     page_res = http_request(target["page_url"], method="GET")
     target_result["checks"]["page"] = {
         "url": target["page_url"],
+        "final_url": page_res.get("final_url"),
         "status_code": page_res["status_code"],
         "latency_ms": page_res["latency_ms"],
         "status": "PASS" if page_res["status_code"] == 200 else "FAIL",
@@ -192,6 +185,15 @@ def probe_target(target):
         target_result["overall_status"] = "FAIL"
         target_result["failures"].append(f"Page returned HTTP {page_res['status_code']} instead of 200")
         return target_result
+
+    expected_final_url = target.get("expected_final_url")
+    if expected_final_url:
+        actual_final_url = (page_res.get("final_url") or "").split("?")[0].rstrip("/")
+        if actual_final_url != expected_final_url.rstrip("/"):
+            target_result["overall_status"] = "FAIL"
+            target_result["failures"].append(
+                f"Expected redirect to {expected_final_url}, got {page_res.get('final_url')}"
+            )
         
     html = page_res["body"].decode("utf-8", errors="ignore")
     
