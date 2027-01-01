@@ -1,8 +1,8 @@
 {
-  "last_updated": "2027-01-01T17:58:38.079391+00:00",
+  "last_updated": "2027-01-01T19:57:36.897539+00:00",
   "total_targets": 4,
-  "passed": 3,
-  "failed": 1,
+  "passed": 4,
+  "failed": 0,
   "targets": [
     {
       "id": "drsumaiya-inquiry",
@@ -13,8 +13,9 @@
       "checks": {
         "page": {
           "url": "https://drsumaiya.com/inquiry-form/",
+          "final_url": "https://drsumaiya.com/inquiry-form/",
           "status_code": 200,
-          "latency_ms": 433.16,
+          "latency_ms": 214.25,
           "status": "PASS",
           "error": null
         },
@@ -35,7 +36,7 @@
           "url": "https://drsumaiya.com/wp-json/nutricare/v1/submit",
           "method": "OPTIONS",
           "status_code": 200,
-          "latency_ms": 588.68,
+          "latency_ms": 563.35,
           "allow_header": "POST",
           "status": "PASS",
           "error": null
@@ -45,7 +46,7 @@
             "url": "https://drsumaiya.com/wp-content/plugins/badgeplugin/assets/css/badge-styles.css",
             "status_code": 200,
             "bytes": 1118,
-            "latency_ms": 339.31,
+            "latency_ms": 354.8,
             "status": "PASS",
             "error": null
           },
@@ -53,7 +54,7 @@
             "url": "https://drsumaiya.com/wp-content/plugins/drsumaiyacoreplugin/assets/css/portal-common.css",
             "status_code": 200,
             "bytes": 5598,
-            "latency_ms": 351.6,
+            "latency_ms": 349.21,
             "status": "PASS",
             "error": null
           },
@@ -61,7 +62,7 @@
             "url": "https://drsumaiya.com/wp-content/plugins/leadformplugin/basic_form_styling.css",
             "status_code": 200,
             "bytes": 9796,
-            "latency_ms": 305.39,
+            "latency_ms": 113.17,
             "status": "PASS",
             "error": null
           }
@@ -72,40 +73,31 @@
       "id": "drsumaiya-booking",
       "name": "DrSumaiya - Patient History Form",
       "page_url": "https://drsumaiya.com/form/",
-      "overall_status": "FAIL",
-      "failures": [
-        "DOM missing expected form container matching /id=[\"\\']formIframe[\"\\']/"
-      ],
+      "overall_status": "PASS",
+      "failures": [],
       "checks": {
         "page": {
           "url": "https://drsumaiya.com/form/",
+          "final_url": "https://app.drsumaiya.com/intake",
           "status_code": 200,
-          "latency_ms": 756.27,
+          "latency_ms": 899.0,
           "status": "PASS",
           "error": null
         },
         "dom_form": {
-          "status": "FAIL",
-          "pattern": "id=[\"\\']formIframe[\"\\']"
+          "status": "PASS",
+          "pattern": "id=[\"\\']root[\"\\']"
         },
         "dom_inputs": {
           "status": "PASS",
           "checked": []
-        },
-        "iframe_target": {
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdOnU6NJUiOTLHouIEhRpnqIUiNV40TfUqFLdtuflvUulLkAg/viewform?embedded=true",
-          "status_code": 200,
-          "latency_ms": 479.46,
-          "disallowed_content_found": null,
-          "status": "PASS",
-          "error": null
         },
         "assets": [
           {
             "url": "https://drsumaiya.com/wp-content/plugins/leadformplugin/basic_form_styling.css",
             "status_code": 200,
             "bytes": 9796,
-            "latency_ms": 344.96,
+            "latency_ms": 357.63,
             "status": "PASS",
             "error": null
           }
@@ -121,8 +113,9 @@
       "checks": {
         "page": {
           "url": "https://iqs.org.in/inquiry/",
+          "final_url": "https://iqs.org.in/inquiry/",
           "status_code": 200,
-          "latency_ms": 174.15,
+          "latency_ms": 401.44,
           "status": "PASS",
           "error": null
         },
@@ -143,8 +136,8 @@
           "url": "https://iqs.org.in/wp-json/iqs/v1/inquiry",
           "method": "OPTIONS",
           "status_code": 200,
-          "latency_ms": 909.91,
-          "allow_header": "POST",
+          "latency_ms": 356.98,
+          "allow_header": "OPTIONS,HEAD,GET,POST",
           "status": "PASS",
           "error": null
         },
@@ -160,8 +153,9 @@
       "checks": {
         "page": {
           "url": "https://hifz.iqs.org.in/onboarding",
+          "final_url": "https://hifz.iqs.org.in/onboarding",
           "status_code": 200,
-          "latency_ms": 124.4,
+          "latency_ms": 289.24,
           "status": "PASS",
           "error": null
         },
@@ -182,7 +176,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/09dt24qk2jal7.js",
             "status_code": 200,
             "bytes": 27821,
-            "latency_ms": 231.57,
+            "latency_ms": 187.99,
             "status": "PASS",
             "error": null
           },
@@ -190,7 +184,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/0cz1d0mv5g_q7.js",
             "status_code": 200,
             "bytes": 112594,
-            "latency_ms": 113.5,
+            "latency_ms": 114.99,
             "status": "PASS",
             "error": null
           },
@@ -198,7 +192,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/0id6aevbwms6i.js",
             "status_code": 200,
             "bytes": 129047,
-            "latency_ms": 143.89,
+            "latency_ms": 94.16,
             "status": "PASS",
             "error": null
           },
@@ -206,7 +200,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/0m8u1mcp360_w.js",
             "status_code": 200,
             "bytes": 28284,
-            "latency_ms": 191.38,
+            "latency_ms": 185.8,
             "status": "PASS",
             "error": null
           },
@@ -214,7 +208,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/0nbjnie27g2st.js",
             "status_code": 200,
             "bytes": 40907,
-            "latency_ms": 146.83,
+            "latency_ms": 112.11,
             "status": "PASS",
             "error": null
           },
@@ -222,7 +216,7 @@
             "url": "https://hifz.iqs.org.in/_next/static/chunks/0ts59z7z3lj6i.js",
             "status_code": 200,
             "bytes": 38939,
-            "latency_ms": 93.34,
+            "latency_ms": 180.51,
             "status": "PASS",
             "error": null
           }
