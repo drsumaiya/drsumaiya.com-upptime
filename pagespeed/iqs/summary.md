@@ -1,6 +1,6 @@
 ## IQS — [`https://iqs.org.in/`](https://iqs.org.in/)
 
-> Last updated: `2027-01-01T14:20:52Z`
+> Last updated: `2027-01-02T12:54:04Z`
 
 ### 📱 Mobile
 
@@ -14,11 +14,11 @@
 **Core Web Vitals (Mobile)**
 | Metric | Value |
 | --- | --- |
-| First Contentful Paint | 1.3 s |
-| Largest Contentful Paint | 1.3 s |
+| First Contentful Paint | 1.2 s |
+| Largest Contentful Paint | 1.2 s |
 | Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.019 |
-| Speed Index | 1.3 s |
+| Speed Index | 1.4 s |
 
 ### 🖥️ Desktop
 
@@ -33,9 +33,9 @@
 | Metric | Value |
 | --- | --- |
 | First Contentful Paint | 0.3 s |
-| Largest Contentful Paint | 0.7 s |
-| Total Blocking Time | 30 ms |
+| Largest Contentful Paint | 0.8 s |
+| Total Blocking Time | 0 ms |
 | Cumulative Layout Shift | 0.003 |
-| Speed Index | 0.7 s |
+| Speed Index | 0.6 s |
 
 ---
