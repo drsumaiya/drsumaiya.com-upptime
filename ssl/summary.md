@@ -1,18 +1,18 @@
 # 🔒 SSL/TLS Certificate Health & Expiry Report
-> Last updated: `2027-01-01 12:11:29 UTC`
+> Last updated: `2027-01-02 11:05:47 UTC`
 
 Automated daily audit of TLS certificates, expiration countdowns, SAN coverage, and cipher suites.
 
 | Site | Hostname | Status | Days Left | Expires On | Issuer | TLS | Details |
 | :--- | :--- | :---: | :---: | :--- | :--- | :---: | :--- |
-| **DrSumaiya.com** | `drsumaiya.com` | 🟩 Healthy | **39.6d** | 2027-02-10 | Let's Encrypt (YE1) | TLSv1.3 | Certificate valid and trusted. |
-| **DrSumaiya - Status** | `status.drsumaiya.com` | 🟩 Healthy | **80.6d** | 2027-03-23 | Let's Encrypt (YR1) | TLSv1.3 | Certificate valid and trusted. |
-| **IQS** | `iqs.org.in` | 🟩 Healthy | **38.3d** | 2027-02-08 | Let's Encrypt (YE2) | TLSv1.3 | Certificate valid and trusted. |
-| **IQS - Hifz Focus** | `hifz.iqs.org.in` | 🟩 Healthy | **43.0d** | 2027-02-13 | Google Trust Services (WR3) | TLSv1.3 | Certificate valid and trusted. |
-| **Hifz Focus App** | `hifzfocus.com` | 🟩 Healthy | **48.0d** | 2027-02-18 | Let's Encrypt (YE1) | TLSv1.3 | Certificate valid and trusted. |
-| **Crecomy** | `crecomy.com` | 🟩 Healthy | **56.9d** | 2027-02-27 | Let's Encrypt (YR1) | TLSv1.3 | Certificate valid and trusted. |
-| **Crecomy - WWW** | `www.crecomy.com` | 🟩 Healthy | **59.3d** | 2027-03-01 | Let's Encrypt (YR2) | TLSv1.3 | Certificate valid and trusted. |
-| **DrSumaiya - App** | `app.drsumaiya.com` | 🟩 Healthy | **79.2d** | 2027-03-21 | Let's Encrypt (YE1) | TLSv1.3 | Certificate valid and trusted. |
+| **DrSumaiya.com** | `drsumaiya.com` | 🟩 Healthy | **38.7d** | 2027-02-10 | Let's Encrypt (YE1) | TLSv1.3 | Certificate valid and trusted. |
+| **DrSumaiya - Status** | `status.drsumaiya.com` | 🟩 Healthy | **79.6d** | 2027-03-23 | Let's Encrypt (YR1) | TLSv1.3 | Certificate valid and trusted. |
+| **IQS** | `iqs.org.in` | 🟩 Healthy | **37.4d** | 2027-02-08 | Let's Encrypt (YE2) | TLSv1.3 | Certificate valid and trusted. |
+| **IQS - Hifz Focus** | `hifz.iqs.org.in` | 🟩 Healthy | **42.0d** | 2027-02-13 | Google Trust Services (WR3) | TLSv1.3 | Certificate valid and trusted. |
+| **Hifz Focus App** | `hifzfocus.com` | 🟩 Healthy | **47.1d** | 2027-02-18 | Let's Encrypt (YE1) | TLSv1.3 | Certificate valid and trusted. |
+| **Crecomy** | `crecomy.com` | 🟩 Healthy | **55.9d** | 2027-02-27 | Let's Encrypt (YR1) | TLSv1.3 | Certificate valid and trusted. |
+| **Crecomy - WWW** | `www.crecomy.com` | 🟩 Healthy | **58.4d** | 2027-03-01 | Let's Encrypt (YR2) | TLSv1.3 | Certificate valid and trusted. |
+| **DrSumaiya - App** | `app.drsumaiya.com` | 🟩 Healthy | **78.2d** | 2027-03-21 | Let's Encrypt (YE1) | TLSv1.3 | Certificate valid and trusted. |
 
 ### Diagnostic Thresholds:
 * **🚨 Critical Alert (`<= 7 days` or expired):** Immediate action required. Potential outage imminent.
